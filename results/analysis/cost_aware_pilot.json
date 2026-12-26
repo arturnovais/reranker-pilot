@@ -1,0 +1,296 @@
+{
+ "1.0": {
+  "CE always": {
+   "mean": 0.021900982910747883,
+   "worst": 0.16310246226594668,
+   "worst_collection": "quati",
+   "cost_per_1000_queries": 0.34901443754313316,
+   "picks": {
+    "CE": 1.0,
+    "DM": 0.0,
+    "Selection": 0.0,
+    "Sum": 0.0
+   }
+  },
+  "DM always": {
+   "mean": 0.04836194959322247,
+   "worst": 0.3080159124188809,
+   "worst_collection": "quora",
+   "cost_per_1000_queries": 1.2090028589828854,
+   "picks": {
+    "CE": 0.0,
+    "DM": 1.0,
+    "Selection": 0.0,
+    "Sum": 0.0
+   }
+  },
+  "Selection always": {
+   "mean": 0.040626474275939725,
+   "worst": 0.30701794551815825,
+   "worst_collection": "quora",
+   "cost_per_1000_queries": 1.2284237781918592,
+   "picks": {
+    "CE": 0.0,
+    "DM": 0.0,
+    "Selection": 1.0,
+    "Sum": 0.0
+   }
+  },
+  "Sum always": {
+   "mean": 0.006337569219476422,
+   "worst": 0.10071513551226327,
+   "worst_collection": "quora",
+   "cost_per_1000_queries": 1.5580172965260184,
+   "picks": {
+    "CE": 0.0,
+    "DM": 0.0,
+    "Selection": 0.0,
+    "Sum": 1.0
+   }
+  },
+  "Pilot, lambda = 0": {
+   "mean": 0.0007225965732107646,
+   "worst": 0.01959474897594517,
+   "worst_collection": "normastcu",
+   "cost_per_1000_queries": 1.0553603034601193,
+   "picks": {
+    "CE": 0.30839506172839504,
+    "DM": 0.24530864197530863,
+    "Selection": 0.1325925925925926,
+    "Sum": 0.3137037037037037
+   }
+  },
+  "Pilot, lambda = 0.005": {
+   "mean": 0.0007213877203467834,
+   "worst": 0.01818954951784704,
+   "worst_collection": "normastcu",
+   "cost_per_1000_queries": 0.9868139800029109,
+   "picks": {
+    "CE": 0.3502469135802469,
+    "DM": 0.25962962962962965,
+    "Selection": 0.12246913580246914,
+    "Sum": 0.26765432098765435
+   }
+  },
+  "Pilot, lambda = 0.01": {
+   "mean": 0.0010322052164074972,
+   "worst": 0.014306236947062038,
+   "worst_collection": "normastcu",
+   "cost_per_1000_queries": 0.9179348055396248,
+   "picks": {
+    "CE": 0.3898765432098765,
+    "DM": 0.2517283950617284,
+    "Selection": 0.13382716049382717,
+    "Sum": 0.2245679012345679
+   }
+  },
+  "Pilot, lambda = 0.02": {
+   "mean": 0.0020177105901041307,
+   "worst": 0.01095884155238281,
+   "worst_collection": "normastcu",
+   "cost_per_1000_queries": 0.8241149386618648,
+   "picks": {
+    "CE": 0.4645679012345679,
+    "DM": 0.25506172839506175,
+    "Selection": 0.1291358024691358,
+    "Sum": 0.15123456790123457
+   }
+  }
+ },
+ "0.2": {
+  "CE always": {
+   "mean": 0.021930475976447917,
+   "worst": 0.16211943050262909,
+   "worst_collection": "quati",
+   "cost_per_1000_queries": 1.7450721877156652,
+   "picks": {
+    "CE": 1.0,
+    "DM": 0.0,
+    "Selection": 0.0,
+    "Sum": 0.0
+   }
+  },
+  "DM always": {
+   "mean": 0.0484205166781314,
+   "worst": 0.3083203820949579,
+   "worst_collection": "quora",
+   "cost_per_1000_queries": 1.2090028589828854,
+   "picks": {
+    "CE": 0.0,
+    "DM": 1.0,
+    "Selection": 0.0,
+    "Sum": 0.0
+   }
+  },
+  "Selection always": {
+   "mean": 0.04065191698603774,
+   "worst": 0.30685109850764825,
+   "worst_collection": "quora",
+   "cost_per_1000_queries": 1.3061074550277556,
+   "picks": {
+    "CE": 0.0,
+    "DM": 0.0,
+    "Selection": 1.0,
+    "Sum": 0.0
+   }
+  },
+  "Sum always": {
+   "mean": 0.006348352302683036,
+   "worst": 0.10085393474922573,
+   "worst_collection": "quora",
+   "cost_per_1000_queries": 2.9540750466985504,
+   "picks": {
+    "CE": 0.0,
+    "DM": 0.0,
+    "Selection": 0.0,
+    "Sum": 1.0
+   }
+  },
+  "Pilot, lambda = 0": {
+   "mean": 0.0008000907881926564,
+   "worst": 0.01961742321990228,
+   "worst_collection": "normastcu",
+   "cost_per_1000_queries": 2.0270420137678307,
+   "picks": {
+    "CE": 0.3046913580246914,
+    "DM": 0.24074074074074073,
+    "Selection": 0.13012345679012347,
+    "Sum": 0.3244444444444444
+   }
+  },
+  "Pilot, lambda = 0.005": {
+   "mean": 0.0014440758465701171,
+   "worst": 0.019877720794160034,
+   "worst_collection": "normastcu",
+   "cost_per_1000_queries": 1.841122687193295,
+   "picks": {
+    "CE": 0.3403703703703704,
+    "DM": 0.2828395061728395,
+    "Selection": 0.1591358024691358,
+    "Sum": 0.21765432098765433
+   }
+  },
+  "Pilot, lambda = 0.01": {
+   "mean": 0.0022933649420430187,
+   "worst": 0.019354416151365638,
+   "worst_collection": "normastcu",
+   "cost_per_1000_queries": 1.7077563169793277,
+   "picks": {
+    "CE": 0.35333333333333333,
+    "DM": 0.31962962962962965,
+    "Selection": 0.18395061728395062,
+    "Sum": 0.14308641975308642
+   }
+  },
+  "Pilot, lambda = 0.02": {
+   "mean": 0.003830940592018969,
+   "worst": 0.02008930021440323,
+   "worst_collection": "normastcu",
+   "cost_per_1000_queries": 1.557071201519253,
+   "picks": {
+    "CE": 0.37555555555555553,
+    "DM": 0.3634567901234568,
+    "Selection": 0.20679012345679013,
+    "Sum": 0.054197530864197534
+   }
+  }
+ },
+ "0.1": {
+  "CE always": {
+   "mean": 0.02188670711424443,
+   "worst": 0.16217961698827457,
+   "worst_collection": "quati",
+   "cost_per_1000_queries": 3.4901443754313304,
+   "picks": {
+    "CE": 1.0,
+    "DM": 0.0,
+    "Selection": 0.0,
+    "Sum": 0.0
+   }
+  },
+  "DM always": {
+   "mean": 0.04835331446438615,
+   "worst": 0.3073123805218975,
+   "worst_collection": "quora",
+   "cost_per_1000_queries": 1.2090028589828854,
+   "picks": {
+    "CE": 0.0,
+    "DM": 1.0,
+    "Selection": 0.0,
+    "Sum": 0.0
+   }
+  },
+  "Selection always": {
+   "mean": 0.040599194358636216,
+   "worst": 0.3080530340552312,
+   "worst_collection": "quora",
+   "cost_per_1000_queries": 1.4032120510726254,
+   "picks": {
+    "CE": 0.0,
+    "DM": 0.0,
+    "Selection": 1.0,
+    "Sum": 0.0
+   }
+  },
+  "Sum always": {
+   "mean": 0.0063619527681285865,
+   "worst": 0.10055286724094123,
+   "worst_collection": "quora",
+   "cost_per_1000_queries": 4.699147234414216,
+   "picks": {
+    "CE": 0.0,
+    "DM": 0.0,
+    "Selection": 0.0,
+    "Sum": 1.0
+   }
+  },
+  "Pilot, lambda = 0": {
+   "mean": 0.0006096689553408497,
+   "worst": 0.02073352750035853,
+   "worst_collection": "normastcu",
+   "cost_per_1000_queries": 3.1974277908698183,
+   "picks": {
+    "CE": 0.3054320987654321,
+    "DM": 0.24641975308641975,
+    "Selection": 0.13320987654320987,
+    "Sum": 0.31493827160493826
+   }
+  },
+  "Pilot, lambda = 0.005": {
+   "mean": 0.002448856496347897,
+   "worst": 0.021283647845166793,
+   "worst_collection": "normastcu",
+   "cost_per_1000_queries": 2.6769970233615195,
+   "picks": {
+    "CE": 0.3151851851851852,
+    "DM": 0.32481481481481483,
+    "Selection": 0.19530864197530864,
+    "Sum": 0.16469135802469137
+   }
+  },
+  "Pilot, lambda = 0.01": {
+   "mean": 0.0036893738442636266,
+   "worst": 0.01836618909628997,
+   "worst_collection": "normastcu",
+   "cost_per_1000_queries": 2.364652530939022,
+   "picks": {
+    "CE": 0.31419753086419755,
+    "DM": 0.38271604938271603,
+    "Selection": 0.2271604938271605,
+    "Sum": 0.07592592592592592
+   }
+  },
+  "Pilot, lambda = 0.02": {
+   "mean": 0.009014088594975956,
+   "worst": 0.05602855591073327,
+   "worst_collection": "juristcu",
+   "cost_per_1000_queries": 2.0041092666545532,
+   "picks": {
+    "CE": 0.25728395061728393,
+    "DM": 0.4640740740740741,
+    "Selection": 0.2565432098765432,
+    "Sum": 0.022098765432098766
+   }
+  }
+ }
+}

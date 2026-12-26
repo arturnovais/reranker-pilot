@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# Texts and embeddings of the collections, built by experiments/
+data/raw/
+data/embeddings/
+data/eval/*/corpus.jsonl
+data/eval/*/queries.jsonl
+
+# Unpacked from the .gz files on first use
+results/cache/*.sqlite

@@ -1,0 +1,505 @@
+{
+ "test 1": {
+  "pipelines": [
+   {
+    "collection": "webis-touche2020",
+    "selector": "OpenAI",
+    "gain_over_ce": 0.0024515001538616965,
+    "minus_better": 0.0024515001538616965,
+    "P1_recommends_selection": true,
+    "P1_loss": 0.0,
+    "always_select_loss": 0.0,
+    "P2": true,
+    "P3": true
+   },
+   {
+    "collection": "webis-touche2020",
+    "selector": "Jev",
+    "gain_over_ce": -0.034176549210773566,
+    "minus_better": -0.034176549210773566,
+    "P1_recommends_selection": true,
+    "P1_loss": 0.034176549210773566,
+    "always_select_loss": 0.034176549210773566,
+    "P2": false,
+    "P3": true
+   },
+   {
+    "collection": "fiqa",
+    "selector": "OpenAI",
+    "gain_over_ce": 0.019761155221587057,
+    "minus_better": 0.018705753597624775,
+    "P1_recommends_selection": true,
+    "P1_loss": 0.0,
+    "always_select_loss": 0.0,
+    "P2": true,
+    "P3": true
+   },
+   {
+    "collection": "fiqa",
+    "selector": "Jev",
+    "gain_over_ce": -0.005313529787159599,
+    "minus_better": -0.005313529787159599,
+    "P1_recommends_selection": true,
+    "P1_loss": 0.005313529787159599,
+    "always_select_loss": 0.005313529787159599,
+    "P2": true,
+    "P3": true
+   },
+   {
+    "collection": "brtaxqa",
+    "selector": "OpenAI",
+    "gain_over_ce": 0.06997073807901533,
+    "minus_better": 0.004879290635933842,
+    "P1_recommends_selection": true,
+    "P1_loss": 0.0,
+    "always_select_loss": 0.0,
+    "P2": true,
+    "P3": true
+   },
+   {
+    "collection": "brtaxqa",
+    "selector": "Jev",
+    "gain_over_ce": 0.06749023920299457,
+    "minus_better": -0.0006413068335506811,
+    "P1_recommends_selection": true,
+    "P1_loss": 0.0,
+    "always_select_loss": 0.0,
+    "P2": true,
+    "P3": true
+   }
+  ],
+  "P1": false,
+  "P2": {
+   "OpenAI": true,
+   "Jev": false
+  },
+  "P3": true
+ },
+ "test 2": {
+  "OpenAI": {
+   "H1": {
+    "k": 5,
+    "estimate": -0.0006063279174042961,
+    "se": 0.0006845461139462478,
+    "interval": [
+     -0.002506932624752527,
+     0.0012942767899439345
+    ],
+    "prediction_interval": [
+     -0.003927485111921467,
+     0.0027148292771128754
+    ],
+    "tau": 0.0007876984650420196,
+    "i2": 0.17173359718783124,
+    "p_noninferior_0.01": 8.169009903713498e-05,
+    "pass": true
+   },
+   "H2": {
+    "k": 5,
+    "estimate": 0.020844448865954317,
+    "se": 0.005660365914644941,
+    "interval": [
+     0.005128753628609938,
+     0.03656014410329869
+    ],
+    "prediction_interval": [
+     -0.008710028674836542,
+     0.050398926406745176
+    ],
+    "tau": 0.007362293560754993,
+    "i2": 0.3478930427089262,
+    "p_noninferior_0.01": 0.002754705943354474,
+    "pass": true
+   },
+   "H3": {
+    "k": 5,
+    "estimate": 0.06873504641611702,
+    "se": 0.008174376956134601,
+    "interval": [
+     0.04603933752821547,
+     0.09143075530401858
+    ],
+    "prediction_interval": [
+     0.04272053067407018,
+     0.09474956215816387
+    ],
+    "tau": 0.0,
+    "i2": 0.0,
+    "p_noninferior_0.01": 0.0003248528266759365,
+    "p_above_ce": 0.0005474549175497057,
+    "pass": true
+   },
+   "accepted_share": {
+    "bright-biology": 0.01035598705501618,
+    "bright-economics": 0.009708737864077669,
+    "bright-psychology": 0.01023102310231023,
+    "bright-robotics": 0.0046204620462046205,
+    "bright-sustainable-living": 0.00462962962962963
+   },
+   "pilot_on_selection": {
+    "bright-biology": {
+     "right": 0.98,
+     "loss": 0.0013180922398826984
+    },
+    "bright-economics": {
+     "right": 0.992,
+     "loss": 0.0008322356900285781
+    },
+    "bright-psychology": {
+     "right": 0.99,
+     "loss": 0.000570820181849832
+    },
+    "bright-robotics": {
+     "right": 0.96,
+     "loss": 0.0027028364216734792
+    },
+    "bright-sustainable-living": {
+     "right": 0.982,
+     "loss": 0.0012352675928020166
+    }
+   }
+  },
+  "Jev": {
+   "H1": {
+    "k": 5,
+    "estimate": 1.3336571644335327e-06,
+    "se": 9.973109403236356e-05,
+    "interval": [
+     -0.0002755642506977431,
+     0.00027823156502661023
+    ],
+    "prediction_interval": [
+     -0.0003160551945607639,
+     0.000318722508889631
+    ],
+    "tau": 0.0,
+    "i2": 0.0,
+    "p_noninferior_0.01": 2.96431315049972e-08,
+    "pass": true
+   },
+   "H2": {
+    "k": 5,
+    "estimate": 0.025353382675639514,
+    "se": 0.00479084705597676,
+    "interval": [
+     0.01205185881732158,
+     0.03865490653395745
+    ],
+    "prediction_interval": [
+     0.010106769163166947,
+     0.04059999618811208
+    ],
+    "tau": 0.0,
+    "i2": 0.0,
+    "p_noninferior_0.01": 0.0008988020043597666,
+    "pass": true
+   },
+   "H3": {
+    "k": 5,
+    "estimate": 0.07405052336631081,
+    "se": 0.00863102355790838,
+    "interval": [
+     0.050086960256109245,
+     0.09801408647651237
+    ],
+    "prediction_interval": [
+     0.04658275433362864,
+     0.10151829239899297
+    ],
+    "tau": 0.0,
+    "i2": 0.0,
+    "p_noninferior_0.01": 0.00031137132984526694,
+    "p_above_ce": 0.0005068900019679079,
+    "pass": true
+   },
+   "accepted_share": {
+    "bright-biology": 0.009061488673139158,
+    "bright-economics": 0.002912621359223301,
+    "bright-psychology": 0.005280528052805281,
+    "bright-robotics": 0.0019801980198019802,
+    "bright-sustainable-living": 0.005864197530864198
+   },
+   "pilot_on_selection": {
+    "bright-biology": {
+     "right": 0.986,
+     "loss": 0.0009295394273755711
+    },
+    "bright-economics": {
+     "right": 0.992,
+     "loss": 0.0008574839749955364
+    },
+    "bright-psychology": {
+     "right": 0.992,
+     "loss": 0.0005345398338072227
+    },
+    "bright-robotics": {
+     "right": 0.986,
+     "loss": 0.0010537757502361489
+    },
+    "bright-sustainable-living": {
+     "right": 0.972,
+     "loss": 0.0020207635652388692
+    }
+   }
+  }
+ },
+ "test 3": {
+  "OpenAI": {
+   "N1": {
+    "difference": -0.01178129925438276,
+    "lower_bound": -0.03206533804735835,
+    "p_noninferior": 0.5478,
+    "pass": false
+   },
+   "N2": {
+    "difference": -0.014695220287766143,
+    "lower_bound": -0.029746748569620243,
+    "p_noninferior": 0.6994,
+    "pass": false
+   }
+  },
+  "Jev": {
+   "N1": {
+    "difference": -0.018604207527198435,
+    "lower_bound": -0.04056305089804394,
+    "p_noninferior": 0.7296,
+    "pass": false
+   },
+   "N2": {
+    "difference": -0.014377770991632692,
+    "lower_bound": -0.030437754224402674,
+    "p_noninferior": 0.672,
+    "pass": false
+   }
+  }
+ },
+ "test 4": {
+  "OpenAI": {
+   "collections": {
+    "quora": {
+     "CE always": 0.0,
+     "Selection always": 0.2521060053757834,
+     "Sum always": 0.09257834184289142,
+     "Pilot": 0.0007062280968306871,
+     "p95_single_pilot": 0.0,
+     "single_pilot_more_than_0.02_short": 0.006666666666666667,
+     "ce_share": 1.0
+    },
+    "cqadupstack-english": {
+     "CE always": 0.0,
+     "Selection always": 0.0006218205894437541,
+     "Sum always": -0.009240042390133546,
+     "Pilot": -0.0024353980466669174,
+     "p95_single_pilot": 0.0056935484191312615,
+     "single_pilot_more_than_0.02_short": 0.0,
+     "ce_share": 0.7551111111111112
+    }
+   },
+   "pass": true
+  },
+  "Jev": {
+   "collections": {
+    "quora": {
+     "CE always": 0.0,
+     "Selection always": 0.3075005185436862,
+     "Sum always": 0.1001544067325353,
+     "Pilot": 0.0007529165748719161,
+     "p95_single_pilot": 0.0,
+     "single_pilot_more_than_0.02_short": 0.006666666666666667,
+     "ce_share": 1.0
+    },
+    "cqadupstack-english": {
+     "CE always": 0.0,
+     "Selection always": 0.07915858344840253,
+     "Sum always": 0.0009549074570031085,
+     "Pilot": 0.0028911173869353764,
+     "p95_single_pilot": 0.006464999723689942,
+     "single_pilot_more_than_0.02_short": 0.016666666666666666,
+     "ce_share": 0.9833555555555555
+    }
+   },
+   "pass": true
+  }
+ },
+ "test 5": {
+  "OpenAI": {
+   "collections": {
+    "arguana": {
+     "CE always": 0.0,
+     "Selection always": 0.18759132004177906,
+     "Sum always": 0.1029186470691536,
+     "Pilot": 0.0,
+     "p95_single_pilot": 0.0,
+     "single_pilot_more_than_0.02_short": 0.0,
+     "ce_share": 1.0
+    },
+    "dbpedia-entity": {
+     "CE always": 0.0,
+     "Selection always": 0.027057803978841572,
+     "Sum always": 0.013538820604368855,
+     "Pilot": 0.006230821871233141,
+     "p95_single_pilot": 0.031144536843667244,
+     "single_pilot_more_than_0.02_short": 0.08666666666666667,
+     "ce_share": 0.92317
+    },
+    "cqadupstack-physics": {
+     "CE always": 0.0,
+     "Selection always": 0.04007197434295564,
+     "Sum always": -0.005772257255418925,
+     "Pilot": 0.003949703357380818,
+     "p95_single_pilot": 0.04788353618237328,
+     "single_pilot_more_than_0.02_short": 0.12,
+     "ce_share": 0.8883800000000001
+    }
+   },
+   "pass": true
+  },
+  "Jev": {
+   "collections": {
+    "arguana": {
+     "CE always": 0.0,
+     "Selection always": 0.1644375517052928,
+     "Sum always": 0.03546637989077818,
+     "Pilot": 0.006495170499933374,
+     "p95_single_pilot": 0.04202065518608016,
+     "single_pilot_more_than_0.02_short": 0.15666666666666668,
+     "ce_share": 1.0
+    },
+    "dbpedia-entity": {
+     "CE always": 0.0,
+     "Selection always": 0.025095488572978285,
+     "Sum always": -0.00016761647956090622,
+     "Pilot": 0.002310797843484728,
+     "p95_single_pilot": 0.028332667249190164,
+     "single_pilot_more_than_0.02_short": 0.06,
+     "ce_share": 0.9409099999999999
+    },
+    "cqadupstack-physics": {
+     "CE always": 0.0,
+     "Selection always": 0.12484611915141262,
+     "Sum always": 0.025118635998200974,
+     "Pilot": 0.006369243369061296,
+     "p95_single_pilot": 0.029605421057825865,
+     "single_pilot_more_than_0.02_short": 0.19333333333333333,
+     "ce_share": 0.9933744444444444
+    }
+   },
+   "pass": true
+  }
+ },
+ "test 6": {
+  "collections": {
+   "bright-earth-science": {
+    "shortfall": {
+     "CE always": 0.002528268837435452,
+     "Selection always": 0.002603504756698789,
+     "Sum always": -0.012279110022987195,
+     "Pilot, 20 queries": -0.00570269445119865,
+     "Pilot, 10 queries": -0.002312045763359859
+    },
+    "selection_minus_better": -0.0005248033070031632,
+    "H1": false,
+    "H2": true,
+    "H3": true,
+    "H4": true
+   },
+   "bright-stackoverflow": {
+    "shortfall": {
+     "CE always": 0.06961767858328222,
+     "Selection always": 0.002181808487285357,
+     "Sum always": 0.006339534197471189,
+     "Pilot, 20 queries": 0.0063353075214166304,
+     "Pilot, 10 queries": 0.011735578883489715
+    },
+    "selection_minus_better": -0.0023148332262896143,
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": true
+   }
+  },
+  "H1": false,
+  "H2": true,
+  "H3": true,
+  "H4": true
+ },
+ "test 7": {
+  "collections": {
+   "scidocs": {
+    "dm_minus_ce": 0.022468778916730547,
+    "selection_minus_better": 0.0021844465633949206,
+    "variance": 3.905871738862721e-06,
+    "shortfall": {
+     "CE always": 0.022456025754496022,
+     "Selection always": -0.002187063490770167,
+     "Sum always": 0.0025024664426168824,
+     "Pilot": 0.001287330635946574
+    }
+   },
+   "cqadupstack-gaming": {
+    "dm_minus_ce": -0.07396596256950677,
+    "selection_minus_better": -0.07280288506285659,
+    "variance": 0.00039445889466080614,
+    "shortfall": {
+     "CE always": 0.0,
+     "Selection always": 0.07313618432442476,
+     "Sum always": -0.004711753399834039,
+     "Pilot": 0.0019513177265142775
+    }
+   },
+   "cqadupstack-unix": {
+    "dm_minus_ce": -0.0315628338264215,
+    "selection_minus_better": -0.013684672275913856,
+    "variance": 0.0002633190896429119,
+    "shortfall": {
+     "CE always": 0.0,
+     "Selection always": 0.013300200929900615,
+     "Sum always": -0.013689671033288242,
+     "Pilot": -0.0022165638866554235
+    }
+   },
+   "cqadupstack-webmasters": {
+    "dm_minus_ce": -0.01766961259394889,
+    "selection_minus_better": 0.003889875733601722,
+    "variance": 0.0001820128647475748,
+    "shortfall": {
+     "CE always": 1.2355076618097982e-06,
+     "Selection always": -0.004155777533393395,
+     "Sum always": -0.015155752662804476,
+     "Pilot": -0.006270033475435175
+    }
+   }
+  },
+  "H1": {
+   "collections": [
+    "scidocs",
+    "cqadupstack-webmasters"
+   ],
+   "k": 2,
+   "estimate": 0.0022202750534354,
+   "se": 0.0019554578172957288,
+   "interval": [
+    -0.02262617232607742,
+    0.027066722432948217
+   ],
+   "prediction_interval": [
+    NaN,
+    NaN
+   ],
+   "tau": 0.0,
+   "i2": 0.0,
+   "p_noninferior_0.01": 0.050506968643882266,
+   "pass": false
+  },
+  "H2": {
+   "collections": [
+    "cqadupstack-gaming",
+    "cqadupstack-unix"
+   ],
+   "pass": true
+  },
+  "H3": {
+   "pass": true
+  }
+ }
+}

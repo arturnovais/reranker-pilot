@@ -1,0 +1,108 @@
+{
+ "original labels": {
+  "OpenAI": {
+   "pairs": 12000,
+   "calibration_error": 0.11212916666666667,
+   "brier": 0.09509404166666666,
+   "auroc": 0.9672294325770082,
+   "mean_p_relevant": 0.9789664082687339,
+   "mean_p_other": 0.11656677861017825,
+   "answerable": 0.9525,
+   "auroc_of_highest_p_for_answerable": 0.724823870700373
+  },
+  "Jev": {
+   "pairs": 12000,
+   "calibration_error": 0.20392083333333333,
+   "brier": 0.114021675,
+   "auroc": 0.9704750378874606,
+   "mean_p_relevant": 0.925297157622739,
+   "mean_p_other": 0.21320588995091708,
+   "answerable": 0.9525,
+   "auroc_of_highest_p_for_answerable": 0.7257217847769029
+  },
+  "CE": {
+   "pairs": 12000,
+   "calibration_error": 0.2547910767828956,
+   "brier": 0.16970238459084566,
+   "auroc": 0.9456832548215701,
+   "mean_p_relevant": 0.9133627971090396,
+   "mean_p_other": 0.2661690793863385,
+   "answerable": 0.9525,
+   "auroc_of_highest_p_for_answerable": 0.7411244647050698
+  },
+  "hosted": {
+   "pairs": 12000,
+   "calibration_error": 0.6971473203591667,
+   "brier": 0.5342768765574712,
+   "auroc": 0.9659907334536209,
+   "mean_p_relevant": 0.9619786018087856,
+   "mean_p_other": 0.7216466137440798,
+   "answerable": 0.9525,
+   "auroc_of_highest_p_for_answerable": 0.7307639176681862
+  }
+ },
+ "completed labels": {
+  "OpenAI": {
+   "pairs": 8748,
+   "calibration_error": 0.04161294010059442,
+   "brier": 0.0608553840877915,
+   "auroc": 0.9485783288300704,
+   "mean_p_relevant": 0.7679634753735474,
+   "mean_p_other": 0.04711424866733901,
+   "answerable": 0.99,
+   "auroc_of_highest_p_for_answerable": 0.9943181818181818
+  },
+  "Jev": {
+   "pairs": 8748,
+   "calibration_error": 0.09297553726566073,
+   "brier": 0.06981487197073617,
+   "auroc": 0.9667687259211504,
+   "mean_p_relevant": 0.7870669618151632,
+   "mean_p_other": 0.1678893531191471,
+   "answerable": 0.99,
+   "auroc_of_highest_p_for_answerable": 0.9349747474747475
+  },
+  "CE": {
+   "pairs": 8748,
+   "calibration_error": 0.15122024972578668,
+   "brier": 0.16270802705050788,
+   "auroc": 0.8496163449588982,
+   "mean_p_relevant": 0.7138213927306876,
+   "mean_p_other": 0.25659889198330094,
+   "answerable": 0.99,
+   "auroc_of_highest_p_for_answerable": 0.8541666666666666
+  },
+  "hosted": {
+   "pairs": 8748,
+   "calibration_error": 0.5599930095610426,
+   "brier": 0.44062587796020913,
+   "auroc": 0.9152485886458455,
+   "mean_p_relevant": 0.9257535372053126,
+   "mean_p_other": 0.7251090917605532,
+   "answerable": 0.99,
+   "auroc_of_highest_p_for_answerable": 0.8980429292929293
+  }
+ },
+ "original labels, with hard negatives": {
+  "OpenAI": {
+   "pairs": 12000,
+   "calibration_error": 0.24077,
+   "brier": 0.19651201666666665,
+   "auroc": 0.9464379538076522,
+   "mean_p_relevant": 0.9795870206489675,
+   "mean_p_other": 0.2483629191321499,
+   "answerable": 0.8375,
+   "auroc_of_highest_p_for_answerable": 0.6301262916188289
+  },
+  "Jev": {
+   "pairs": 12000,
+   "calibration_error": 0.3021883333333333,
+   "brier": 0.19039781666666666,
+   "auroc": 0.9513466591484764,
+   "mean_p_relevant": 0.9286725663716814,
+   "mean_p_other": 0.31304690849841355,
+   "answerable": 0.8375,
+   "auroc_of_highest_p_for_answerable": 0.6725373134328358
+  }
+ }
+}

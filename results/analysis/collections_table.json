@@ -1,0 +1,106 @@
+{
+ "regulation": {
+  "language": "portuguese",
+  "queries": 400,
+  "passages": 4752,
+  "relevant_per_query": 1.0175,
+  "first_stage": "hybrid",
+  "candidates_per_query": 30.0
+ },
+ "aneel": {
+  "language": "portuguese",
+  "queries": 400,
+  "passages": 23728,
+  "relevant_per_query": 1.0,
+  "first_stage": "hybrid",
+  "candidates_per_query": 30.0
+ },
+ "juristcu": {
+  "language": "portuguese",
+  "queries": 150,
+  "passages": 7429,
+  "relevant_per_query": 12.133333333333333,
+  "first_stage": "bm25",
+  "candidates_per_query": 106.28
+ },
+ "quati": {
+  "language": "portuguese",
+  "queries": 50,
+  "passages": 5991,
+  "relevant_per_query": 17.88,
+  "first_stage": "bm25",
+  "candidates_per_query": 122.14
+ },
+ "msmarco": {
+  "language": "portuguese",
+  "queries": 400,
+  "passages": 59960,
+  "relevant_per_query": 1.0025,
+  "first_stage": "bm25",
+  "candidates_per_query": 30.0
+ },
+ "normastcu": {
+  "language": "portuguese",
+  "queries": 46,
+  "passages": 14469,
+  "relevant_per_query": 5.695652173913044,
+  "first_stage": "bm25",
+  "candidates_per_query": 50.0
+ },
+ "ulysses": {
+  "language": "portuguese",
+  "queries": 646,
+  "passages": 105669,
+  "relevant_per_query": 6.442724458204334,
+  "first_stage": "bm25",
+  "candidates_per_query": 30.0
+ },
+ "trecdl-pt": {
+  "language": "portuguese",
+  "queries": 97,
+  "passages": 87684,
+  "relevant_per_query": 42.95876288659794,
+  "first_stage": "bm25en",
+  "candidates_per_query": 50.0
+ },
+ "trecdl": {
+  "language": "english",
+  "queries": 97,
+  "passages": 87684,
+  "relevant_per_query": 42.95876288659794,
+  "first_stage": "bm25",
+  "candidates_per_query": 50.0
+ },
+ "bsard": {
+  "language": "french",
+  "queries": 222,
+  "passages": 22633,
+  "relevant_per_query": 4.774774774774775,
+  "first_stage": "hybrid-bgem3",
+  "candidates_per_query": 50.0
+ },
+ "scifact": {
+  "language": "english",
+  "queries": 300,
+  "passages": 5183,
+  "relevant_per_query": 1.13,
+  "first_stage": "hybrid",
+  "candidates_per_query": 30.0
+ },
+ "trec-covid": {
+  "language": "english",
+  "queries": 50,
+  "passages": 171332,
+  "relevant_per_query": 493.46,
+  "first_stage": "bm25",
+  "candidates_per_query": 30.0
+ },
+ "nfcorpus": {
+  "language": "english",
+  "queries": 323,
+  "passages": 3633,
+  "relevant_per_query": 38.18575851393189,
+  "first_stage": "bm25",
+  "candidates_per_query": 30.0
+ }
+}

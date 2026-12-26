@@ -1,0 +1,80 @@
+{
+ "per_collection": {
+  "regulation": {
+   "own_counts": 0.8469540169851086,
+   "shuffled_counts": 0.8378917055270021,
+   "p": 0.019498050194980503
+  },
+  "aneel": {
+   "own_counts": 0.7150021945780805,
+   "shuffled_counts": 0.7079462421284772,
+   "p": 0.25477452254774524
+  },
+  "juristcu": {
+   "own_counts": 0.759139605086906,
+   "shuffled_counts": 0.7157260045485768,
+   "p": 9.999000099990002e-05
+  },
+  "quati": {
+   "own_counts": 0.8188616304874031,
+   "shuffled_counts": 0.7993363844738147,
+   "p": 0.0331966803319668
+  },
+  "msmarco": {
+   "own_counts": 0.7909139146098603,
+   "shuffled_counts": 0.7772301836789179,
+   "p": 0.013998600139986002
+  },
+  "normastcu": {
+   "own_counts": 0.4005089016086602,
+   "shuffled_counts": 0.35970075756579634,
+   "p": 0.0100989901009899
+  },
+  "ulysses": {
+   "own_counts": 0.6366946140999818,
+   "shuffled_counts": 0.6231747994587248,
+   "p": 9.999000099990002e-05
+  },
+  "trecdl-pt": {
+   "own_counts": 0.614122305111324,
+   "shuffled_counts": 0.6039143898851765,
+   "p": 0.015798420157984203
+  },
+  "trecdl": {
+   "own_counts": 0.6245854486089006,
+   "shuffled_counts": 0.6166835021654923,
+   "p": 0.04789521047895211
+  },
+  "bsard": {
+   "own_counts": 0.5069021277980658,
+   "shuffled_counts": 0.5035046488718793,
+   "p": 0.45045495450454953
+  },
+  "scifact": {
+   "own_counts": 0.7839705739841469,
+   "shuffled_counts": 0.7808447512052705,
+   "p": 0.3457654234576542
+  },
+  "trec-covid": {
+   "own_counts": 0.7300456282223625,
+   "shuffled_counts": 0.7301994346217949,
+   "p": 0.981001899810019
+  },
+  "nfcorpus": {
+   "own_counts": 0.3605616170420496,
+   "shuffled_counts": 0.34939669782877375,
+   "p": 0.0007999200079992001
+  }
+ },
+ "significantly_lower": [
+  "regulation",
+  "juristcu",
+  "quati",
+  "msmarco",
+  "normastcu",
+  "ulysses",
+  "trecdl-pt",
+  "trecdl",
+  "nfcorpus"
+ ]
+}

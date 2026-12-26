@@ -1,0 +1,26 @@
+{
+ "bright-earth-science": {
+  "portuguese": 0.23507765298827005,
+  "english": 0.2580196654776964
+ },
+ "bright-stackoverflow": {
+  "portuguese": 0.28433076513773686,
+  "english": 0.332252252027407
+ },
+ "scidocs": {
+  "portuguese": 0.24285,
+  "english": 0.2506333333333334
+ },
+ "cqadupstack-gaming": {
+  "portuguese": 0.665466680380061,
+  "english": 0.6887613215855255
+ },
+ "cqadupstack-unix": {
+  "portuguese": 0.4246344542170102,
+  "english": 0.458209453533614
+ },
+ "cqadupstack-webmasters": {
+  "portuguese": 0.48377637092598347,
+  "english": 0.49353098433457965
+ }
+}

@@ -1,0 +1,398 @@
+{
+ "timestamp": "2026-10-15T23:51",
+ "margin": 0.02008238682107348,
+ "rows": [
+  {
+   "collection": "regulation",
+   "selector": "OpenAI DM",
+   "orderer": "Qwen3-RR-0.6B",
+   "a": 0.07260832477315093,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "regulation",
+   "selector": "Jev",
+   "orderer": "Qwen3-RR-0.6B",
+   "a": 0.0837190221648042,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "regulation",
+   "selector": "OpenAI DM",
+   "orderer": "DeepSeek",
+   "a": 0.05455765584127081,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "regulation",
+   "selector": "Jev",
+   "orderer": "DeepSeek",
+   "a": 0.06566835323292408,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "regulation",
+   "selector": "OpenAI DM",
+   "orderer": "Jev",
+   "a": -0.011110697391653268,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "regulation",
+   "selector": "Jev",
+   "orderer": "OpenAI DM",
+   "a": 0.011110697391653268,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "aneel",
+   "selector": "OpenAI DM",
+   "orderer": "Qwen3-RR-0.6B",
+   "a": 0.07315107446093683,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "aneel",
+   "selector": "Jev",
+   "orderer": "Qwen3-RR-0.6B",
+   "a": 0.09022546959923994,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "aneel",
+   "selector": "OpenAI DM",
+   "orderer": "Jev",
+   "a": -0.01707439513830311,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "aneel",
+   "selector": "Jev",
+   "orderer": "OpenAI DM",
+   "a": 0.01707439513830311,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "juristcu",
+   "selector": "OpenAI DM",
+   "orderer": "Jev",
+   "a": 0.04030280683287124,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "juristcu",
+   "selector": "Jev",
+   "orderer": "OpenAI DM",
+   "a": -0.04030280683287124,
+   "pred_gain_positive": false
+  },
+  {
+   "collection": "quati",
+   "selector": "OpenAI DM",
+   "orderer": "Jev",
+   "a": -0.01896794812729663,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "quati",
+   "selector": "Jev",
+   "orderer": "OpenAI DM",
+   "a": 0.01896794812729663,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "msmarco",
+   "selector": "OpenAI DM",
+   "orderer": "DeepSeek",
+   "a": 0.016382740091516634,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "msmarco",
+   "selector": "Jev",
+   "orderer": "DeepSeek",
+   "a": 0.02080550971292905,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "msmarco",
+   "selector": "OpenAI DM",
+   "orderer": "Jev",
+   "a": -0.004422769621412415,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "msmarco",
+   "selector": "Jev",
+   "orderer": "OpenAI DM",
+   "a": 0.004422769621412415,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "normastcu",
+   "selector": "OpenAI DM",
+   "orderer": "Qwen3-RR-0.6B",
+   "a": -0.024446176837764844,
+   "pred_gain_positive": false
+  },
+  {
+   "collection": "normastcu",
+   "selector": "Jev",
+   "orderer": "Qwen3-RR-0.6B",
+   "a": -0.010786820835279431,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "normastcu",
+   "selector": "OpenAI DM",
+   "orderer": "DeepSeek",
+   "a": -0.01047803951658477,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "normastcu",
+   "selector": "Jev",
+   "orderer": "DeepSeek",
+   "a": 0.0031813164859006426,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "normastcu",
+   "selector": "OpenAI DM",
+   "orderer": "Jev",
+   "a": -0.013659356002485412,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "normastcu",
+   "selector": "Jev",
+   "orderer": "OpenAI DM",
+   "a": 0.013659356002485412,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "ulysses",
+   "selector": "OpenAI DM",
+   "orderer": "Qwen3-RR-0.6B",
+   "a": 0.05660616575920108,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "ulysses",
+   "selector": "Jev",
+   "orderer": "Qwen3-RR-0.6B",
+   "a": 0.049236312655354775,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "ulysses",
+   "selector": "OpenAI DM",
+   "orderer": "DeepSeek",
+   "a": 0.029493940288088938,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "ulysses",
+   "selector": "Jev",
+   "orderer": "DeepSeek",
+   "a": 0.02598796921492308,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "ulysses",
+   "selector": "OpenAI DM",
+   "orderer": "Jev",
+   "a": 0.007369853103846302,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "ulysses",
+   "selector": "Jev",
+   "orderer": "OpenAI DM",
+   "a": -0.007369853103846302,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "trecdl-pt",
+   "selector": "OpenAI DM",
+   "orderer": "Jev",
+   "a": 0.012211454408142974,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "trecdl-pt",
+   "selector": "Jev",
+   "orderer": "OpenAI DM",
+   "a": -0.012211454408142974,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "trecdl",
+   "selector": "OpenAI DM",
+   "orderer": "Qwen3-RR-0.6B",
+   "a": 0.02478038018942208,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "trecdl",
+   "selector": "Jev",
+   "orderer": "Qwen3-RR-0.6B",
+   "a": 0.012894631099332976,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "trecdl",
+   "selector": "OpenAI DM",
+   "orderer": "DeepSeek",
+   "a": 0.005774624907296855,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "trecdl",
+   "selector": "Jev",
+   "orderer": "DeepSeek",
+   "a": -0.006111124182792249,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "trecdl",
+   "selector": "OpenAI DM",
+   "orderer": "Jev",
+   "a": 0.011885749090089104,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "trecdl",
+   "selector": "Jev",
+   "orderer": "OpenAI DM",
+   "a": -0.011885749090089104,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "bsard",
+   "selector": "OpenAI DM",
+   "orderer": "Qwen3-RR-0.6B",
+   "a": 0.13751076650130284,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "bsard",
+   "selector": "Jev",
+   "orderer": "Qwen3-RR-0.6B",
+   "a": 0.11182907719963048,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "bsard",
+   "selector": "OpenAI DM",
+   "orderer": "DeepSeek",
+   "a": 0.04458925072283065,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "bsard",
+   "selector": "Jev",
+   "orderer": "DeepSeek",
+   "a": 0.018907561421158292,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "bsard",
+   "selector": "OpenAI DM",
+   "orderer": "Jev",
+   "a": 0.02568168930167236,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "bsard",
+   "selector": "Jev",
+   "orderer": "OpenAI DM",
+   "a": -0.02568168930167236,
+   "pred_gain_positive": false
+  },
+  {
+   "collection": "scifact",
+   "selector": "OpenAI DM",
+   "orderer": "DeepSeek",
+   "a": 0.08447511094291849,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "scifact",
+   "selector": "Jev",
+   "orderer": "DeepSeek",
+   "a": 0.09808594446860397,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "scifact",
+   "selector": "OpenAI DM",
+   "orderer": "Jev",
+   "a": -0.013610833525685484,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "scifact",
+   "selector": "Jev",
+   "orderer": "OpenAI DM",
+   "a": 0.013610833525685484,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "trec-covid",
+   "selector": "OpenAI DM",
+   "orderer": "DeepSeek",
+   "a": 0.0016013439584549038,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "trec-covid",
+   "selector": "Jev",
+   "orderer": "DeepSeek",
+   "a": 0.011014171125728445,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "trec-covid",
+   "selector": "OpenAI DM",
+   "orderer": "Jev",
+   "a": -0.00941282716727354,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "trec-covid",
+   "selector": "Jev",
+   "orderer": "OpenAI DM",
+   "a": 0.00941282716727354,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "nfcorpus",
+   "selector": "OpenAI DM",
+   "orderer": "DeepSeek",
+   "a": 0.013359529767242417,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "nfcorpus",
+   "selector": "Jev",
+   "orderer": "DeepSeek",
+   "a": 0.016071904326694586,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "nfcorpus",
+   "selector": "OpenAI DM",
+   "orderer": "Jev",
+   "a": -0.0027123745594521687,
+   "pred_gain_positive": true
+  },
+  {
+   "collection": "nfcorpus",
+   "selector": "Jev",
+   "orderer": "OpenAI DM",
+   "a": 0.0027123745594521687,
+   "pred_gain_positive": true
+  }
+ ]
+}

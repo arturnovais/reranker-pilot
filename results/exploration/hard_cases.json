@@ -1,0 +1,130 @@
+{
+ "own_negative": {
+  "regulation": {
+   "OpenAI": {
+    "questions": 257,
+    "correct_above": 0.9513618677042801,
+    "ties": 17,
+    "mean_correct": 0.9842801556420233,
+    "mean_negative": 0.4559143968871595
+   },
+   "OpenAI, whole list in one call": {
+    "questions": 257,
+    "correct_above": 0.9552529182879378,
+    "ties": 13,
+    "mean_correct": 0.5798054474708171,
+    "mean_negative": 0.01416342412451362
+   },
+   "Jev": {
+    "questions": 257,
+    "correct_above": 0.9455252918287937,
+    "ties": 0,
+    "mean_correct": 0.9334241245136188,
+    "mean_negative": 0.4376653696498054
+   },
+   "Jev, whole list in one call": {
+    "questions": 257,
+    "correct_above": 0.9630350194552529,
+    "ties": 7,
+    "mean_correct": 0.5861478599221789,
+    "mean_negative": 0.015252918287937744
+   }
+  },
+  "aneel": {
+   "OpenAI": {
+    "questions": 258,
+    "correct_above": 0.9244186046511628,
+    "ties": 15,
+    "mean_correct": 0.9745736434108527,
+    "mean_negative": 0.4004651162790698
+   },
+   "OpenAI, whole list in one call": {
+    "questions": 258,
+    "correct_above": 0.937984496124031,
+    "ties": 10,
+    "mean_correct": 0.6395736434108527,
+    "mean_negative": 0.031395348837209305
+   }
+  }
+ },
+ "length_of_correct_passage": {
+  "CE": {
+   "up to 511 tokens": {
+    "questions": 162,
+    "ndcg": 0.8273831375473396,
+    "interval": [
+     0.7860384396644554,
+     0.8680203935045706
+    ]
+   },
+   "512 to 1,023": {
+    "questions": 203,
+    "ndcg": 0.7805119804210299,
+    "interval": [
+     0.7386641770170103,
+     0.8222748276757793
+    ]
+   },
+   "1,024 or more": {
+    "questions": 35,
+    "ndcg": 0.7272757634143933,
+    "interval": [
+     0.6351066541777939,
+     0.8129356578029597
+    ]
+   }
+  },
+  "OpenAI": {
+   "up to 511 tokens": {
+    "questions": 162,
+    "ndcg": 0.8165250006257434,
+    "interval": [
+     0.7772670960457668,
+     0.8544437551311289
+    ]
+   },
+   "512 to 1,023": {
+    "questions": 203,
+    "ndcg": 0.7756452314305485,
+    "interval": [
+     0.7366872730792414,
+     0.8168750587074729
+    ]
+   },
+   "1,024 or more": {
+    "questions": 35,
+    "ndcg": 0.7511316481289504,
+    "interval": [
+     0.6614145485772275,
+     0.8345157716948562
+    ]
+   }
+  },
+  "Jev": {
+   "up to 511 tokens": {
+    "questions": 162,
+    "ndcg": 0.7861810773833913,
+    "interval": [
+     0.7471966577921649,
+     0.8268698428158976
+    ]
+   },
+   "512 to 1,023": {
+    "questions": 203,
+    "ndcg": 0.7985677075672852,
+    "interval": [
+     0.7578872095985791,
+     0.8395116179442614
+    ]
+   },
+   "1,024 or more": {
+    "questions": 35,
+    "ndcg": 0.7660139771185686,
+    "interval": [
+     0.6703244261020369,
+     0.8550558424371373
+    ]
+   }
+  }
+ }
+}

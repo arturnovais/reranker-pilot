@@ -1,0 +1,440 @@
+{
+ "search wording": {
+  "regulation, native": {
+   "queries": 400,
+   "CE": 0.7948366300691047,
+   "DM": {
+    "original": 0.7833121764185432,
+    "variant": 0.781616784913152,
+    "p_variant_against_original": 0.8618138186181382,
+    "verdict_original": 0,
+    "verdict_variant": 0
+   },
+   "Selection": {
+    "original": 0.818154404071152,
+    "variant": 0.8133264160312512,
+    "p_variant_against_original": 0.3361663833616638,
+    "verdict_original": 1,
+    "verdict_variant": 1
+   }
+  },
+  "juristcu, native": {
+   "queries": 150,
+   "CE": 0.7737474128600307,
+   "DM": {
+    "original": 0.6288139728153124,
+    "variant": 0.6712106961076924,
+    "p_variant_against_original": 9.999000099990002e-05,
+    "verdict_original": -1,
+    "verdict_variant": -1
+   },
+   "Selection": {
+    "original": 0.7597128210969262,
+    "variant": 0.7738672666990216,
+    "p_variant_against_original": 0.009299070092990702,
+    "verdict_original": -1,
+    "verdict_variant": 0
+   }
+  },
+  "quati, native": {
+   "queries": 49,
+   "CE": 0.6638811534743424,
+   "DM": {
+    "original": 0.8072265542678282,
+    "variant": 0.8106049344484365,
+    "p_variant_against_original": 0.792020797920208,
+    "verdict_original": 1,
+    "verdict_variant": 1
+   },
+   "Selection": {
+    "original": 0.8153314393892415,
+    "variant": 0.7797680754628838,
+    "p_variant_against_original": 0.0020997900209979003,
+    "verdict_original": 1,
+    "verdict_variant": 1
+   }
+  },
+  "normastcu, native": {
+   "queries": 46,
+   "CE": 0.37081044973034377,
+   "DM": {
+    "original": 0.35049718146250547,
+    "variant": 0.41469753450002755,
+    "p_variant_against_original": 0.013898610138986101,
+    "verdict_original": 0,
+    "verdict_variant": 0
+   },
+   "Selection": {
+    "original": 0.40001512688432844,
+    "variant": 0.41868180940657973,
+    "p_variant_against_original": 0.15008499150084992,
+    "verdict_original": 0,
+    "verdict_variant": 1
+   }
+  },
+  "normastcu, judged only": {
+   "queries": 46,
+   "CE": 0.6915630021075987,
+   "DM": {
+    "original": 0.6971321024402762,
+    "variant": 0.7337087686381113,
+    "p_variant_against_original": 0.0131986801319868,
+    "verdict_original": 0,
+    "verdict_variant": 1
+   },
+   "Selection": {
+    "original": 0.7085476143239177,
+    "variant": 0.7194973193406006,
+    "p_variant_against_original": 0.35176482351764826,
+    "verdict_original": 0,
+    "verdict_variant": 0
+   }
+  },
+  "ulysses, native": {
+   "queries": 646,
+   "CE": 0.644540073738639,
+   "DM": {
+    "original": 0.6126946544318379,
+    "variant": 0.6303064111194034,
+    "p_variant_against_original": 0.00019998000199980003,
+    "verdict_original": -1,
+    "verdict_variant": 0
+   },
+   "Selection": {
+    "original": 0.6370036751702068,
+    "variant": 0.6385835641230603,
+    "p_variant_against_original": 0.6875312468753124,
+    "verdict_original": 0,
+    "verdict_variant": 0
+   }
+  },
+  "ulysses, judged only": {
+   "queries": 646,
+   "CE": 0.8053637447986035,
+   "DM": {
+    "original": 0.8259648842866343,
+    "variant": 0.8275494524232151,
+    "p_variant_against_original": 0.5241475852414759,
+    "verdict_original": 1,
+    "verdict_variant": 1
+   },
+   "Selection": {
+    "original": 0.8263752495654703,
+    "variant": 0.8270106797416423,
+    "p_variant_against_original": 0.81001899810019,
+    "verdict_original": 1,
+    "verdict_variant": 1
+   }
+  },
+  "trecdl, native": {
+   "queries": 97,
+   "CE": 0.6165074144005432,
+   "DM": {
+    "original": 0.6156532385828714,
+    "variant": 0.6157376521303152,
+    "p_variant_against_original": 0.9894010598940106,
+    "verdict_original": 0,
+    "verdict_variant": 0
+   },
+   "Selection": {
+    "original": 0.624932852302156,
+    "variant": 0.6192428144112063,
+    "p_variant_against_original": 0.28947105289471053,
+    "verdict_original": 0,
+    "verdict_variant": 0
+   }
+  },
+  "bsard, native": {
+   "queries": 222,
+   "CE": 0.38363786015057777,
+   "DM": {
+    "original": 0.5063215555197553,
+    "variant": 0.5231936680075974,
+    "p_variant_against_original": 0.014698530146985302,
+    "verdict_original": 1,
+    "verdict_variant": 1
+   },
+   "Selection": {
+    "original": 0.5058827837190977,
+    "variant": 0.5136465415467224,
+    "p_variant_against_original": 0.294970502949705,
+    "verdict_original": 1,
+    "verdict_variant": 1
+   }
+  }
+ },
+ "Portuguese": {
+  "regulation, native": {
+   "queries": 400,
+   "CE": 0.7948366300691047,
+   "DM": {
+    "original": 0.7833121764185432,
+    "variant": 0.7715544743835702,
+    "p_variant_against_original": 0.15008499150084992,
+    "verdict_original": 0,
+    "verdict_variant": 0
+   },
+   "Selection": {
+    "original": 0.818154404071152,
+    "variant": 0.8155703964605598,
+    "p_variant_against_original": 0.5957404259574043,
+    "verdict_original": 1,
+    "verdict_variant": 1
+   }
+  },
+  "normastcu, native": {
+   "queries": 46,
+   "CE": 0.37081044973034377,
+   "DM": {
+    "original": 0.35049718146250547,
+    "variant": 0.3431128301712116,
+    "p_variant_against_original": 0.6177382261773823,
+    "verdict_original": 0,
+    "verdict_variant": 0
+   },
+   "Selection": {
+    "original": 0.40001512688432844,
+    "variant": 0.4039374841701288,
+    "p_variant_against_original": 0.7071292870712929,
+    "verdict_original": 0,
+    "verdict_variant": 1
+   }
+  },
+  "normastcu, judged only": {
+   "queries": 46,
+   "CE": 0.6915630021075987,
+   "DM": {
+    "original": 0.6971321024402762,
+    "variant": 0.6954000063053097,
+    "p_variant_against_original": 0.8852114788521148,
+    "verdict_original": 0,
+    "verdict_variant": 0
+   },
+   "Selection": {
+    "original": 0.7085476143239177,
+    "variant": 0.7074746352840385,
+    "p_variant_against_original": 0.9312068793120688,
+    "verdict_original": 0,
+    "verdict_variant": 0
+   }
+  },
+  "ulysses, native": {
+   "queries": 646,
+   "CE": 0.644540073738639,
+   "DM": {
+    "original": 0.6126946544318379,
+    "variant": 0.6091446685522651,
+    "p_variant_against_original": 0.42955704429557046,
+    "verdict_original": -1,
+    "verdict_variant": -1
+   },
+   "Selection": {
+    "original": 0.6370036751702068,
+    "variant": 0.6363264604778938,
+    "p_variant_against_original": 0.8577142285771423,
+    "verdict_original": 0,
+    "verdict_variant": 0
+   }
+  },
+  "ulysses, judged only": {
+   "queries": 646,
+   "CE": 0.8053637447986035,
+   "DM": {
+    "original": 0.8259648842866343,
+    "variant": 0.8252472776914895,
+    "p_variant_against_original": 0.7434256574342566,
+    "verdict_original": 1,
+    "verdict_variant": 1
+   },
+   "Selection": {
+    "original": 0.8263752495654703,
+    "variant": 0.8274571241726164,
+    "p_variant_against_original": 0.6121387861213878,
+    "verdict_original": 1,
+    "verdict_variant": 1
+   }
+  },
+  "trecdl-pt, native": {
+   "queries": 97,
+   "CE": 0.5920683511184865,
+   "DM": {
+    "original": 0.6058002209089246,
+    "variant": 0.5861049438900761,
+    "p_variant_against_original": 0.0015998400159984002,
+    "verdict_original": 0,
+    "verdict_variant": 0
+   },
+   "Selection": {
+    "original": 0.6128488479836236,
+    "variant": 0.6025686991271265,
+    "p_variant_against_original": 0.012198780121987801,
+    "verdict_original": 1,
+    "verdict_variant": 0
+   }
+  }
+ },
+ "list-wise": {
+  "regulation, native": {
+   "queries": 398,
+   "CE": 0.7988307839890498,
+   "DM": {
+    "original": 0.7872484185110987,
+    "variant": 0.7792355793091462,
+    "p_variant_against_original": 0.47785221477852213,
+    "verdict_original": 0,
+    "verdict_variant": 0
+   },
+   "Selection": {
+    "original": 0.8222657327348262,
+    "variant": 0.7792355793091462,
+    "p_variant_against_original": 0.00019998000199980003,
+    "verdict_original": 1,
+    "verdict_variant": 0
+   }
+  },
+  "aneel, native": {
+   "queries": 400,
+   "CE": 0.698047558636562,
+   "DM": {
+    "original": 0.6964102724520057,
+    "variant": 0.7014119015773591,
+    "p_variant_against_original": 0.6591340865913409,
+    "verdict_original": 0,
+    "verdict_variant": 0
+   },
+   "Selection": {
+    "original": 0.7164255031828969,
+    "variant": 0.7014119015773591,
+    "p_variant_against_original": 0.18538146185381463,
+    "verdict_original": 1,
+    "verdict_variant": 0
+   }
+  },
+  "juristcu, native": {
+   "queries": 150,
+   "CE": 0.7737474128600307,
+   "DM": {
+    "original": 0.6288139728153124,
+    "variant": 0.6098771228683976,
+    "p_variant_against_original": 0.21887811218878112,
+    "verdict_original": -1,
+    "verdict_variant": -1
+   },
+   "Selection": {
+    "original": 0.7597128210969262,
+    "variant": 0.6098771228683976,
+    "p_variant_against_original": 9.999000099990002e-05,
+    "verdict_original": -1,
+    "verdict_variant": -1
+   }
+  },
+  "quati, native": {
+   "queries": 49,
+   "CE": 0.6638811534743424,
+   "DM": {
+    "original": 0.8072265542678282,
+    "variant": 0.6024438757494085,
+    "p_variant_against_original": 9.999000099990002e-05,
+    "verdict_original": 1,
+    "verdict_variant": -1
+   },
+   "Selection": {
+    "original": 0.8153314393892415,
+    "variant": 0.6024438757494085,
+    "p_variant_against_original": 9.999000099990002e-05,
+    "verdict_original": 1,
+    "verdict_variant": -1
+   }
+  },
+  "msmarco, native": {
+   "queries": 399,
+   "CE": 0.8164463364655277,
+   "DM": {
+    "original": 0.7604768308110955,
+    "variant": 0.7801942179578261,
+    "p_variant_against_original": 0.0374962503749625,
+    "verdict_original": -1,
+    "verdict_variant": -1
+   },
+   "Selection": {
+    "original": 0.794149287829434,
+    "variant": 0.7801942179578261,
+    "p_variant_against_original": 0.13058694130586943,
+    "verdict_original": -1,
+    "verdict_variant": -1
+   }
+  },
+  "trecdl, native": {
+   "queries": 97,
+   "CE": 0.6165074144005432,
+   "DM": {
+    "original": 0.6156532385828714,
+    "variant": 0.563624827630544,
+    "p_variant_against_original": 9.999000099990002e-05,
+    "verdict_original": 0,
+    "verdict_variant": -1
+   },
+   "Selection": {
+    "original": 0.624932852302156,
+    "variant": 0.563624827630544,
+    "p_variant_against_original": 9.999000099990002e-05,
+    "verdict_original": 0,
+    "verdict_variant": -1
+   }
+  },
+  "bsard, native": {
+   "queries": 221,
+   "CE": 0.38537377806981116,
+   "DM": {
+    "original": 0.5086126032822882,
+    "variant": 0.5164064339534773,
+    "p_variant_against_original": 0.4824517548245176,
+    "verdict_original": 1,
+    "verdict_variant": 1
+   },
+   "Selection": {
+    "original": 0.5081718460888673,
+    "variant": 0.5164064339534773,
+    "p_variant_against_original": 0.4781521847815218,
+    "verdict_original": 1,
+    "verdict_variant": 1
+   }
+  },
+  "scifact, native": {
+   "queries": 299,
+   "CE": 0.7523516952027751,
+   "DM": {
+    "original": 0.7850321331353791,
+    "variant": 0.7915978885738836,
+    "p_variant_against_original": 0.5282471752824718,
+    "verdict_original": 1,
+    "verdict_variant": 1
+   },
+   "Selection": {
+    "original": 0.7882647899506491,
+    "variant": 0.7915978885738836,
+    "p_variant_against_original": 0.748025197480252,
+    "verdict_original": 1,
+    "verdict_variant": 1
+   }
+  },
+  "trec-covid, native": {
+   "queries": 50,
+   "CE": 0.7230292002134145,
+   "DM": {
+    "original": 0.7293052431588339,
+    "variant": 0.6975785376966125,
+    "p_variant_against_original": 0.09959004099590041,
+    "verdict_original": 0,
+    "verdict_variant": 0
+   },
+   "Selection": {
+    "original": 0.7300456282223625,
+    "variant": 0.6975785376966125,
+    "p_variant_against_original": 0.08039196080391961,
+    "verdict_original": 0,
+    "verdict_variant": 0
+   }
+  }
+ }
+}

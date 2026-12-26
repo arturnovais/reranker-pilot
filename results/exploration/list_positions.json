@@ -1,0 +1,188 @@
+{
+ "placed_on_purpose": {
+  "methods": {
+   "as given": {
+    "calls": 1,
+    "chosen": {
+     "1": 0.67,
+     "15": 0.54,
+     "30": 0.47
+    },
+    "p_first_against_last": 0.00019998000199980003
+   },
+   "averaged with the reversed list": {
+    "calls": 2,
+    "chosen": {
+     "1": 0.58,
+     "15": 0.61,
+     "30": 0.61
+    },
+    "p_first_against_last": 0.551044895510449
+   },
+   "averaged with two random lists": {
+    "calls": 3,
+    "chosen": {
+     "1": 0.67,
+     "15": 0.6,
+     "30": 0.56
+    },
+    "p_first_against_last": 0.003999600039996
+   },
+   "divided by the bias of each position": {
+    "calls": 1,
+    "chosen": {
+     "1": 0.63,
+     "15": 0.53,
+     "30": 0.44
+    },
+    "p_first_against_last": 0.00029997000299970003
+   }
+  },
+  "bias_by_position": [
+   1.649999999999998,
+   1.982999999999999,
+   0.9914999999999993,
+   1.3589999999999993,
+   0.9929999999999991,
+   0.8534999999999997,
+   1.2674999999999996,
+   0.710999999999999,
+   1.0424999999999989,
+   1.1984999999999988,
+   1.2659999999999991,
+   0.5339999999999994,
+   0.7544999999999987,
+   1.3109999999999993,
+   0.9434999999999989,
+   0.8459999999999995,
+   0.44099999999999945,
+   0.7529999999999997,
+   0.8954999999999989,
+   0.7649999999999996,
+   0.5819999999999992,
+   0.8384999999999997,
+   1.1069999999999984,
+   0.8444999999999989,
+   1.1894999999999987,
+   0.5534999999999997,
+   0.7814999999999991,
+   0.8009999999999985,
+   1.3514999999999984,
+   1.391999999999998
+  ]
+ },
+ "usual_candidates": {
+  "regulation, qrels": {
+   "queries": 398,
+   "ndcg": {
+    "one passage per call": 0.7872484185110987,
+    "forward": 0.7792355793091462,
+    "reversed": 0.7537167089596303,
+    "average of both": 0.7848724256069911,
+    "forward, divided by the bias of each position": 0.7655321389142172
+   },
+   "p_against_forward": {
+    "one passage per call": 0.47785221477852213,
+    "reversed": 0.0413958604139586,
+    "average of both": 0.40445955404459555,
+    "forward, divided by the bias of each position": 0.0004999500049995
+   },
+   "forward": {
+    "probability_on_first_5": 0.7660301507537692,
+    "probability_on_last_5": 0.020201005025125642,
+    "first_position_chosen": 0.44974874371859297,
+    "last_position_chosen": 0.0
+   },
+   "reversed": {
+    "probability_on_first_5": 0.03153266331658288,
+    "probability_on_last_5": 0.6887437185929652,
+    "first_position_chosen": 0.005025125628140704,
+    "last_position_chosen": 0.314070351758794
+   },
+   "best_passage_changes": 0.3793969849246231
+  },
+  "regulation, qrels_adj": {
+   "queries": 398,
+   "ndcg": {
+    "one passage per call": 0.940168478679139,
+    "forward": 0.8629023297926598,
+    "reversed": 0.7970023926762262,
+    "average of both": 0.8741447223848152,
+    "forward, divided by the bias of each position": 0.8507213489852127
+   },
+   "p_against_forward": {
+    "one passage per call": 9.999000099990002e-05,
+    "reversed": 9.999000099990002e-05,
+    "average of both": 9.999000099990002e-05,
+    "forward, divided by the bias of each position": 9.999000099990002e-05
+   },
+   "forward": {
+    "probability_on_first_5": 0.7660301507537692,
+    "probability_on_last_5": 0.020201005025125642,
+    "first_position_chosen": 0.44974874371859297,
+    "last_position_chosen": 0.0
+   },
+   "reversed": {
+    "probability_on_first_5": 0.03153266331658288,
+    "probability_on_last_5": 0.6887437185929652,
+    "first_position_chosen": 0.005025125628140704,
+    "last_position_chosen": 0.314070351758794
+   },
+   "best_passage_changes": 0.3793969849246231
+  },
+  "trecdl, qrels": {
+   "queries": 96,
+   "ndcg": {
+    "one passage per call": 0.6220662931514429,
+    "forward": 0.5694959195850289,
+    "reversed": 0.5190244160249207,
+    "average of both": 0.5746939723950881
+   },
+   "p_against_forward": {
+    "one passage per call": 9.999000099990002e-05,
+    "reversed": 0.00039996000399960006,
+    "average of both": 0.44565543445655437
+   },
+   "forward": {
+    "probability_on_first_5": 0.4569791666666665,
+    "probability_on_last_5": 0.04729166666666669,
+    "first_position_chosen": 0.14583333333333334,
+    "last_position_chosen": 0.0
+   },
+   "reversed": {
+    "probability_on_first_5": 0.09145833333333334,
+    "probability_on_last_5": 0.2966666666666665,
+    "first_position_chosen": 0.03125,
+    "last_position_chosen": 0.07291666666666667
+   },
+   "best_passage_changes": 0.6354166666666666
+  },
+  "bsard, qrels": {
+   "queries": 221,
+   "ndcg": {
+    "one passage per call": 0.5086126032822882,
+    "forward": 0.5164064339534773,
+    "reversed": 0.5021462762707555,
+    "average of both": 0.5297461106129181
+   },
+   "p_against_forward": {
+    "one passage per call": 0.4824517548245176,
+    "reversed": 0.12188781121887811,
+    "average of both": 0.0093990600939906
+   },
+   "forward": {
+    "probability_on_first_5": 0.4600452488687785,
+    "probability_on_last_5": 0.055610859728506774,
+    "first_position_chosen": 0.19909502262443438,
+    "last_position_chosen": 0.00904977375565611
+   },
+   "reversed": {
+    "probability_on_first_5": 0.05004524886877825,
+    "probability_on_last_5": 0.4731674208144799,
+    "first_position_chosen": 0.013574660633484163,
+    "last_position_chosen": 0.2081447963800905
+   },
+   "best_passage_changes": 0.21266968325791855
+  }
+ }
+}

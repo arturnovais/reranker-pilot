@@ -1,0 +1,108 @@
+{
+ "judge_confusion_propagated": {
+  "confusion": [
+   [
+    0.952191235059761,
+    0.043824701195219126,
+    0.00398406374501992
+   ],
+   [
+    0.48500517063081694,
+    0.31747673216132366,
+    0.19751809720785937
+   ],
+   [
+    0.1065989847715736,
+    0.20812182741116753,
+    0.6852791878172588
+   ]
+  ],
+  "minus_ce": {
+   "DM": {
+    "with the judge's grades": 0.06254890964105343,
+    "mean": 0.03986687976278584,
+    "interval": [
+     0.03223173024027046,
+     0.04794181635709854
+    ],
+    "share_positive": 1.0
+   },
+   "Selection": {
+    "with the judge's grades": 0.05969589800074232,
+    "mean": 0.04228852245557864,
+    "interval": [
+     0.03520256748980746,
+     0.04977963720666118
+    ],
+    "share_positive": 1.0
+   }
+  }
+ },
+ "lowered_grades": {
+  "documents": 1753,
+  "by_share": {
+   "0.06": {
+    "CE": 0.7891849983057296,
+    "DM": 0.8444400600226196,
+    "Selection": 0.8428667333060629,
+    "largest_p_of_dm_against_ce": 9.999000099990002e-05
+   },
+   "0.1": {
+    "CE": 0.7901808211474466,
+    "DM": 0.8406422074890344,
+    "Selection": 0.8398457844094056,
+    "largest_p_of_dm_against_ce": 9.999000099990002e-05
+   },
+   "1.0": {
+    "CE": 0.8186635741471372,
+    "DM": 0.7551861071252376,
+    "Selection": 0.773384188944493,
+    "largest_p_of_dm_against_ce": 9.999000099990002e-05
+   }
+  }
+ },
+ "bpref_on_human_labels": {
+  "1": {
+   "CE": 0.6985620365902874,
+   "DM": 0.7330366105772452,
+   "Selection": 0.7325164375957719,
+   "p_of_dm_against_ce": 9.999000099990002e-05
+  },
+  "2": {
+   "CE": 0.6723431640822944,
+   "DM": 0.7366355876410225,
+   "Selection": 0.7341092271255314,
+   "p_of_dm_against_ce": 9.999000099990002e-05
+  }
+ },
+ "audit_of_regulation": {
+  "by_stratum": {
+   "gold": {
+    "candidates": 387,
+    "graded": 60,
+    "mean_grade": 2.9166666666666665,
+    "relevant": 1.0
+   },
+   "high": {
+    "candidates": 859,
+    "graded": 120,
+    "mean_grade": 2.533333333333333,
+    "relevant": 0.875
+   },
+   "mid": {
+    "candidates": 674,
+    "graded": 60,
+    "mean_grade": 1.65,
+    "relevant": 0.55
+   },
+   "low": {
+    "candidates": 10080,
+    "graded": 60,
+    "mean_grade": 0.6,
+    "relevant": 0.03333333333333333
+   }
+  },
+  "calibration_error_with_the_judge": 0.0348010752688172,
+  "calibration_error_with_the_original_labels": 0.10946774193548386
+ }
+}

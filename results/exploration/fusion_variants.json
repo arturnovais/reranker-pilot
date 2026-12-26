@@ -1,0 +1,392 @@
+{
+ "reciprocal_ranks": {
+  "regulation": {
+   "cross-encoder": 0.7948366300691047,
+   "rrf": 0.8161271331394551,
+   "selection": 0.818154404071152,
+   "p_against_ce": 0.0040995900409959,
+   "p_against_selection": 0.7842215778422158,
+   "against_ce": 1,
+   "against_selection": 0
+  },
+  "aneel": {
+   "cross-encoder": 0.698047558636562,
+   "rrf": 0.7307300069450733,
+   "selection": 0.7164255031828969,
+   "p_against_ce": 0.00029997000299970003,
+   "p_against_selection": 0.050994900509949,
+   "against_ce": 1,
+   "against_selection": 0
+  },
+  "juristcu": {
+   "cross-encoder": 0.7737474128600307,
+   "rrf": 0.7511494466136014,
+   "selection": 0.7597128210969262,
+   "p_against_ce": 0.009499050094990502,
+   "p_against_selection": 0.35096490350964904,
+   "against_ce": -1,
+   "against_selection": 0
+  },
+  "quati": {
+   "cross-encoder": 0.6638811534743424,
+   "rrf": 0.8100026619221576,
+   "selection": 0.8153314393892415,
+   "p_against_ce": 9.999000099990002e-05,
+   "p_against_selection": 0.7544245575442455,
+   "against_ce": 1,
+   "against_selection": 0
+  },
+  "msmarco": {
+   "cross-encoder": 0.8144052206243638,
+   "rrf": 0.8046971473927326,
+   "selection": 0.7921639146098604,
+   "p_against_ce": 0.0918908109189081,
+   "p_against_selection": 0.09109089091090891,
+   "against_ce": 0,
+   "against_selection": 0
+  },
+  "normastcu": {
+   "cross-encoder": 0.37081044973034377,
+   "rrf": 0.3640797854180759,
+   "selection": 0.40001512688432844,
+   "p_against_ce": 0.7409259074092591,
+   "p_against_selection": 0.05469453054694531,
+   "against_ce": 0,
+   "against_selection": 0
+  },
+  "ulysses": {
+   "cross-encoder": 0.644540073738639,
+   "rrf": 0.6554763124392022,
+   "selection": 0.6370036751702068,
+   "p_against_ce": 0.016798320167983202,
+   "p_against_selection": 0.00029997000299970003,
+   "against_ce": 1,
+   "against_selection": 1
+  },
+  "trecdl-pt": {
+   "cross-encoder": 0.5920683511184865,
+   "rrf": 0.6193090411665378,
+   "selection": 0.6128488479836236,
+   "p_against_ce": 0.0012998700129987,
+   "p_against_selection": 0.27917208279172084,
+   "against_ce": 1,
+   "against_selection": 0
+  },
+  "trecdl": {
+   "cross-encoder": 0.6165074144005432,
+   "rrf": 0.6309389521469875,
+   "selection": 0.624932852302156,
+   "p_against_ce": 0.020397960203979604,
+   "p_against_selection": 0.22997700229977003,
+   "against_ce": 1,
+   "against_selection": 0
+  },
+  "bsard": {
+   "cross-encoder": 0.38363786015057777,
+   "rrf": 0.4780335960136502,
+   "selection": 0.5058827837190977,
+   "p_against_ce": 9.999000099990002e-05,
+   "p_against_selection": 0.005599440055994401,
+   "against_ce": 1,
+   "against_selection": -1
+  },
+  "scifact": {
+   "cross-encoder": 0.7531771895520992,
+   "rrf": 0.7744891162047981,
+   "selection": 0.7856372406508135,
+   "p_against_ce": 0.019598040195980403,
+   "p_against_selection": 0.1693830616938306,
+   "against_ce": 1,
+   "against_selection": 0
+  },
+  "trec-covid": {
+   "cross-encoder": 0.7230292002134145,
+   "rrf": 0.7370578057678753,
+   "selection": 0.7300456282223625,
+   "p_against_ce": 0.22967703229677033,
+   "p_against_selection": 0.37096290370962903,
+   "against_ce": 0,
+   "against_selection": 0
+  },
+  "nfcorpus": {
+   "cross-encoder": 0.3397650412360751,
+   "rrf": 0.3545754084792826,
+   "selection": 0.35974917850117066,
+   "p_against_ce": 0.0004999500049995,
+   "p_against_selection": 0.21257874212578742,
+   "against_ce": 1,
+   "against_selection": 0
+  }
+ },
+ "wins_and_losses": {
+  "against_ce": [
+   9,
+   1
+  ],
+  "against_selection": [
+   1,
+   1
+  ]
+ },
+ "sum_of_ranks": {
+  "OpenAI": {
+   "regulation": {
+    "gain": 0.020270566830895453,
+    "p": 0.005099490050994901,
+    "rank_correlation": 0.6637469974126793
+   },
+   "aneel": {
+    "gain": 0.032531318599541836,
+    "p": 0.00019998000199980003,
+    "rank_correlation": 0.5742510238663807
+   },
+   "juristcu": {
+    "gain": -0.02497401106949393,
+    "p": 0.004399560043995601,
+    "rank_correlation": 0.701529048514259
+   },
+   "quati": {
+    "gain": 0.14670823242223707,
+    "p": 9.999000099990002e-05,
+    "rank_correlation": 0.7010119369534309
+   },
+   "msmarco": {
+    "gain": -0.01138130449158048,
+    "p": 0.059194080591940805,
+    "rank_correlation": 0.5579312033878323
+   },
+   "normastcu": {
+    "gain": -0.00693122715857919,
+    "p": 0.7348265173482652,
+    "rank_correlation": 0.6643680839478663
+   },
+   "ulysses": {
+    "gain": 0.014244884272183289,
+    "p": 0.0017998200179982,
+    "rank_correlation": 0.5951686731259095
+   },
+   "trecdl-pt": {
+    "gain": 0.02802538122087883,
+    "p": 0.00039996000399960006,
+    "rank_correlation": 0.6787267511281998
+   },
+   "trecdl": {
+    "gain": 0.014085274917473689,
+    "p": 0.019498050194980503,
+    "rank_correlation": 0.7017465224899646
+   },
+   "bsard": {
+    "gain": 0.08574583061655966,
+    "p": 9.999000099990002e-05,
+    "rank_correlation": 0.5698720626177741
+   },
+   "scifact": {
+    "gain": 0.018369614007902713,
+    "p": 0.0392960703929607,
+    "rank_correlation": 0.4878812300465278
+   },
+   "trec-covid": {
+    "gain": 0.013217270223124689,
+    "p": 0.25907409259074093,
+    "rank_correlation": 0.6376946584862573
+   },
+   "nfcorpus": {
+    "gain": 0.013818912246248205,
+    "p": 0.0008999100089991,
+    "rank_correlation": 0.4858764660556147
+   }
+  },
+  "Jev": {
+   "regulation": {
+    "gain": 0.01862861198477217,
+    "p": 0.025297470252974703,
+    "rank_correlation": 0.6663269214880744
+   },
+   "aneel": {
+    "gain": 0.03793095876890218,
+    "p": 0.00019998000199980003,
+    "rank_correlation": 0.5823585063168325
+   },
+   "juristcu": {
+    "gain": -0.050094414836962975,
+    "p": 9.999000099990002e-05,
+    "rank_correlation": 0.6719415179463342
+   },
+   "quati": {
+    "gain": 0.14104242318912819,
+    "p": 9.999000099990002e-05,
+    "rank_correlation": 0.7560639155979887
+   },
+   "msmarco": {
+    "gain": -0.011558031558224213,
+    "p": 0.0750924907509249,
+    "rank_correlation": 0.6141236523601039
+   },
+   "normastcu": {
+    "gain": 0.014144244313770982,
+    "p": 0.4881511848815118,
+    "rank_correlation": 0.677535605888852
+   },
+   "ulysses": {
+    "gain": 0.010801703711422195,
+    "p": 0.026297370262973702,
+    "rank_correlation": 0.6296726580301298
+   },
+   "trecdl-pt": {
+    "gain": 0.02643598297506511,
+    "p": 0.006299370062993701,
+    "rank_correlation": 0.6934186804334296
+   },
+   "trecdl": {
+    "gain": 0.01583768044950673,
+    "p": 0.0273972602739726,
+    "rank_correlation": 0.7212183979986705
+   },
+   "bsard": {
+    "gain": 0.07090575978995683,
+    "p": 9.999000099990002e-05,
+    "rank_correlation": 0.5927713338049322
+   },
+   "scifact": {
+    "gain": 0.02791664831721874,
+    "p": 0.0015998400159984002,
+    "rank_correlation": 0.5232855072961955
+   },
+   "trec-covid": {
+    "gain": 0.025292287359591437,
+    "p": 0.0098990100989901,
+    "rank_correlation": 0.6475825970411198
+   },
+   "nfcorpus": {
+    "gain": 0.015863282065252005,
+    "p": 0.00019998000199980003,
+    "rank_correlation": 0.4930380090504271
+   }
+  },
+  "Qwen3-Reranker-0.6B": {
+   "regulation": {
+    "gain": -0.016223020490474194,
+    "p": 0.062993700629937,
+    "rank_correlation": 0.6959210233592882
+   },
+   "aneel": {
+    "gain": -0.013751562313202625,
+    "p": 0.17178282171782822,
+    "rank_correlation": 0.6477645837225114
+   },
+   "normastcu": {
+    "gain": -0.0029553634126977535,
+    "p": 0.8520147985201479,
+    "rank_correlation": 0.6937496943356339
+   },
+   "ulysses": {
+    "gain": -0.01085161075531238,
+    "p": 0.0282971702829717,
+    "rank_correlation": 0.6332921265113712
+   },
+   "trecdl": {
+    "gain": -0.002532365054420116,
+    "p": 0.6187381261873812,
+    "rank_correlation": 0.7889996410935509
+   },
+   "bsard": {
+    "gain": 0.005949807022887887,
+    "p": 0.541045895410459,
+    "rank_correlation": 0.6289992753858299
+   }
+  },
+  "Qwen3.5-4B": {
+   "trecdl": {
+    "gain": 0.006477717977011466,
+    "p": 0.42695730426957307,
+    "rank_correlation": 0.5922545513050581
+   }
+  },
+  "DeepSeek V4 Flash": {
+   "regulation": {
+    "gain": 0.002393926188514195,
+    "p": 0.7867213278672133,
+    "rank_correlation": 0.565922830873574
+   },
+   "msmarco": {
+    "gain": -0.020397569228642998,
+    "p": 0.008799120087991202,
+    "rank_correlation": 0.41780514464977486
+   },
+   "normastcu": {
+    "gain": 0.003164597589142948,
+    "p": 0.886011398860114,
+    "rank_correlation": 0.570984911439276
+   },
+   "ulysses": {
+    "gain": 0.0007743978830080378,
+    "p": 0.9102089791020898,
+    "rank_correlation": 0.5599506136554134
+   },
+   "trecdl": {
+    "gain": 0.019637732739268055,
+    "p": 0.007899210078992101,
+    "rank_correlation": 0.6223941073547363
+   },
+   "bsard": {
+    "gain": 0.07216546863965456,
+    "p": 9.999000099990002e-05,
+    "rank_correlation": 0.47131396740730164
+   },
+   "scifact": {
+    "gain": -0.004855621357522488,
+    "p": 0.6832316768323168,
+    "rank_correlation": 0.3651227289581016
+   },
+   "trec-covid": {
+    "gain": 0.028524613855985703,
+    "p": 0.0018998100189981002,
+    "rank_correlation": 0.578311904324863
+   },
+   "nfcorpus": {
+    "gain": 0.01124142972618003,
+    "p": 0.016298370162983702,
+    "rank_correlation": 0.466930931483607
+   }
+  },
+  "Qwen3-Reranker-0.6B, generic instruction": {
+   "normastcu": {
+    "gain": -0.007488121493304356,
+    "p": 0.529047095290471,
+    "rank_correlation": 0.7424484645457794
+   },
+   "trecdl": {
+    "gain": -4.544532211736563e-05,
+    "p": 0.9927007299270073,
+    "rank_correlation": 0.8130201358894072
+   }
+  },
+  "hosted re-ranker": {
+   "regulation": {
+    "gain": 0.018549616109549527,
+    "p": 0.0040995900409959,
+    "rank_correlation": 0.8080199812328904
+   },
+   "normastcu": {
+    "gain": 0.03219956606512542,
+    "p": 0.0046995300469953,
+    "rank_correlation": 0.8067484014035798
+   },
+   "ulysses": {
+    "gain": 0.02523535304746749,
+    "p": 9.999000099990002e-05,
+    "rank_correlation": 0.7548164982815257
+   },
+   "trecdl": {
+    "gain": 0.01685703284240969,
+    "p": 9.999000099990002e-05,
+    "rank_correlation": 0.872349698844432
+   },
+   "bsard": {
+    "gain": 0.07038894709763582,
+    "p": 9.999000099990002e-05,
+    "rank_correlation": 0.6788670541112134
+   }
+  }
+ }
+}

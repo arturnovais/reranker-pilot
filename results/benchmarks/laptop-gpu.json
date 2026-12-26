@@ -1,0 +1,8 @@
+{
+ "device": "mps",
+ "pairs": 600,
+ "ms_per_pair": 101.1756304166435,
+ "seconds_per_query": {
+  "30": 4.383181686978787
+ }
+}

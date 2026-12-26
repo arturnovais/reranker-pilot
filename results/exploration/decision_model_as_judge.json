@@ -1,0 +1,142 @@
+{
+ "JurisTCU, published labels": {
+  "judge only": {
+   "sent_to_judge": 1.0,
+   "same_verdict": 0.9166666666666666,
+   "kappa": 0.8286106032906764
+  },
+  "0.05 to 0.95": {
+   "sent_to_judge": 0.6566666666666666,
+   "same_verdict": 0.9166666666666666,
+   "kappa": 0.8286106032906764
+  },
+  "0.1 to 0.9": {
+   "sent_to_judge": 0.5633333333333334,
+   "same_verdict": 0.9166666666666666,
+   "kappa": 0.8286106032906764
+  },
+  "0.2 to 0.8": {
+   "sent_to_judge": 0.2966666666666667,
+   "same_verdict": 0.92,
+   "kappa": 0.8347638500022949
+  },
+  "0.3 to 0.7": {
+   "sent_to_judge": 0.12333333333333334,
+   "same_verdict": 0.8966666666666666,
+   "kappa": 0.7880776592835658
+  },
+  "decision model only": {
+   "sent_to_judge": 0.0,
+   "same_verdict": 0.8666666666666667,
+   "kappa": 0.7269376052427979
+  }
+ },
+ "NormasTCU, mean of the auditors": {
+  "judge only": {
+   "sent_to_judge": 1.0,
+   "same_verdict": 0.7192118226600985,
+   "kappa": 0.45885337807423177
+  },
+  "0.05 to 0.95": {
+   "sent_to_judge": 0.1687192118226601,
+   "same_verdict": 0.7586206896551724,
+   "kappa": 0.49643410852713177
+  },
+  "0.1 to 0.9": {
+   "sent_to_judge": 0.13793103448275862,
+   "same_verdict": 0.7623152709359606,
+   "kappa": 0.5018246550956833
+  },
+  "0.2 to 0.8": {
+   "sent_to_judge": 0.08374384236453201,
+   "same_verdict": 0.7573891625615764,
+   "kappa": 0.48670260557053013
+  },
+  "0.3 to 0.7": {
+   "sent_to_judge": 0.050492610837438424,
+   "same_verdict": 0.7463054187192119,
+   "kappa": 0.46002621231979024
+  },
+  "decision model only": {
+   "sent_to_judge": 0.0,
+   "same_verdict": 0.7253694581280788,
+   "kappa": 0.4119305265072293
+  }
+ },
+ "Regulation-BR, judge, OpenAI": {
+  "judge only": {
+   "sent_to_judge": 1.0,
+   "same_verdict": 1.0,
+   "kappa": 1.0,
+   "kendall_tau_of_systems": 1.0
+  },
+  "0.05 to 0.95": {
+   "sent_to_judge": 0.7886616433440976,
+   "same_verdict": 0.9985647649802655,
+   "kappa": 0.994927268193468,
+   "kendall_tau_of_systems": 0.9084967320261439
+  },
+  "0.1 to 0.9": {
+   "sent_to_judge": 0.6690587250328908,
+   "same_verdict": 0.9967707212055974,
+   "kappa": 0.9885895385376209,
+   "kendall_tau_of_systems": 0.9084967320261439
+  },
+  "0.2 to 0.8": {
+   "sent_to_judge": 0.2531993780648248,
+   "same_verdict": 0.9831359885181199,
+   "kappa": 0.9407098546736352,
+   "kendall_tau_of_systems": 0.7647058823529412
+  },
+  "0.3 to 0.7": {
+   "sent_to_judge": 0.11529721325200334,
+   "same_verdict": 0.9623250807319699,
+   "kappa": 0.8670263805495797,
+   "kendall_tau_of_systems": 0.7385620915032681
+  },
+  "decision model only": {
+   "sent_to_judge": 0.0,
+   "same_verdict": 0.9198660447314915,
+   "kappa": 0.7166142662380203,
+   "kendall_tau_of_systems": 0.7124183006535948
+  }
+ },
+ "Regulation-BR, judge, Jev": {
+  "judge only": {
+   "sent_to_judge": 1.0,
+   "same_verdict": 1.0,
+   "kappa": 1.0,
+   "kendall_tau_of_systems": 1.0
+  },
+  "0.05 to 0.95": {
+   "sent_to_judge": 0.8699916277957183,
+   "same_verdict": 0.9991627795718215,
+   "kappa": 0.9970367706850767,
+   "kendall_tau_of_systems": 1.0
+  },
+  "0.1 to 0.9": {
+   "sent_to_judge": 0.7812462624088028,
+   "same_verdict": 0.9979667503887095,
+   "kappa": 0.9928236459344217,
+   "kendall_tau_of_systems": 0.9738562091503269
+  },
+  "0.2 to 0.8": {
+   "sent_to_judge": 0.5252960172228203,
+   "same_verdict": 0.9889965315153689,
+   "kappa": 0.9619585633736115,
+   "kendall_tau_of_systems": 0.8692810457516341
+  },
+  "0.3 to 0.7": {
+   "sent_to_judge": 0.28489415141729457,
+   "same_verdict": 0.9699796675038871,
+   "kappa": 0.9000080094184281,
+   "kendall_tau_of_systems": 0.8692810457516341
+  },
+  "decision model only": {
+   "sent_to_judge": 0.0,
+   "same_verdict": 0.8885300801339553,
+   "kappa": 0.6660504042647073,
+   "kendall_tau_of_systems": 0.8300653594771243
+  }
+ }
+}

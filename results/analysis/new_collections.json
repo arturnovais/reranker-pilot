@@ -1,0 +1,547 @@
+{
+ "OpenAI": {
+  "webis-touche2020": {
+   "queries": 49,
+   "first stage": 0.32588295883746915,
+   "CE": 0.34565827979491076,
+   "DM": 0.3120511228365929,
+   "Selection": 0.34810977994877246,
+   "Sum": 0.33593431709468435,
+   "accepted": 18.448979591836736,
+   "against_ce": {
+    "DM": 0,
+    "Sum": 0,
+    "Selection": 0
+   },
+   "selection_against_dm": 0
+  },
+  "fiqa": {
+   "queries": 200,
+   "first stage": 0.2789975301734237,
+   "CE": 0.3922273201057817,
+   "DM": 0.393282721729744,
+   "Selection": 0.41198847532736876,
+   "Sum": 0.4146033751102985,
+   "accepted": 3.035,
+   "against_ce": {
+    "DM": 0,
+    "Sum": 1,
+    "Selection": 0
+   },
+   "selection_against_dm": 1
+  },
+  "brtaxqa": {
+   "queries": 200,
+   "first stage": 0.659842496006374,
+   "CE": 0.7179078887894493,
+   "DM": 0.7829993362325308,
+   "Selection": 0.7878786268684647,
+   "Sum": 0.7860978394794631,
+   "accepted": 2.45,
+   "against_ce": {
+    "DM": 1,
+    "Sum": 1,
+    "Selection": 1
+   },
+   "selection_against_dm": 0
+  },
+  "bright-biology": {
+   "queries": 103,
+   "first stage": 0.07752337288887619,
+   "CE": 0.1078430703094655,
+   "DM": 0.1781667985122624,
+   "Selection": 0.17374768230360033,
+   "Sum": 0.1377081692232609,
+   "accepted": 0.3106796116504854,
+   "against_ce": {
+    "DM": 1,
+    "Sum": 1,
+    "Selection": 1
+   },
+   "selection_against_dm": 0
+  },
+  "bright-economics": {
+   "queries": 103,
+   "first stage": 0.10258401707875818,
+   "CE": 0.08380150398629999,
+   "DM": 0.19141417151587736,
+   "Selection": 0.1878309652398721,
+   "Sum": 0.14588629826782298,
+   "accepted": 0.2912621359223301,
+   "against_ce": {
+    "DM": 1,
+    "Sum": 1,
+    "Selection": 1
+   },
+   "selection_against_dm": 0
+  },
+  "bright-psychology": {
+   "queries": 101,
+   "first stage": 0.0764496759982392,
+   "CE": 0.11680979882733547,
+   "DM": 0.1813890927946635,
+   "Selection": 0.17389181701231862,
+   "Sum": 0.16353598578085754,
+   "accepted": 0.3069306930693069,
+   "against_ce": {
+    "DM": 1,
+    "Sum": 1,
+    "Selection": 1
+   },
+   "selection_against_dm": 0
+  },
+  "bright-robotics": {
+   "queries": 101,
+   "first stage": 0.062289939348891044,
+   "CE": 0.09401321312414683,
+   "DM": 0.16158412366598374,
+   "Selection": 0.16158412366598374,
+   "Sum": 0.14088480930554823,
+   "accepted": 0.13861386138613863,
+   "against_ce": {
+    "DM": 1,
+    "Sum": 1,
+    "Selection": 1
+   },
+   "selection_against_dm": 0
+  },
+  "bright-sustainable-living": {
+   "queries": 108,
+   "first stage": 0.08507359259274166,
+   "CE": 0.14483429975912102,
+   "DM": 0.2148612142365423,
+   "Selection": 0.21346027713701077,
+   "Sum": 0.19474443099225439,
+   "accepted": 0.1388888888888889,
+   "against_ce": {
+    "DM": 1,
+    "Sum": 1,
+    "Selection": 1
+   },
+   "selection_against_dm": 0
+  },
+  "nq": {
+   "queries": 200,
+   "first stage": 0.2566096498449058,
+   "CE": 0.514375968119311,
+   "DM": 0.45532292728050594,
+   "Selection": 0.5025946688649282,
+   "Sum": 0.5172898891526942,
+   "accepted": 3.98,
+   "against_ce": {
+    "DM": -1,
+    "Sum": 0,
+    "Selection": 0
+   },
+   "selection_against_dm": 1
+  },
+  "quora": {
+   "queries": 200,
+   "first stage": 0.8121909259143102,
+   "CE": 0.8885772204917026,
+   "DM": 0.6363676343740952,
+   "Selection": 0.6374991063017498,
+   "Sum": 0.7960678278059228,
+   "accepted": 0.09,
+   "against_ce": {
+    "DM": -1,
+    "Sum": -1,
+    "Selection": -1
+   },
+   "selection_against_dm": 0
+  },
+  "cqadupstack-english": {
+   "queries": 200,
+   "first stage": 0.3180248116815834,
+   "CE": 0.3865338183032479,
+   "DM": 0.36100500066605645,
+   "Selection": 0.3857422717312848,
+   "Sum": 0.39558762203800385,
+   "accepted": 2.45,
+   "against_ce": {
+    "DM": -1,
+    "Sum": 0,
+    "Selection": 0
+   },
+   "selection_against_dm": 1
+  },
+  "arguana": {
+   "queries": 200,
+   "first stage": 0.36566568172117264,
+   "CE": 0.598541530662088,
+   "DM": 0.40485592799423814,
+   "Selection": 0.4109280353870943,
+   "Sum": 0.495523765980722,
+   "accepted": 1.27,
+   "against_ce": {
+    "DM": -1,
+    "Sum": -1,
+    "Selection": -1
+   },
+   "selection_against_dm": 0
+  },
+  "dbpedia-entity": {
+   "queries": 200,
+   "first stage": 0.26655192601736516,
+   "CE": 0.38084949458878925,
+   "DM": 0.33654646975655167,
+   "Selection": 0.35371707957556003,
+   "Sum": 0.36711144748251706,
+   "accepted": 3.405,
+   "against_ce": {
+    "DM": -1,
+    "Sum": 0,
+    "Selection": -1
+   },
+   "selection_against_dm": 1
+  },
+  "cqadupstack-physics": {
+   "queries": 200,
+   "first stage": 0.31528035782872343,
+   "CE": 0.3690312369377344,
+   "DM": 0.3133026468540297,
+   "Selection": 0.32892479758795046,
+   "Sum": 0.37466956021286607,
+   "accepted": 2.095,
+   "against_ce": {
+    "DM": -1,
+    "Sum": 0,
+    "Selection": -1
+   },
+   "selection_against_dm": 1
+  },
+  "bright-earth-science": {
+   "queries": 116,
+   "first stage": 0.12104487021043338,
+   "CE": 0.233167913438805,
+   "DM": 0.23264311013180183,
+   "Selection": 0.23264311013180183,
+   "Sum": 0.24776341358898898,
+   "accepted": 0.3620689655172414,
+   "against_ce": {
+    "DM": 0,
+    "Sum": 1,
+    "Selection": 0
+   },
+   "selection_against_dm": 0
+  },
+  "bright-stackoverflow": {
+   "queries": 117,
+   "first stage": 0.1588938095938887,
+   "CE": 0.1537236474567514,
+   "DM": 0.22351140609969494,
+   "Selection": 0.22119657287340533,
+   "Sum": 0.2173546920788688,
+   "accepted": 0.452991452991453,
+   "against_ce": {
+    "DM": 1,
+    "Sum": 1,
+    "Selection": 1
+   },
+   "selection_against_dm": 0
+  },
+  "scidocs": {
+   "queries": 200,
+   "first stage": 0.13319636157899073,
+   "CE": 0.1543582124889681,
+   "DM": 0.17682699140569866,
+   "Selection": 0.17901143796909358,
+   "Sum": 0.1744105165649094,
+   "accepted": 0.885,
+   "against_ce": {
+    "DM": 1,
+    "Sum": 1,
+    "Selection": 1
+   },
+   "selection_against_dm": 0
+  },
+  "cqadupstack-gaming": {
+   "queries": 200,
+   "first stage": 0.4517824835843324,
+   "CE": 0.5410813686077944,
+   "DM": 0.46711540603828766,
+   "Selection": 0.46827848354493784,
+   "Sum": 0.5459390970381497,
+   "accepted": 0.745,
+   "against_ce": {
+    "DM": -1,
+    "Sum": 0,
+    "Selection": -1
+   },
+   "selection_against_dm": 0
+  },
+  "cqadupstack-unix": {
+   "queries": 199,
+   "first stage": 0.2869112623555292,
+   "CE": 0.3216097216064727,
+   "DM": 0.2900468877800512,
+   "Selection": 0.30792504933055886,
+   "Sum": 0.3353073350759717,
+   "accepted": 2.492462311557789,
+   "against_ce": {
+    "DM": 0,
+    "Sum": 0,
+    "Selection": 0
+   },
+   "selection_against_dm": 1
+  },
+  "cqadupstack-webmasters": {
+   "queries": 200,
+   "first stage": 0.27995433041054896,
+   "CE": 0.30748746885412914,
+   "DM": 0.28981785626018025,
+   "Selection": 0.31137734458773086,
+   "Sum": 0.3226925377857102,
+   "accepted": 3.39,
+   "against_ce": {
+    "DM": 0,
+    "Sum": 0,
+    "Selection": 0
+   },
+   "selection_against_dm": 1
+  },
+  "bright": {
+   "queries": 516,
+   "first stage": 0.08078411958150125,
+   "CE": 0.10946037720127377,
+   "DM": 0.18548308014506584,
+   "Selection": 0.1821029730717571,
+   "Sum": 0.1565519387139488,
+   "accepted": 0.23727503818343001,
+   "against_ce": {
+    "DM": 1,
+    "Sum": 1,
+    "Selection": 1
+   },
+   "selection_against_dm": 0
+  }
+ },
+ "Jev": {
+  "webis-touche2020": {
+   "queries": 49,
+   "first stage": 0.32588295883746915,
+   "CE": 0.34565827979491076,
+   "DM": 0.3080762249015775,
+   "Selection": 0.3114817305841372,
+   "Sum": 0.3286190046280545,
+   "accepted": 7.285714285714286,
+   "against_ce": {
+    "DM": 0,
+    "Sum": 0,
+    "Selection": -1
+   },
+   "selection_against_dm": 0
+  },
+  "fiqa": {
+   "queries": 200,
+   "first stage": 0.2789975301734237,
+   "CE": 0.3922273201057817,
+   "DM": 0.38963362175513494,
+   "Selection": 0.3869137903186221,
+   "Sum": 0.413124886376015,
+   "accepted": 1.455,
+   "against_ce": {
+    "DM": 0,
+    "Sum": 1,
+    "Selection": 0
+   },
+   "selection_against_dm": 0
+  },
+  "brtaxqa": {
+   "queries": 200,
+   "first stage": 0.659842496006374,
+   "CE": 0.7179078887894493,
+   "DM": 0.7860394348259946,
+   "Selection": 0.7853981279924439,
+   "Sum": 0.784005021070154,
+   "accepted": 1.95,
+   "against_ce": {
+    "DM": 1,
+    "Sum": 1,
+    "Selection": 1
+   },
+   "selection_against_dm": 0
+  },
+  "bright-biology": {
+   "queries": 103,
+   "first stage": 0.07752337288887619,
+   "CE": 0.1078430703094655,
+   "DM": 0.17675555144866403,
+   "Selection": 0.17423874369343478,
+   "Sum": 0.14132803181251763,
+   "accepted": 0.27184466019417475,
+   "against_ce": {
+    "DM": 1,
+    "Sum": 1,
+    "Selection": 1
+   },
+   "selection_against_dm": 0
+  },
+  "bright-economics": {
+   "queries": 103,
+   "first stage": 0.10258401707875818,
+   "CE": 0.08380150398629999,
+   "DM": 0.190987000860742,
+   "Selection": 0.190987000860742,
+   "Sum": 0.14969415585214169,
+   "accepted": 0.08737864077669903,
+   "against_ce": {
+    "DM": 1,
+    "Sum": 1,
+    "Selection": 1
+   },
+   "selection_against_dm": 0
+  },
+  "bright-psychology": {
+   "queries": 101,
+   "first stage": 0.0764496759982392,
+   "CE": 0.11680979882733547,
+   "DM": 0.18139962869504844,
+   "Selection": 0.18362727805323828,
+   "Sum": 0.16676982461926573,
+   "accepted": 0.15841584158415842,
+   "against_ce": {
+    "DM": 1,
+    "Sum": 1,
+    "Selection": 1
+   },
+   "selection_against_dm": 0
+  },
+  "bright-robotics": {
+   "queries": 101,
+   "first stage": 0.062289939348891044,
+   "CE": 0.09401321312414683,
+   "DM": 0.16562874871385783,
+   "Selection": 0.16928290956958597,
+   "Sum": 0.14885568246418845,
+   "accepted": 0.0594059405940594,
+   "against_ce": {
+    "DM": 1,
+    "Sum": 1,
+    "Selection": 1
+   },
+   "selection_against_dm": 0
+  },
+  "bright-sustainable-living": {
+   "queries": 108,
+   "first stage": 0.08507359259274166,
+   "CE": 0.14483429975912102,
+   "DM": 0.2173171903487302,
+   "Selection": 0.21700442708908055,
+   "Sum": 0.18423378057082454,
+   "accepted": 0.17592592592592593,
+   "against_ce": {
+    "DM": 1,
+    "Sum": 1,
+    "Selection": 1
+   },
+   "selection_against_dm": 0
+  },
+  "nq": {
+   "queries": 200,
+   "first stage": 0.2566096498449058,
+   "CE": 0.514375968119311,
+   "DM": 0.4524367183934014,
+   "Selection": 0.49577176059211253,
+   "Sum": 0.5101495315837453,
+   "accepted": 2.38,
+   "against_ce": {
+    "DM": -1,
+    "Sum": 0,
+    "Selection": 0
+   },
+   "selection_against_dm": 1
+  },
+  "quora": {
+   "queries": 200,
+   "first stage": 0.8121909259143102,
+   "CE": 0.8885772204917026,
+   "DM": 0.5811675062747395,
+   "Selection": 0.5811675062747395,
+   "Sum": 0.7882172528253432,
+   "accepted": 0.0,
+   "against_ce": {
+    "DM": -1,
+    "Sum": -1,
+    "Selection": -1
+   },
+   "selection_against_dm": 0
+  },
+  "cqadupstack-english": {
+   "queries": 200,
+   "first stage": 0.3180248116815834,
+   "CE": 0.3865338183032479,
+   "DM": 0.3073470763829797,
+   "Selection": 0.3073470763829797,
+   "Sum": 0.38558839523538524,
+   "accepted": 0.04,
+   "against_ce": {
+    "DM": -1,
+    "Sum": 0,
+    "Selection": -1
+   },
+   "selection_against_dm": 0
+  },
+  "arguana": {
+   "queries": 200,
+   "first stage": 0.36566568172117264,
+   "CE": 0.598541530662088,
+   "DM": 0.43402930928511607,
+   "Selection": 0.43402930928511607,
+   "Sum": 0.5630443805122857,
+   "accepted": 0.135,
+   "against_ce": {
+    "DM": -1,
+    "Sum": -1,
+    "Selection": -1
+   },
+   "selection_against_dm": 0
+  },
+  "dbpedia-entity": {
+   "queries": 200,
+   "first stage": 0.26655192601736516,
+   "CE": 0.38084949458878925,
+   "DM": 0.35591929975489733,
+   "Selection": 0.3558448601147938,
+   "Sum": 0.38097751889948134,
+   "accepted": 0.455,
+   "against_ce": {
+    "DM": -1,
+    "Sum": 0,
+    "Selection": -1
+   },
+   "selection_against_dm": 0
+  },
+  "cqadupstack-physics": {
+   "queries": 200,
+   "first stage": 0.31528035782872343,
+   "CE": 0.3690312369377344,
+   "DM": 0.24389817500471758,
+   "Selection": 0.24389817500471758,
+   "Sum": 0.34376688436164765,
+   "accepted": 0.185,
+   "against_ce": {
+    "DM": -1,
+    "Sum": -1,
+    "Selection": -1
+   },
+   "selection_against_dm": 0
+  },
+  "bright": {
+   "queries": 516,
+   "first stage": 0.08078411958150125,
+   "CE": 0.10946037720127377,
+   "DM": 0.1864176240134085,
+   "Selection": 0.18702807185321632,
+   "Sum": 0.1581762950637876,
+   "accepted": 0.15059420181500352,
+   "against_ce": {
+    "DM": 1,
+    "Sum": 1,
+    "Selection": 1
+   },
+   "selection_against_dm": 0
+  }
+ },
+ "selection_significantly_below_dm": []
+}

@@ -1,0 +1,320 @@
+[
+ {
+  "collection": "regulation",
+  "cheap": "dm-list-jev-en",
+  "expensive": "llm-list-gemini-3.5-flash",
+  "cheap_ndcg": 0.7795506650461341,
+  "expensive_ndcg": 0.7682481983316671,
+  "by_share_escalated": {
+   "0.1": {
+    "confidence": 0.7768912182248857,
+    "first-stage margin": 0.7748811974079678,
+    "random": 0.778519904805554,
+    "oracle": 0.8159345127327643,
+    "p_against_cheap": 0.4774522547745225,
+    "p_against_expensive": 0.31216878312168783
+   },
+   "0.2": {
+    "confidence": 0.7815290503522525,
+    "first-stage margin": 0.7788863504458454,
+    "random": 0.7773228083308763,
+    "oracle": 0.8225263327621926,
+    "p_against_cheap": 0.7039296070392961,
+    "p_against_expensive": 0.0862913708629137
+   },
+   "0.3": {
+    "confidence": 0.778663140316915,
+    "first-stage margin": 0.777862606732448,
+    "random": 0.7755914889180527,
+    "oracle": 0.8225263327621926,
+    "p_against_cheap": 0.8909109089091091,
+    "p_against_expensive": 0.12118788121187882
+   },
+   "0.5": {
+    "confidence": 0.7730944940302326,
+    "first-stage margin": 0.7760777086800817,
+    "random": 0.774615970012789,
+    "oracle": 0.8225263327621926,
+    "p_against_cheap": 0.43745625437456254,
+    "p_against_expensive": 0.2806719328067193
+   },
+   "0.7": {
+    "confidence": 0.7692549713740341,
+    "first-stage margin": 0.7698410063795122,
+    "random": 0.7713341822387627,
+    "oracle": 0.8225263327621926,
+    "p_against_cheap": 0.2615738426157384,
+    "p_against_expensive": 0.6851314868513149
+   }
+  },
+  "auroc_for_a_correct_first_passage": {
+   "confidence": 0.7594280766978178,
+   "first-stage margin": 0.5687657559013012
+  }
+ },
+ {
+  "collection": "regulation",
+  "cheap": "dm-list-jev-en",
+  "expensive": "ce-BAAI_bge-reranker-v2-m3",
+  "cheap_ndcg": 0.7795506650461341,
+  "expensive_ndcg": 0.7948366300691047,
+  "by_share_escalated": {
+   "0.1": {
+    "confidence": 0.794282450806121,
+    "first-stage margin": 0.7776508261700531,
+    "random": 0.7811212286565918,
+    "oracle": 0.8243969464354075,
+    "p_against_cheap": 9.999000099990002e-05,
+    "p_against_expensive": 0.9649035096490352
+   },
+   "0.2": {
+    "confidence": 0.7944502668265798,
+    "first-stage margin": 0.7809598094133615,
+    "random": 0.7830752344443975,
+    "oracle": 0.8571678957476888,
+    "p_against_cheap": 0.013598640135986401,
+    "p_against_expensive": 0.9705029497050295
+   },
+   "0.3": {
+    "confidence": 0.8056016741101558,
+    "first-stage margin": 0.7838708631029553,
+    "random": 0.7838470138250149,
+    "oracle": 0.8596347700474476,
+    "p_against_cheap": 0.0010998900109989002,
+    "p_against_expensive": 0.25007499250074994
+   },
+   "0.5": {
+    "confidence": 0.8090684493354678,
+    "first-stage margin": 0.7932053895733661,
+    "random": 0.7878191225754173,
+    "oracle": 0.8596347700474476,
+    "p_against_cheap": 0.0024997500249975004,
+    "p_against_expensive": 0.039996000399960006
+   },
+   "0.7": {
+    "confidence": 0.8020291989456573,
+    "first-stage margin": 0.7844415125898376,
+    "random": 0.7895997744115055,
+    "oracle": 0.8596347700474476,
+    "p_against_cheap": 0.048795120487951205,
+    "p_against_expensive": 0.09269073092690731
+   }
+  },
+  "auroc_for_a_correct_first_passage": {
+   "confidence": 0.7594280766978178,
+   "first-stage margin": 0.5687657559013012
+  }
+ },
+ {
+  "collection": "regulation",
+  "cheap": "dm-list-jev-en",
+  "expensive": "dm-point-jev-en",
+  "cheap_ndcg": 0.7795506650461341,
+  "expensive_ndcg": 0.7907026709285455,
+  "by_share_escalated": {
+   "0.1": {
+    "confidence": 0.7847992339539042,
+    "first-stage margin": 0.78002161576748,
+    "random": 0.7806155332497218,
+    "oracle": 0.8204621963464482,
+    "p_against_cheap": 0.2024797520247975,
+    "p_against_expensive": 0.5468453154684532
+   },
+   "0.2": {
+    "confidence": 0.7900575808897241,
+    "first-stage margin": 0.7869579432579263,
+    "random": 0.7817818482608222,
+    "oracle": 0.8438292517649347,
+    "p_against_cheap": 0.067993200679932,
+    "p_against_expensive": 0.9421057894210579
+   },
+   "0.3": {
+    "confidence": 0.7929808551838528,
+    "first-stage margin": 0.7886641198446565,
+    "random": 0.7824373080003874,
+    "oracle": 0.8438292517649347,
+    "p_against_cheap": 0.0775922407759224,
+    "p_against_expensive": 0.7582241775822418
+   },
+   "0.5": {
+    "confidence": 0.7885026805672234,
+    "first-stage margin": 0.7929085833529333,
+    "random": 0.7855042511271547,
+    "oracle": 0.8438292517649347,
+    "p_against_cheap": 0.35626437356264373,
+    "p_against_expensive": 0.6053394660533946
+   },
+   "0.7": {
+    "confidence": 0.7935855023656703,
+    "first-stage margin": 0.7872202335025057,
+    "random": 0.7868999355889692,
+    "oracle": 0.8438292517649347,
+    "p_against_cheap": 0.1797820217978202,
+    "p_against_expensive": 0.16828317168283172
+   }
+  },
+  "auroc_for_a_correct_first_passage": {
+   "confidence": 0.7594280766978178,
+   "first-stage margin": 0.5687657559013012
+  }
+ },
+ {
+  "collection": "regulation",
+  "cheap": "dm-point-jev-en",
+  "expensive": "ce-BAAI_bge-reranker-v2-m3",
+  "cheap_ndcg": 0.7907026709285455,
+  "expensive_ndcg": 0.7948366300691047,
+  "by_share_escalated": {
+   "0.1": {
+    "confidence": 0.7922014049510551,
+    "first-stage margin": 0.7883318813311184,
+    "random": 0.7912083663354155,
+    "oracle": 0.8362234599802639,
+    "p_against_cheap": 0.7462253774622538,
+    "p_against_expensive": 0.8138186181381862
+   },
+   "0.2": {
+    "confidence": 0.7946131577449443,
+    "first-stage margin": 0.7847045370839808,
+    "random": 0.7919960571121208,
+    "oracle": 0.8661081464698758,
+    "p_against_cheap": 0.49065093490650935,
+    "p_against_expensive": 0.9829017098290171
+   },
+   "0.3": {
+    "confidence": 0.797813782904109,
+    "first-stage margin": 0.7859094141868443,
+    "random": 0.7921123767531728,
+    "oracle": 0.8664676285021057,
+    "p_against_cheap": 0.273972602739726,
+    "p_against_expensive": 0.7718228177182281
+   },
+   "0.5": {
+    "confidence": 0.805719652304695,
+    "first-stage margin": 0.7909994771489782,
+    "random": 0.7930175423768081,
+    "oracle": 0.8664676285021057,
+    "p_against_cheap": 0.1055894410558944,
+    "p_against_expensive": 0.17248275172482752
+   },
+   "0.7": {
+    "confidence": 0.8074439330845063,
+    "first-stage margin": 0.7879239500158773,
+    "random": 0.7934025097510815,
+    "oracle": 0.8664676285021057,
+    "p_against_cheap": 0.1312868713128687,
+    "p_against_expensive": 0.0170982901709829
+   }
+  },
+  "auroc_for_a_correct_first_passage": {
+   "confidence": 0.684448742746615,
+   "first-stage margin": 0.5505093488072211
+  }
+ },
+ {
+  "collection": "aneel",
+  "cheap": "dm-list-jev-en",
+  "expensive": "ce-BAAI_bge-reranker-v2-m3",
+  "cheap_ndcg": 0.709549979043571,
+  "expensive_ndcg": 0.698047558636562,
+  "by_share_escalated": {
+   "0.1": {
+    "confidence": 0.7120670663092039,
+    "first-stage margin": 0.7036155328908872,
+    "random": 0.7081978854259073,
+    "oracle": 0.7545387916936346,
+    "p_against_cheap": 0.6353364663533647,
+    "p_against_expensive": 0.205979402059794
+   },
+   "0.2": {
+    "confidence": 0.7113003157842636,
+    "first-stage margin": 0.6985110420763019,
+    "random": 0.707174661060717,
+    "oracle": 0.7728929872365913,
+    "p_against_cheap": 0.8028197180281972,
+    "p_against_expensive": 0.1972802719728027
+   },
+   "0.3": {
+    "confidence": 0.7141159240967021,
+    "first-stage margin": 0.7078418875876621,
+    "random": 0.7061844401610228,
+    "oracle": 0.7728929872365913,
+    "p_against_cheap": 0.5832416758324167,
+    "p_against_expensive": 0.0826917308269173
+   },
+   "0.5": {
+    "confidence": 0.7199764355851108,
+    "first-stage margin": 0.7021718986163057,
+    "random": 0.7030671605090107,
+    "oracle": 0.7728929872365913,
+    "p_against_cheap": 0.28677132286771323,
+    "p_against_expensive": 0.0018998100189981002
+   },
+   "0.7": {
+    "confidence": 0.7035569073875301,
+    "first-stage margin": 0.7095106685626038,
+    "random": 0.7014452261748144,
+    "oracle": 0.7728929872365913,
+    "p_against_cheap": 0.6093390660933906,
+    "p_against_expensive": 0.2096790320967903
+   }
+  },
+  "auroc_for_a_correct_first_passage": {
+   "confidence": 0.8038856677855762,
+   "first-stage margin": 0.5208905503000713
+  }
+ },
+ {
+  "collection": "scifact",
+  "cheap": "dm-list-jev-en",
+  "expensive": "ce-BAAI_bge-reranker-v2-m3",
+  "cheap_ndcg": 0.8033744775267341,
+  "expensive_ndcg": 0.7531771895520992,
+  "by_share_escalated": {
+   "0.1": {
+    "confidence": 0.8052905401921765,
+    "first-stage margin": 0.7867642930737069,
+    "random": 0.7988525100200872,
+    "oracle": 0.836021008729481,
+    "p_against_cheap": 0.791920807919208,
+    "p_against_expensive": 9.999000099990002e-05
+   },
+   "0.2": {
+    "confidence": 0.7981206676803685,
+    "first-stage margin": 0.780304244683976,
+    "random": 0.7940584819478812,
+    "oracle": 0.836021008729481,
+    "p_against_cheap": 0.5767423257674232,
+    "p_against_expensive": 9.999000099990002e-05
+   },
+   "0.3": {
+    "confidence": 0.8004491538706747,
+    "first-stage margin": 0.777473375446267,
+    "random": 0.7889032039832347,
+    "oracle": 0.836021008729481,
+    "p_against_cheap": 0.7883211678832117,
+    "p_against_expensive": 9.999000099990002e-05
+   },
+   "0.5": {
+    "confidence": 0.77127704729479,
+    "first-stage margin": 0.7695843397518813,
+    "random": 0.7771958920292442,
+    "oracle": 0.836021008729481,
+    "p_against_cheap": 0.0117988201179882,
+    "p_against_expensive": 0.00019998000199980003
+   },
+   "0.7": {
+    "confidence": 0.7592622362083704,
+    "first-stage margin": 0.7655372995725119,
+    "random": 0.7677142642850392,
+    "oracle": 0.836021008729481,
+    "p_against_cheap": 0.00029997000299970003,
+    "p_against_expensive": 0.07929207079292071
+   }
+  },
+  "auroc_for_a_correct_first_passage": {
+   "confidence": 0.8796013547276664,
+   "first-stage margin": 0.6185664316251179
+  }
+ }
+]

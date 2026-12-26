@@ -1,0 +1,54 @@
+{
+ "normastcu, native": {
+  "shortfall": {
+   "CE always": 0.004016670321425752,
+   "Selection always": -0.026220835656014695,
+   "Sum always": 0.0007999811432441159,
+   "Pilot": -0.015888055803833713
+  },
+  "picks": {
+   "CE": 0.05333333333333334,
+   "Selection": 0.8066666666666666,
+   "Sum": 0.14
+  }
+ },
+ "normastcu, judged only": {
+  "shortfall": {
+   "CE always": 0.008996138448995725,
+   "Selection always": -0.00859598205216429,
+   "Sum always": -0.007914593264344788,
+   "Pilot": -0.0032371390646400537
+  },
+  "picks": {
+   "CE": 0.07333333333333333,
+   "Selection": 0.4533333333333333,
+   "Sum": 0.47333333333333333
+  }
+ },
+ "ulysses, native": {
+  "shortfall": {
+   "CE always": 0.0,
+   "Selection always": 0.007405369151692597,
+   "Sum always": -0.005253435003806992,
+   "Pilot": -4.407304649368264e-05
+  },
+  "picks": {
+   "CE": 0.3933333333333333,
+   "Selection": 0.20333333333333334,
+   "Sum": 0.4033333333333333
+  }
+ },
+ "ulysses, judged only": {
+  "shortfall": {
+   "CE always": 0.02057849113778577,
+   "Selection always": -0.0004218924185158472,
+   "Sum always": 0.0005908398832337362,
+   "Pilot": 0.0015284497721682654
+  },
+  "picks": {
+   "CE": 0.06,
+   "Selection": 0.5066666666666667,
+   "Sum": 0.43333333333333335
+  }
+ }
+}

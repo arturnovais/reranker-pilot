@@ -1,0 +1,562 @@
+[
+ {
+  "collection": "regulation",
+  "selector": "OpenAI DM",
+  "orderer": "Qwen3-RR-0.6B",
+  "a": 0.07260832477315093,
+  "pred_gain_positive": true,
+  "gain": 0.07278035519941572,
+  "p": 9.999000099990002e-05,
+  "delta": 0.00017203042626479093
+ },
+ {
+  "collection": "regulation",
+  "selector": "Jev",
+  "orderer": "Qwen3-RR-0.6B",
+  "a": 0.0837190221648042,
+  "pred_gain_positive": true,
+  "gain": 0.0820104706384781,
+  "p": 9.999000099990002e-05,
+  "delta": -0.0017085515263260964
+ },
+ {
+  "collection": "regulation",
+  "selector": "OpenAI DM",
+  "orderer": "DeepSeek",
+  "a": 0.05455765584127081,
+  "pred_gain_positive": true,
+  "gain": 0.05262591962102958,
+  "p": 9.999000099990002e-05,
+  "delta": -0.0019317362202412314
+ },
+ {
+  "collection": "regulation",
+  "selector": "Jev",
+  "orderer": "DeepSeek",
+  "a": 0.06566835323292408,
+  "pred_gain_positive": true,
+  "gain": 0.05474336637965416,
+  "p": 9.999000099990002e-05,
+  "delta": -0.010924986853269925
+ },
+ {
+  "collection": "regulation",
+  "selector": "OpenAI DM",
+  "orderer": "Jev",
+  "a": -0.011110697391653268,
+  "pred_gain_positive": true,
+  "gain": 0.002640967226154367,
+  "p": 0.48195180481951805,
+  "delta": 0.013751664617807635
+ },
+ {
+  "collection": "regulation",
+  "selector": "Jev",
+  "orderer": "OpenAI DM",
+  "a": 0.011110697391653268,
+  "pred_gain_positive": true,
+  "gain": 0.005276780776351853,
+  "p": 0.27677232276772323,
+  "delta": -0.0058339166153014155
+ },
+ {
+  "collection": "aneel",
+  "selector": "OpenAI DM",
+  "orderer": "Qwen3-RR-0.6B",
+  "a": 0.07315107446093683,
+  "pred_gain_positive": true,
+  "gain": 0.061294789372538516,
+  "p": 9.999000099990002e-05,
+  "delta": -0.01185628508839831
+ },
+ {
+  "collection": "aneel",
+  "selector": "Jev",
+  "orderer": "Qwen3-RR-0.6B",
+  "a": 0.09022546959923994,
+  "pred_gain_positive": true,
+  "gain": 0.08519057102905858,
+  "p": 9.999000099990002e-05,
+  "delta": -0.0050348985701813564
+ },
+ {
+  "collection": "aneel",
+  "selector": "OpenAI DM",
+  "orderer": "Jev",
+  "a": -0.01707439513830311,
+  "pred_gain_positive": true,
+  "gain": 0.00814812333943904,
+  "p": 0.048295170482951705,
+  "delta": 0.02522251847774215
+ },
+ {
+  "collection": "aneel",
+  "selector": "Jev",
+  "orderer": "OpenAI DM",
+  "a": 0.01707439513830311,
+  "pred_gain_positive": true,
+  "gain": 0.007321665250496823,
+  "p": 0.24837516248375163,
+  "delta": -0.009752729887806288
+ },
+ {
+  "collection": "juristcu",
+  "selector": "OpenAI DM",
+  "orderer": "Jev",
+  "a": 0.04030280683287124,
+  "pred_gain_positive": true,
+  "gain": 0.02712928821862759,
+  "p": 9.999000099990002e-05,
+  "delta": -0.013173518614243651
+ },
+ {
+  "collection": "juristcu",
+  "selector": "Jev",
+  "orderer": "OpenAI DM",
+  "a": -0.04030280683287124,
+  "pred_gain_positive": false,
+  "gain": -0.03590060989445387,
+  "p": 0.018998100189981004,
+  "delta": 0.004402196938417369
+ },
+ {
+  "collection": "quati",
+  "selector": "OpenAI DM",
+  "orderer": "Jev",
+  "a": -0.01896794812729663,
+  "pred_gain_positive": true,
+  "gain": -0.0009652295589296367,
+  "p": 0.9686031396860314,
+  "delta": 0.018002718568366993
+ },
+ {
+  "collection": "quati",
+  "selector": "Jev",
+  "orderer": "OpenAI DM",
+  "a": 0.01896794812729663,
+  "pred_gain_positive": true,
+  "gain": 0.024153616170203174,
+  "p": 0.19988001199880012,
+  "delta": 0.005185668042906544
+ },
+ {
+  "collection": "msmarco",
+  "selector": "OpenAI DM",
+  "orderer": "DeepSeek",
+  "a": 0.016382740091516634,
+  "pred_gain_positive": true,
+  "gain": 0.01887165691178294,
+  "p": 0.015398460153984602,
+  "delta": 0.002488916820266307
+ },
+ {
+  "collection": "msmarco",
+  "selector": "Jev",
+  "orderer": "DeepSeek",
+  "a": 0.02080550971292905,
+  "pred_gain_positive": true,
+  "gain": 0.008562374488368718,
+  "p": 0.3116688331166883,
+  "delta": -0.012243135224560331
+ },
+ {
+  "collection": "msmarco",
+  "selector": "OpenAI DM",
+  "orderer": "Jev",
+  "a": -0.004422769621412415,
+  "pred_gain_positive": true,
+  "gain": 0.005741730409047241,
+  "p": 0.27647235276472354,
+  "delta": 0.010164500030459656
+ },
+ {
+  "collection": "msmarco",
+  "selector": "Jev",
+  "orderer": "OpenAI DM",
+  "a": 0.004422769621412415,
+  "pred_gain_positive": true,
+  "gain": -0.005673521478717358,
+  "p": 0.36176382361763826,
+  "delta": -0.010096291100129773
+ },
+ {
+  "collection": "normastcu",
+  "selector": "OpenAI DM",
+  "orderer": "Qwen3-RR-0.6B",
+  "a": -0.024446176837764844,
+  "pred_gain_positive": false,
+  "gain": -0.0021947454832689783,
+  "p": 0.9317068293170683,
+  "delta": 0.022251431354495865
+ },
+ {
+  "collection": "normastcu",
+  "selector": "Jev",
+  "orderer": "Qwen3-RR-0.6B",
+  "a": -0.010786820835279431,
+  "pred_gain_positive": true,
+  "gain": 0.00468241249805651,
+  "p": 0.8975102489751025,
+  "delta": 0.015469233333335941
+ },
+ {
+  "collection": "normastcu",
+  "selector": "OpenAI DM",
+  "orderer": "DeepSeek",
+  "a": -0.01047803951658477,
+  "pred_gain_positive": true,
+  "gain": 0.0031037783548871767,
+  "p": 0.7838216178382161,
+  "delta": 0.013581817871471946
+ },
+ {
+  "collection": "normastcu",
+  "selector": "Jev",
+  "orderer": "DeepSeek",
+  "a": 0.0031813164859006426,
+  "pred_gain_positive": true,
+  "gain": 0.0002294560362741671,
+  "p": 0.9934006599340066,
+  "delta": -0.0029518604496264755
+ },
+ {
+  "collection": "normastcu",
+  "selector": "OpenAI DM",
+  "orderer": "Jev",
+  "a": -0.013659356002485412,
+  "pred_gain_positive": true,
+  "gain": 0.010752289279274074,
+  "p": 0.47725227477252274,
+  "delta": 0.024411645281759486
+ },
+ {
+  "collection": "normastcu",
+  "selector": "Jev",
+  "orderer": "OpenAI DM",
+  "a": 0.013659356002485412,
+  "pred_gain_positive": true,
+  "gain": 0.01526977081504316,
+  "p": 0.5991400859914009,
+  "delta": 0.0016104148125577478
+ },
+ {
+  "collection": "ulysses",
+  "selector": "OpenAI DM",
+  "orderer": "Qwen3-RR-0.6B",
+  "a": 0.05660616575920108,
+  "pred_gain_positive": true,
+  "gain": 0.06445734154011307,
+  "p": 9.999000099990002e-05,
+  "delta": 0.00785117578091199
+ },
+ {
+  "collection": "ulysses",
+  "selector": "Jev",
+  "orderer": "Qwen3-RR-0.6B",
+  "a": 0.049236312655354775,
+  "pred_gain_positive": true,
+  "gain": 0.055562859587191316,
+  "p": 9.999000099990002e-05,
+  "delta": 0.006326546931836541
+ },
+ {
+  "collection": "ulysses",
+  "selector": "OpenAI DM",
+  "orderer": "DeepSeek",
+  "a": 0.029493940288088938,
+  "pred_gain_positive": true,
+  "gain": 0.02399444386472449,
+  "p": 0.0022997700229977,
+  "delta": -0.005499496423364447
+ },
+ {
+  "collection": "ulysses",
+  "selector": "Jev",
+  "orderer": "DeepSeek",
+  "a": 0.02598796921492308,
+  "pred_gain_positive": true,
+  "gain": 0.03241728858059356,
+  "p": 9.999000099990002e-05,
+  "delta": 0.006429319365670483
+ },
+ {
+  "collection": "ulysses",
+  "selector": "OpenAI DM",
+  "orderer": "Jev",
+  "a": 0.007369853103846302,
+  "pred_gain_positive": true,
+  "gain": 0.006361928040973686,
+  "p": 0.1596840315968403,
+  "delta": -0.0010079250628726166
+ },
+ {
+  "collection": "ulysses",
+  "selector": "Jev",
+  "orderer": "OpenAI DM",
+  "a": -0.007369853103846302,
+  "pred_gain_positive": true,
+  "gain": -0.0028167330201588348,
+  "p": 0.5936406359364064,
+  "delta": 0.0045531200836874675
+ },
+ {
+  "collection": "trecdl-pt",
+  "selector": "OpenAI DM",
+  "orderer": "Jev",
+  "a": 0.012211454408142974,
+  "pred_gain_positive": true,
+  "gain": 0.00971002153033651,
+  "p": 0.1014898510148985,
+  "delta": -0.0025014328778064643
+ },
+ {
+  "collection": "trecdl-pt",
+  "selector": "Jev",
+  "orderer": "OpenAI DM",
+  "a": -0.012211454408142974,
+  "pred_gain_positive": true,
+  "gain": -0.007790327293948129,
+  "p": 0.2410758924107589,
+  "delta": 0.004421127114194845
+ },
+ {
+  "collection": "trecdl",
+  "selector": "OpenAI DM",
+  "orderer": "Qwen3-RR-0.6B",
+  "a": 0.02478038018942208,
+  "pred_gain_positive": true,
+  "gain": 0.017773587255427548,
+  "p": 0.024397560243975602,
+  "delta": -0.007006792933994532
+ },
+ {
+  "collection": "trecdl",
+  "selector": "Jev",
+  "orderer": "Qwen3-RR-0.6B",
+  "a": 0.012894631099332976,
+  "pred_gain_positive": true,
+  "gain": 0.015813289713132783,
+  "p": 0.1105889411058894,
+  "delta": 0.002918658613799807
+ },
+ {
+  "collection": "trecdl",
+  "selector": "OpenAI DM",
+  "orderer": "DeepSeek",
+  "a": 0.005774624907296855,
+  "pred_gain_positive": true,
+  "gain": 0.003120066905730634,
+  "p": 0.5227477252274773,
+  "delta": -0.0026545580015662207
+ },
+ {
+  "collection": "trecdl",
+  "selector": "Jev",
+  "orderer": "DeepSeek",
+  "a": -0.006111124182792249,
+  "pred_gain_positive": true,
+  "gain": -0.006524013941689555,
+  "p": 0.44285571442855715,
+  "delta": -0.0004128897588973057
+ },
+ {
+  "collection": "trecdl",
+  "selector": "OpenAI DM",
+  "orderer": "Jev",
+  "a": 0.011885749090089104,
+  "pred_gain_positive": true,
+  "gain": 0.008927398681301768,
+  "p": 0.1192880711928807,
+  "delta": -0.002958350408787336
+ },
+ {
+  "collection": "trecdl",
+  "selector": "Jev",
+  "orderer": "OpenAI DM",
+  "a": -0.011885749090089104,
+  "pred_gain_positive": true,
+  "gain": -0.006007416393695952,
+  "p": 0.27957204279572045,
+  "delta": 0.0058783326963931515
+ },
+ {
+  "collection": "bsard",
+  "selector": "OpenAI DM",
+  "orderer": "Qwen3-RR-0.6B",
+  "a": 0.13751076650130284,
+  "pred_gain_positive": true,
+  "gain": 0.13455581441259762,
+  "p": 9.999000099990002e-05,
+  "delta": -0.0029549520887052205
+ },
+ {
+  "collection": "bsard",
+  "selector": "Jev",
+  "orderer": "Qwen3-RR-0.6B",
+  "a": 0.11182907719963048,
+  "pred_gain_positive": true,
+  "gain": 0.1102141747265925,
+  "p": 9.999000099990002e-05,
+  "delta": -0.0016149024730379713
+ },
+ {
+  "collection": "bsard",
+  "selector": "OpenAI DM",
+  "orderer": "DeepSeek",
+  "a": 0.04458925072283065,
+  "pred_gain_positive": true,
+  "gain": 0.03932999727914027,
+  "p": 0.0010998900109989002,
+  "delta": -0.0052592534436903815
+ },
+ {
+  "collection": "bsard",
+  "selector": "Jev",
+  "orderer": "DeepSeek",
+  "a": 0.018907561421158292,
+  "pred_gain_positive": true,
+  "gain": 0.020573070215296696,
+  "p": 0.08739126087391261,
+  "delta": 0.001665508794138404
+ },
+ {
+  "collection": "bsard",
+  "selector": "OpenAI DM",
+  "orderer": "Jev",
+  "a": 0.02568168930167236,
+  "pred_gain_positive": true,
+  "gain": 0.025327171603796383,
+  "p": 0.0052994700529947,
+  "delta": -0.00035451769787597787
+ },
+ {
+  "collection": "bsard",
+  "selector": "Jev",
+  "orderer": "OpenAI DM",
+  "a": -0.02568168930167236,
+  "pred_gain_positive": false,
+  "gain": -0.025653066462256346,
+  "p": 0.0033996600339966003,
+  "delta": 2.8622839416014845e-05
+ },
+ {
+  "collection": "scifact",
+  "selector": "OpenAI DM",
+  "orderer": "DeepSeek",
+  "a": 0.08447511094291849,
+  "pred_gain_positive": true,
+  "gain": 0.0796043863539958,
+  "p": 9.999000099990002e-05,
+  "delta": -0.004870724588922681
+ },
+ {
+  "collection": "scifact",
+  "selector": "Jev",
+  "orderer": "DeepSeek",
+  "a": 0.09808594446860397,
+  "pred_gain_positive": true,
+  "gain": 0.0880298580804394,
+  "p": 9.999000099990002e-05,
+  "delta": -0.010056086388164576
+ },
+ {
+  "collection": "scifact",
+  "selector": "OpenAI DM",
+  "orderer": "Jev",
+  "a": -0.013610833525685484,
+  "pred_gain_positive": true,
+  "gain": -0.00671308871926346,
+  "p": 0.48355164483551644,
+  "delta": 0.006897744806422024
+ },
+ {
+  "collection": "scifact",
+  "selector": "Jev",
+  "orderer": "OpenAI DM",
+  "a": 0.013610833525685484,
+  "pred_gain_positive": true,
+  "gain": 0.01062372440850734,
+  "p": 0.28677132286771323,
+  "delta": -0.002987109117178144
+ },
+ {
+  "collection": "trec-covid",
+  "selector": "OpenAI DM",
+  "orderer": "DeepSeek",
+  "a": 0.0016013439584549038,
+  "pred_gain_positive": true,
+  "gain": 0.009120715789679101,
+  "p": 0.45085491450854914,
+  "delta": 0.0075193718312241975
+ },
+ {
+  "collection": "trec-covid",
+  "selector": "Jev",
+  "orderer": "DeepSeek",
+  "a": 0.011014171125728445,
+  "pred_gain_positive": true,
+  "gain": 0.011326302137127375,
+  "p": 0.37846215378462156,
+  "delta": 0.0003121310113989306
+ },
+ {
+  "collection": "trec-covid",
+  "selector": "OpenAI DM",
+  "orderer": "Jev",
+  "a": -0.00941282716727354,
+  "pred_gain_positive": true,
+  "gain": -0.0007138913375568379,
+  "p": 0.93000699930007,
+  "delta": 0.008698935829716703
+ },
+ {
+  "collection": "trec-covid",
+  "selector": "Jev",
+  "orderer": "OpenAI DM",
+  "a": 0.00941282716727354,
+  "pred_gain_positive": true,
+  "gain": 0.01031873136095407,
+  "p": 0.28277172282771723,
+  "delta": 0.000905904193680529
+ },
+ {
+  "collection": "nfcorpus",
+  "selector": "OpenAI DM",
+  "orderer": "DeepSeek",
+  "a": 0.013359529767242417,
+  "pred_gain_positive": true,
+  "gain": 0.02078031027343602,
+  "p": 9.999000099990002e-05,
+  "delta": 0.007420780506193603
+ },
+ {
+  "collection": "nfcorpus",
+  "selector": "Jev",
+  "orderer": "DeepSeek",
+  "a": 0.016071904326694586,
+  "pred_gain_positive": true,
+  "gain": 0.016472760926147967,
+  "p": 0.0072992700729927005,
+  "delta": 0.0004008565994533808
+ },
+ {
+  "collection": "nfcorpus",
+  "selector": "OpenAI DM",
+  "orderer": "Jev",
+  "a": -0.0027123745594521687,
+  "pred_gain_positive": true,
+  "gain": 0.004421851703126645,
+  "p": 0.17118288171182883,
+  "delta": 0.007134226262578813
+ },
+ {
+  "collection": "nfcorpus",
+  "selector": "Jev",
+  "orderer": "OpenAI DM",
+  "a": 0.0027123745594521687,
+  "pred_gain_positive": true,
+  "gain": 0.0026016153895885297,
+  "p": 0.6008399160083991,
+  "delta": -0.00011075916986363898
+ }
+]

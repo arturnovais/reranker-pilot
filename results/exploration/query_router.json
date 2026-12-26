@@ -1,0 +1,119 @@
+{
+ "regulation": {
+  "better_ranker": 0.832234388701102,
+  "selection": 0.8477204509760654,
+  "router": 0.8276451775609897,
+  "oracle": 0.8899390062179533,
+  "sent_to_ce_by_router": 0.45,
+  "share_of_oracle_gain": 0.2683678177130463,
+  "p_selection_against_router": 0.00039996000399960006
+ },
+ "aneel": {
+  "better_ranker": 0.698047558636562,
+  "selection": 0.7164255031828969,
+  "router": 0.6973218919816471,
+  "oracle": 0.7779687437364887,
+  "sent_to_ce_by_router": 0.4475,
+  "share_of_oracle_gain": 0.22995085124622042,
+  "p_selection_against_router": 0.0036996300369963003
+ },
+ "juristcu": {
+  "better_ranker": 0.7737474128600307,
+  "selection": 0.7597128210969262,
+  "router": 0.6726415304074366,
+  "oracle": 0.790390030876726,
+  "sent_to_ce_by_router": 0.12666666666666668,
+  "share_of_oracle_gain": -0.8432923082789909,
+  "p_selection_against_router": 9.999000099990002e-05
+ },
+ "quati": {
+  "better_ranker": 0.8072265542678282,
+  "selection": 0.8153314393892415,
+  "router": 0.7919324947958583,
+  "oracle": 0.8322054735703944,
+  "sent_to_ce_by_router": 0.32653061224489793,
+  "share_of_oracle_gain": 0.3244690061743628,
+  "p_selection_against_router": 0.19158084191580843
+ },
+ "msmarco": {
+  "better_ranker": 0.8144052206243638,
+  "selection": 0.7921639146098604,
+  "router": 0.7683044875430854,
+  "oracle": 0.8375429866361802,
+  "sent_to_ce_by_router": 0.06,
+  "share_of_oracle_gain": -0.9612555509094917,
+  "p_selection_against_router": 9.999000099990002e-05
+ },
+ "normastcu": {
+  "better_ranker": 0.37081044973034377,
+  "selection": 0.40001512688432844,
+  "router": 0.3850993111971069,
+  "oracle": 0.4337931989789235,
+  "sent_to_ce_by_router": 0.4782608695652174,
+  "share_of_oracle_gain": 0.4636932731964419,
+  "p_selection_against_router": 0.3053694630536946
+ },
+ "ulysses": {
+  "better_ranker": 0.644540073738639,
+  "selection": 0.6370036751702068,
+  "router": 0.6350037102273268,
+  "oracle": 0.6997301297548137,
+  "sent_to_ce_by_router": 0.29566563467492263,
+  "share_of_oracle_gain": -0.13655355896401722,
+  "p_selection_against_router": 0.39786021397860216
+ },
+ "trecdl-pt": {
+  "better_ranker": 0.6058002209089246,
+  "selection": 0.6128488479836236,
+  "router": 0.6022907002853318,
+  "oracle": 0.6382878912890294,
+  "sent_to_ce_by_router": 0.6082474226804123,
+  "share_of_oracle_gain": 0.21696314300872502,
+  "p_selection_against_router": 0.2833716628337166
+ },
+ "trecdl": {
+  "better_ranker": 0.6165074144005432,
+  "selection": 0.624932852302156,
+  "router": 0.6192038411177156,
+  "oracle": 0.6517577318562148,
+  "sent_to_ce_by_router": 0.6597938144329897,
+  "share_of_oracle_gain": 0.23901736238852425,
+  "p_selection_against_router": 0.3244675532446755
+ },
+ "bsard": {
+  "better_ranker": 0.5063215555197553,
+  "selection": 0.5058827837190977,
+  "router": 0.5021981794263756,
+  "oracle": 0.5320181438527998,
+  "sent_to_ce_by_router": 0.04504504504504504,
+  "share_of_oracle_gain": -0.01707509942451849,
+  "p_selection_against_router": 0.404959504049595
+ },
+ "scifact": {
+  "better_ranker": 0.7824153593582612,
+  "selection": 0.7856372406508135,
+  "router": 0.7608179107650894,
+  "oracle": 0.8295478560198559,
+  "sent_to_ce_by_router": 0.5366666666666666,
+  "share_of_oracle_gain": 0.06835795938596238,
+  "p_selection_against_router": 0.033396660333966606
+ },
+ "trec-covid": {
+  "better_ranker": 0.7293052431588339,
+  "selection": 0.7300456282223625,
+  "router": 0.7238954921402939,
+  "oracle": 0.7646175649563728,
+  "sent_to_ce_by_router": 0.64,
+  "share_of_oracle_gain": 0.020966762473833816,
+  "p_selection_against_router": 0.5351464853514648
+ },
+ "nfcorpus": {
+  "better_ranker": 0.34961478130514306,
+  "selection": 0.35974917850117066,
+  "router": 0.35190062795801796,
+  "oracle": 0.38073234748590484,
+  "sent_to_ce_by_router": 0.6253869969040248,
+  "share_of_oracle_gain": 0.3256809075991657,
+  "p_selection_against_router": 0.0045995400459954
+ }
+}

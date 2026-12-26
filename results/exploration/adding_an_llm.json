@@ -1,0 +1,142 @@
+{
+ "OpenAI": {
+  "trecdl": {
+   "ndcg": {
+    "CE": 0.6165074144005432,
+    "selection": 0.624932852302156,
+    "selection, then the LLM": 0.6321844085248236,
+    "the LLM only in doubt": 0.632577042763743,
+    "CE, then the LLM": 0.6281254481850412
+   },
+   "in_doubt": 0.9690721649484536,
+   "p": {
+    "selection, then the LLM - CE": 0.09919008099190081,
+    "the LLM only in doubt - selection, then the LLM": 1.0,
+    "selection, then the LLM - CE, then the LLM": 0.5571442855714429
+   }
+  },
+  "bsard": {
+   "ndcg": {
+    "CE": 0.38363786015057777,
+    "selection": 0.5058827837190977,
+    "selection, then the LLM": 0.5446059074242079,
+    "the LLM only in doubt": 0.539723861218687,
+    "CE, then the LLM": 0.4793128951750598
+   },
+   "in_doubt": 0.7117117117117117,
+   "p": {
+    "selection, then the LLM - CE": 9.999000099990002e-05,
+    "the LLM only in doubt - selection, then the LLM": 0.20587941205879412,
+    "selection, then the LLM - CE, then the LLM": 9.999000099990002e-05
+   }
+  },
+  "regulation": {
+   "ndcg": {
+    "CE": 0.8165492534699678,
+    "selection": 0.8477204509760654,
+    "selection, then the LLM": 0.8459303348812788,
+    "the LLM only in doubt": 0.844108319310108
+   },
+   "in_doubt": 0.8125,
+   "p": {
+    "selection, then the LLM - CE": 0.0040995900409959,
+    "the LLM only in doubt - selection, then the LLM": 0.37366263373662634
+   }
+  },
+  "normastcu": {
+   "ndcg": {
+    "CE": 0.6915630021075987,
+    "selection": 0.7085476143239177,
+    "selection, then the LLM": 0.7355364804960025,
+    "the LLM only in doubt": 0.7355364804960025,
+    "CE, then the LLM": 0.7134944263641686
+   },
+   "in_doubt": 0.9347826086956522,
+   "p": {
+    "selection, then the LLM - CE": 0.013398660133986601,
+    "the LLM only in doubt - selection, then the LLM": 1.0,
+    "selection, then the LLM - CE, then the LLM": 0.17198280171982802
+   }
+  },
+  "ulysses": {
+   "ndcg": {
+    "CE": 0.817810065777868,
+    "selection": 0.8384587719266993,
+    "selection, then the LLM": 0.8431969979960535,
+    "the LLM only in doubt": 0.8412338330697948
+   },
+   "in_doubt": 0.84,
+   "p": {
+    "selection, then the LLM - CE": 9.999000099990002e-05,
+    "the LLM only in doubt - selection, then the LLM": 0.2745725427457254
+   }
+  }
+ },
+ "Jev": {
+  "trecdl": {
+   "ndcg": {
+    "CE": 0.6165074144005432,
+    "selection": 0.6157354454238637,
+    "selection, then the LLM": 0.6215949464982484,
+    "the LLM only in doubt": 0.6203833498446568
+   },
+   "in_doubt": 0.9278350515463918,
+   "p": {
+    "selection, then the LLM - CE": 0.601939806019398,
+    "the LLM only in doubt - selection, then the LLM": 0.12588741125887412
+   }
+  },
+  "bsard": {
+   "ndcg": {
+    "CE": 0.38363786015057777,
+    "selection": 0.4796115549898801,
+    "selection, then the LLM": 0.527062408143948,
+    "the LLM only in doubt": 0.5200830344900513
+   },
+   "in_doubt": 0.7207207207207207,
+   "p": {
+    "selection, then the LLM - CE": 9.999000099990002e-05,
+    "the LLM only in doubt - selection, then the LLM": 0.010798920107989201
+   }
+  },
+  "regulation": {
+   "ndcg": {
+    "CE": 0.8165492534699678,
+    "selection": 0.8477187249071201,
+    "selection, then the LLM": 0.8520221136369319,
+    "the LLM only in doubt": 0.8474420300831076
+   },
+   "in_doubt": 0.715,
+   "p": {
+    "selection, then the LLM - CE": 0.00039996000399960006,
+    "the LLM only in doubt - selection, then the LLM": 0.0377962203779622
+   }
+  },
+  "normastcu": {
+   "ndcg": {
+    "CE": 0.6915630021075987,
+    "selection": 0.7064298513002505,
+    "selection, then the LLM": 0.7161567608137025,
+    "the LLM only in doubt": 0.7209224352164424
+   },
+   "in_doubt": 0.8478260869565217,
+   "p": {
+    "selection, then the LLM - CE": 0.1678832116788321,
+    "the LLM only in doubt - selection, then the LLM": 1.0
+   }
+  },
+  "ulysses": {
+   "ndcg": {
+    "CE": 0.817810065777868,
+    "selection": 0.8359598107752166,
+    "selection, then the LLM": 0.8407680074556547,
+    "the LLM only in doubt": 0.8400394863789157
+   },
+   "in_doubt": 0.8633333333333333,
+   "p": {
+    "selection, then the LLM - CE": 0.00019998000199980003,
+    "the LLM only in doubt - selection, then the LLM": 0.29827017298270175
+   }
+  }
+ }
+}

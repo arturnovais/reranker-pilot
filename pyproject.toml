@@ -1,0 +1,48 @@
+[project]
+name = "reranker-pilot"
+version = "1.0.0"
+description = "Code and data of a study on choosing between decision models and cross-encoders for re-ranking"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "matplotlib",
+    "numpy",
+    "scikit-learn",
+    "scipy",
+]
+
+[project.optional-dependencies]
+experiments = [
+    "bm25s",
+    "datasets",
+    "httpx",
+    "huggingface-hub",
+    "laya>=0.4.0",
+    "mlx-lm; sys_platform == 'darwin'",
+    "pandas",
+    "pyarrow",
+    "pystemmer",
+    "sentence-transformers",
+    "torch",
+    "tqdm",
+    "transformers",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+extend-select = ["E501", "I"]

@@ -1,0 +1,589 @@
+{
+ "study": {
+  "regulation": {
+   "cross-encoder": 0.8165492534699678,
+   "ndcg": {
+    "accepted": 0.8477204509760654,
+    "uncertain": 0.8330687027262565,
+    "all but rejected": 0.833453041014875
+   },
+   "sent_to_ce": {
+    "accepted": 3.06,
+    "uncertain": 2.5725,
+    "all but rejected": 5.6325
+   },
+   "p_against_ce": {
+    "accepted": 9.999000099990002e-05,
+    "uncertain": 0.10218978102189781,
+    "all but rejected": 9.999000099990002e-05
+   },
+   "above_ce": [
+    "accepted",
+    "all but rejected"
+   ],
+   "pairwise": {
+    "accepted - uncertain": 0,
+    "accepted - all but rejected": 1,
+    "uncertain - all but rejected": 0
+   },
+   "pairwise_p": {
+    "accepted - uncertain": 0.0638936106389361,
+    "accepted - all but rejected": 0.0034996500349965005,
+    "uncertain - all but rejected": 0.9632036796320368
+   }
+  },
+  "aneel": {
+   "cross-encoder": 0.698047558636562,
+   "ndcg": {
+    "accepted": 0.7164255031828969,
+    "uncertain": 0.6944474366318784,
+    "all but rejected": 0.7127521186402103
+   },
+   "sent_to_ce": {
+    "accepted": 4.5925,
+    "uncertain": 3.47,
+    "all but rejected": 8.0625
+   },
+   "p_against_ce": {
+    "accepted": 0.0051994800519948,
+    "uncertain": 0.797920207979202,
+    "all but rejected": 0.008399160083991601
+   },
+   "above_ce": [
+    "accepted",
+    "all but rejected"
+   ],
+   "pairwise": {
+    "accepted - uncertain": 0,
+    "accepted - all but rejected": 0,
+    "uncertain - all but rejected": 0
+   },
+   "pairwise_p": {
+    "accepted - uncertain": 0.052894710528947106,
+    "accepted - all but rejected": 0.42195780421957807,
+    "uncertain - all but rejected": 0.13038696130386962
+   }
+  },
+  "juristcu": {
+   "cross-encoder": 0.7737474128600307,
+   "ndcg": {
+    "accepted": 0.7597128210969262,
+    "uncertain": 0.635181929137893,
+    "all but rejected": 0.7736964655573427
+   },
+   "sent_to_ce": {
+    "accepted": 23.573333333333334,
+    "uncertain": 15.626666666666667,
+    "all but rejected": 39.2
+   },
+   "p_against_ce": {
+    "accepted": 0.0408959104089591,
+    "uncertain": 9.999000099990002e-05,
+    "all but rejected": 0.9919008099190081
+   },
+   "above_ce": [],
+   "pairwise": {
+    "accepted - uncertain": 1,
+    "accepted - all but rejected": -1,
+    "uncertain - all but rejected": -1
+   },
+   "pairwise_p": {
+    "accepted - uncertain": 9.999000099990002e-05,
+    "accepted - all but rejected": 0.0038996100389961006,
+    "uncertain - all but rejected": 9.999000099990002e-05
+   }
+  },
+  "quati": {
+   "cross-encoder": 0.6638811534743424,
+   "ndcg": {
+    "accepted": 0.8153314393892415,
+    "uncertain": 0.8007294698200997,
+    "all but rejected": 0.7742394326500243
+   },
+   "sent_to_ce": {
+    "accepted": 7.326530612244898,
+    "uncertain": 11.959183673469388,
+    "all but rejected": 19.285714285714285
+   },
+   "p_against_ce": {
+    "accepted": 9.999000099990002e-05,
+    "uncertain": 9.999000099990002e-05,
+    "all but rejected": 9.999000099990002e-05
+   },
+   "above_ce": [
+    "accepted",
+    "uncertain",
+    "all but rejected"
+   ],
+   "pairwise": {
+    "accepted - uncertain": 0,
+    "accepted - all but rejected": 1,
+    "uncertain - all but rejected": 0
+   },
+   "pairwise_p": {
+    "accepted - uncertain": 0.25317468253174685,
+    "accepted - all but rejected": 0.0230976902309769,
+    "uncertain - all but rejected": 0.18748125187481252
+   }
+  },
+  "msmarco": {
+   "cross-encoder": 0.8144052206243638,
+   "ndcg": {
+    "accepted": 0.7921639146098604,
+    "uncertain": 0.7651883838256793,
+    "all but rejected": 0.8007953195384312
+   },
+   "sent_to_ce": {
+    "accepted": 1.8675,
+    "uncertain": 1.265,
+    "all but rejected": 3.1325
+   },
+   "p_against_ce": {
+    "accepted": 0.0018998100189981002,
+    "uncertain": 9.999000099990002e-05,
+    "all but rejected": 0.013898610138986101
+   },
+   "above_ce": [],
+   "pairwise": {
+    "accepted - uncertain": 1,
+    "accepted - all but rejected": 0,
+    "uncertain - all but rejected": -1
+   },
+   "pairwise_p": {
+    "accepted - uncertain": 0.0005999400059994001,
+    "accepted - all but rejected": 0.0683931606839316,
+    "uncertain - all but rejected": 9.999000099990002e-05
+   }
+  },
+  "normastcu": {
+   "cross-encoder": 0.37081044973034377,
+   "ndcg": {
+    "accepted": 0.40001512688432844,
+    "uncertain": 0.35048532697531537,
+    "all but rejected": 0.4017054409427098
+   },
+   "sent_to_ce": {
+    "accepted": 10.543478260869565,
+    "uncertain": 7.565217391304348,
+    "all but rejected": 18.108695652173914
+   },
+   "p_against_ce": {
+    "accepted": 0.070992900709929,
+    "uncertain": 0.5358464153584641,
+    "all but rejected": 0.030496950304969503
+   },
+   "above_ce": [
+    "all but rejected"
+   ],
+   "pairwise": {
+    "accepted - uncertain": 0,
+    "accepted - all but rejected": 0,
+    "uncertain - all but rejected": -1
+   },
+   "pairwise_p": {
+    "accepted - uncertain": 0.052594740525947405,
+    "accepted - all but rejected": 0.7462253774622538,
+    "uncertain - all but rejected": 0.0491950804919508
+   }
+  },
+  "ulysses": {
+   "cross-encoder": 0.644540073738639,
+   "ndcg": {
+    "accepted": 0.6370036751702068,
+    "uncertain": 0.6170637618402742,
+    "all but rejected": 0.6449682183915812
+   },
+   "sent_to_ce": {
+    "accepted": 4.479876160990712,
+    "uncertain": 4.157894736842105,
+    "all but rejected": 8.637770897832818
+   },
+   "p_against_ce": {
+    "accepted": 0.2742725727427257,
+    "uncertain": 9.999000099990002e-05,
+    "all but rejected": 0.939006099390061
+   },
+   "above_ce": [],
+   "pairwise": {
+    "accepted - uncertain": 1,
+    "accepted - all but rejected": -1,
+    "uncertain - all but rejected": -1
+   },
+   "pairwise_p": {
+    "accepted - uncertain": 9.999000099990002e-05,
+    "accepted - all but rejected": 0.0160983901609839,
+    "uncertain - all but rejected": 9.999000099990002e-05
+   }
+  },
+  "trecdl-pt": {
+   "cross-encoder": 0.5920683511184865,
+   "ndcg": {
+    "accepted": 0.6128488479836236,
+    "uncertain": 0.6061052257059159,
+    "all but rejected": 0.6084876142012506
+   },
+   "sent_to_ce": {
+    "accepted": 10.43298969072165,
+    "uncertain": 6.34020618556701,
+    "all but rejected": 16.77319587628866
+   },
+   "p_against_ce": {
+    "accepted": 0.022997700229977002,
+    "uncertain": 0.25507449255074494,
+    "all but rejected": 0.0036996300369963003
+   },
+   "above_ce": [
+    "accepted",
+    "all but rejected"
+   ],
+   "pairwise": {
+    "accepted - uncertain": 0,
+    "accepted - all but rejected": 0,
+    "uncertain - all but rejected": 0
+   },
+   "pairwise_p": {
+    "accepted - uncertain": 0.31486851314868514,
+    "accepted - all but rejected": 0.626937306269373,
+    "uncertain - all but rejected": 0.8101189881011899
+   }
+  },
+  "trecdl": {
+   "cross-encoder": 0.6165074144005432,
+   "ndcg": {
+    "accepted": 0.624932852302156,
+    "uncertain": 0.6155979491193913,
+    "all but rejected": 0.6190559048709837
+   },
+   "sent_to_ce": {
+    "accepted": 11.11340206185567,
+    "uncertain": 5.257731958762887,
+    "all but rejected": 16.371134020618555
+   },
+   "p_against_ce": {
+    "accepted": 0.1760823917608239,
+    "uncertain": 0.931006899310069,
+    "all but rejected": 0.6000399960003999
+   },
+   "above_ce": [],
+   "pairwise": {
+    "accepted - uncertain": 0,
+    "accepted - all but rejected": 0,
+    "uncertain - all but rejected": 0
+   },
+   "pairwise_p": {
+    "accepted - uncertain": 0.1785821417858214,
+    "accepted - all but rejected": 0.24237576242375763,
+    "uncertain - all but rejected": 0.6751324867513249
+   }
+  },
+  "bsard": {
+   "cross-encoder": 0.38363786015057777,
+   "ndcg": {
+    "accepted": 0.5058827837190977,
+    "uncertain": 0.49652392736045053,
+    "all but rejected": 0.47340304735552924
+   },
+   "sent_to_ce": {
+    "accepted": 0.9414414414414415,
+    "uncertain": 3.725225225225225,
+    "all but rejected": 4.666666666666667
+   },
+   "p_against_ce": {
+    "accepted": 9.999000099990002e-05,
+    "uncertain": 9.999000099990002e-05,
+    "all but rejected": 9.999000099990002e-05
+   },
+   "above_ce": [
+    "accepted",
+    "uncertain",
+    "all but rejected"
+   ],
+   "pairwise": {
+    "accepted - uncertain": 0,
+    "accepted - all but rejected": 1,
+    "uncertain - all but rejected": 1
+   },
+   "pairwise_p": {
+    "accepted - uncertain": 0.250974902509749,
+    "accepted - all but rejected": 0.000999900009999,
+    "uncertain - all but rejected": 0.006399360063993601
+   }
+  },
+  "scifact": {
+   "cross-encoder": 0.7531771895520992,
+   "ndcg": {
+    "accepted": 0.7856372406508135,
+    "uncertain": 0.7821888547480099,
+    "all but rejected": 0.7870953130973103
+   },
+   "sent_to_ce": {
+    "accepted": 0.8033333333333333,
+    "uncertain": 0.84,
+    "all but rejected": 1.6433333333333333
+   },
+   "p_against_ce": {
+    "accepted": 0.021497850214978503,
+    "uncertain": 0.025997400259974,
+    "all but rejected": 0.0053994600539946005
+   },
+   "above_ce": [
+    "accepted",
+    "uncertain",
+    "all but rejected"
+   ],
+   "pairwise": {
+    "accepted - uncertain": 0,
+    "accepted - all but rejected": 0,
+    "uncertain - all but rejected": 0
+   },
+   "pairwise_p": {
+    "accepted - uncertain": 0.5935406459354065,
+    "accepted - all but rejected": 0.8203179682031797,
+    "uncertain - all but rejected": 0.2812718728127187
+   }
+  },
+  "trec-covid": {
+   "cross-encoder": 0.7230292002134145,
+   "ndcg": {
+    "accepted": 0.7300456282223625,
+    "uncertain": 0.7349741810799013,
+    "all but rejected": 0.7360290716240663
+   },
+   "sent_to_ce": {
+    "accepted": 7.8,
+    "uncertain": 7.58,
+    "all but rejected": 15.38
+   },
+   "p_against_ce": {
+    "accepted": 0.5903409659034097,
+    "uncertain": 0.40505949405059494,
+    "all but rejected": 0.14928507149285072
+   },
+   "above_ce": [],
+   "pairwise": {
+    "accepted - uncertain": 0,
+    "accepted - all but rejected": 0,
+    "uncertain - all but rejected": 0
+   },
+   "pairwise_p": {
+    "accepted - uncertain": 0.6060393960603939,
+    "accepted - all but rejected": 0.575942405759424,
+    "uncertain - all but rejected": 0.9129087091290871
+   }
+  },
+  "nfcorpus": {
+   "cross-encoder": 0.3397650412360751,
+   "ndcg": {
+    "accepted": 0.35974917850117066,
+    "uncertain": 0.348586215013129,
+    "all but rejected": 0.3601438793035272
+   },
+   "sent_to_ce": {
+    "accepted": 4.928792569659443,
+    "uncertain": 1.7120743034055728,
+    "all but rejected": 6.640866873065016
+   },
+   "p_against_ce": {
+    "accepted": 0.00039996000399960006,
+    "uncertain": 0.21237876212378762,
+    "all but rejected": 9.999000099990002e-05
+   },
+   "above_ce": [
+    "accepted",
+    "all but rejected"
+   ],
+   "pairwise": {
+    "accepted - uncertain": 1,
+    "accepted - all but rejected": 0,
+    "uncertain - all but rejected": -1
+   },
+   "pairwise_p": {
+    "accepted - uncertain": 0.009799020097990201,
+    "accepted - all but rejected": 0.8526147385261473,
+    "uncertain - all but rejected": 0.011998800119988001
+   }
+  }
+ },
+ "collections_above_ce": {
+  "accepted": 7,
+  "uncertain": 3,
+  "all but rejected": 8
+ },
+ "floors": {
+  "by_floor": {
+   "0": {
+    "mean": -0.00417778218140175,
+    "worst": 0.02224130601450347,
+    "worst_collection": "msmarco",
+    "ce_share": 0.15547791123631133
+   },
+   "3": {
+    "mean": -0.0013285540267947774,
+    "worst": 0.01790116550449322,
+    "worst_collection": "bsard",
+    "ce_share": 0.18699472412725962
+   },
+   "5": {
+    "mean": 0.0005991010113442913,
+    "worst": 0.03956700543985736,
+    "worst_collection": "bsard",
+    "ce_share": 0.22263065491508435
+   },
+   "10": {
+    "mean": 0.006263443248760919,
+    "worst": 0.06663439826506273,
+    "worst_collection": "bsard",
+    "ce_share": 0.3288282080614764
+   }
+  },
+  "chosen_on_the_others": {
+   "mean": -0.002003991423668433,
+   "worst": 0.03956700543985736,
+   "worst_collection": "bsard",
+   "ce_share": 0.16005248581088594,
+   "floors": {
+    "regulation": 0,
+    "aneel": 0,
+    "juristcu": 0,
+    "quati": 0,
+    "msmarco": 0,
+    "normastcu": 0,
+    "ulysses": 0,
+    "trecdl-pt": 0,
+    "trecdl": 0,
+    "bsard": 5,
+    "scifact": 0,
+    "trec-covid": 0,
+    "nfcorpus": 0,
+    "webis-touche2020": 0,
+    "fiqa": 0,
+    "brtaxqa": 0,
+    "bright": 0,
+    "nq": 0
+   }
+  },
+  "per_collection": {
+   "0": {
+    "regulation": -0.023317774002047376,
+    "aneel": -0.0183779445463349,
+    "juristcu": 0.01403459176310451,
+    "quati": -0.008104885121413274,
+    "msmarco": 0.02224130601450347,
+    "normastcu": -0.02920467715398467,
+    "ulysses": 0.007536398568432134,
+    "trecdl-pt": -0.007048627074698999,
+    "trecdl": -0.008425437901612765,
+    "bsard": 0.00043877180065765575,
+    "scifact": -0.0032218812925522977,
+    "trec-covid": -0.0007403850635285814,
+    "nfcorpus": -0.0101343971960276,
+    "webis-touche2020": -0.0024515001538616965,
+    "fiqa": -0.018705753597624775,
+    "brtaxqa": -0.004879290635933842,
+    "bright": 0.003380107073308747,
+    "nq": 0.01178129925438276
+   },
+   "3": {
+    "regulation": -0.019500445180962833,
+    "aneel": -0.016205268930263528,
+    "juristcu": 0.014011825126821753,
+    "quati": -0.008640280151769764,
+    "msmarco": 0.0033418742377185895,
+    "normastcu": -0.02920467715398467,
+    "ulysses": 0.006775827089478992,
+    "trecdl-pt": -0.009298149677457235,
+    "trecdl": -0.009250169346147419,
+    "bsard": 0.01790116550449322,
+    "scifact": 0.013216585696917305,
+    "trec-covid": -0.0007751874618552312,
+    "nfcorpus": -0.008646250715465209,
+    "webis-touche2020": -0.0024515001538616965,
+    "fiqa": -0.018003075527772916,
+    "brtaxqa": 0.012998411286657796,
+    "bright": 0.017244737210737594,
+    "nq": 0.012570605664409262
+   },
+   "5": {
+    "regulation": -0.014313365289016167,
+    "aneel": -0.017296801459146693,
+    "juristcu": 0.013630391457963409,
+    "quati": -0.004894729087031369,
+    "msmarco": 0.00028781446386516585,
+    "normastcu": -0.04216930907413957,
+    "ulysses": 0.003667407972002157,
+    "trecdl-pt": -0.007950048938241139,
+    "trecdl": -0.007225452733655602,
+    "bsard": 0.03956700543985736,
+    "scifact": 0.018883184535185893,
+    "trec-covid": -0.0014569112286435537,
+    "nfcorpus": -0.008347787261737183,
+    "webis-touche2020": -0.003407687223018485,
+    "fiqa": -0.015957463736740674,
+    "brtaxqa": 0.026839318313900407,
+    "bright": 0.023381760463989237,
+    "nq": 0.00754649158880405
+   },
+   "10": {
+    "regulation": -0.005314810890860944,
+    "aneel": -0.010137546230328365,
+    "juristcu": 0.010727182916324796,
+    "quati": 0.005704752490272469,
+    "msmarco": 0.0019672093629534704,
+    "normastcu": -0.022665390870486135,
+    "ulysses": -1.4512509956876585e-05,
+    "trecdl-pt": -0.0043589106497468055,
+    "trecdl": -0.005630690383511716,
+    "bsard": 0.06663439826506273,
+    "scifact": 0.018244453452160525,
+    "trec-covid": -0.010132079881073008,
+    "nfcorpus": -0.005627085325244252,
+    "webis-touche2020": -0.006795133504902406,
+    "fiqa": -0.009634795740989521,
+    "brtaxqa": 0.047654924065009485,
+    "bright": 0.03550691507611179,
+    "nq": 0.00661309883690131
+   }
+  }
+ },
+ "all_but_rejected_minus_better": {
+  "k": 23,
+  "estimate": -0.011327471967311854,
+  "se": 0.009609146682018845,
+  "interval": [
+   -0.03125562247669006,
+   0.008600678542066354
+  ],
+  "prediction_interval": [
+   -0.05718063539486991,
+   0.0345256914602462
+  ],
+  "tau": 0.021491406717573592,
+  "i2": 0.9034232267553188,
+  "p_noninferior_0.01": 0.5543094310481689,
+  "per_collection": {
+   "regulation": 0.010551990803957079,
+   "aneel": 0.014704560003648282,
+   "juristcu": -5.0947302687953666e-05,
+   "quati": -0.03298712161780393,
+   "msmarco": -0.01360990108593263,
+   "normastcu": 0.030894991212366052,
+   "ulysses": 0.000428144652942275,
+   "trecdl-pt": 0.0026873932923260346,
+   "trecdl": 0.0025484904704404787,
+   "bsard": -0.03291850816422609,
+   "scifact": 0.004679953739049059,
+   "trec-covid": 0.00672382846523234,
+   "nfcorpus": 0.01052909799838414,
+   "webis-touche2020": 0.0039950653325827035,
+   "fiqa": 0.011926912645463916,
+   "brtaxqa": -0.009455943214224716,
+   "bright": -0.014638591499946734,
+   "nq": -0.007627815358003276,
+   "quora": -0.23438669964829573,
+   "cqadupstack-english": 0.0063406959113285755,
+   "arguana": -0.13182376633049253,
+   "dbpedia-entity": -0.012440123385277835,
+   "cqadupstack-physics": -0.03330619107455307
+  }
+ }
+}

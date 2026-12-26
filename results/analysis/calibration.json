@@ -1,0 +1,616 @@
+{
+ "judged_candidates": {
+  "normastcu": {
+   "OpenAI": {
+    "pairs": 287,
+    "share_relevant": 0.6236933797909407,
+    "calibration_error": 0.26445993031358883,
+    "accepted": 0.3832752613240418,
+    "relevant_among_accepted": 0.8727272727272727,
+    "relevant_among_rejected": 0.384,
+    "reliability": [
+     {
+      "mean_probability": 0.007622950819672132,
+      "share_relevant": 0.39344262295081966,
+      "pairs": 122
+     },
+     {
+      "mean_probability": 0.1386666666666667,
+      "share_relevant": 0.3333333333333333,
+      "pairs": 15
+     },
+     {
+      "mean_probability": 0.2418181818181818,
+      "share_relevant": 0.6363636363636364,
+      "pairs": 11
+     },
+     {
+      "mean_probability": 0.3433333333333333,
+      "share_relevant": 1.0,
+      "pairs": 3
+     },
+     {
+      "mean_probability": 0.45249999999999996,
+      "share_relevant": 1.0,
+      "pairs": 4
+     },
+     {
+      "mean_probability": 0.5366666666666667,
+      "share_relevant": 1.0,
+      "pairs": 3
+     },
+     {
+      "mean_probability": 0.6533333333333333,
+      "share_relevant": 0.4444444444444444,
+      "pairs": 9
+     },
+     {
+      "mean_probability": 0.755,
+      "share_relevant": 1.0,
+      "pairs": 4
+     },
+     {
+      "mean_probability": 0.8650000000000001,
+      "share_relevant": 0.8333333333333334,
+      "pairs": 6
+     },
+     {
+      "mean_probability": 0.9906363636363636,
+      "share_relevant": 0.8727272727272727,
+      "pairs": 110
+     }
+    ]
+   },
+   "Jev": {
+    "pairs": 287,
+    "share_relevant": 0.6236933797909407,
+    "calibration_error": 0.19261324041811848,
+    "accepted": 0.0313588850174216,
+    "relevant_among_accepted": 0.8888888888888888,
+    "relevant_among_rejected": 0.27906976744186046,
+    "reliability": [
+     {
+      "mean_probability": 0.058333333333333334,
+      "share_relevant": 0.2777777777777778,
+      "pairs": 36
+     },
+     {
+      "mean_probability": 0.14058823529411762,
+      "share_relevant": 0.5686274509803921,
+      "pairs": 51
+     },
+     {
+      "mean_probability": 0.24233333333333335,
+      "share_relevant": 0.6333333333333333,
+      "pairs": 30
+     },
+     {
+      "mean_probability": 0.3427777777777778,
+      "share_relevant": 0.5,
+      "pairs": 18
+     },
+     {
+      "mean_probability": 0.4453846153846154,
+      "share_relevant": 0.46153846153846156,
+      "pairs": 26
+     },
+     {
+      "mean_probability": 0.5424,
+      "share_relevant": 0.52,
+      "pairs": 25
+     },
+     {
+      "mean_probability": 0.6536666666666666,
+      "share_relevant": 0.8,
+      "pairs": 30
+     },
+     {
+      "mean_probability": 0.7550000000000001,
+      "share_relevant": 0.8928571428571429,
+      "pairs": 28
+     },
+     {
+      "mean_probability": 0.8397058823529412,
+      "share_relevant": 0.8823529411764706,
+      "pairs": 34
+     },
+     {
+      "mean_probability": 0.9233333333333333,
+      "share_relevant": 0.8888888888888888,
+      "pairs": 9
+     }
+    ]
+   }
+  },
+  "ulysses": {
+   "OpenAI": {
+    "pairs": 5397,
+    "share_relevant": 0.6494348712247545,
+    "calibration_error": 0.28478784509912913,
+    "accepted": 0.28756716694459883,
+    "relevant_among_accepted": 0.9413659793814433,
+    "relevant_among_rejected": 0.42562277580071173,
+    "reliability": [
+     {
+      "mean_probability": 0.005092989985693849,
+      "share_relevant": 0.4241773962804006,
+      "pairs": 2796
+     },
+     {
+      "mean_probability": 0.14144736842105263,
+      "share_relevant": 0.743421052631579,
+      "pairs": 152
+     },
+     {
+      "mean_probability": 0.246640625,
+      "share_relevant": 0.75,
+      "pairs": 128
+     },
+     {
+      "mean_probability": 0.35225352112676056,
+      "share_relevant": 0.8309859154929577,
+      "pairs": 71
+     },
+     {
+      "mean_probability": 0.4455294117647058,
+      "share_relevant": 0.8,
+      "pairs": 85
+     },
+     {
+      "mean_probability": 0.5466346153846154,
+      "share_relevant": 0.8173076923076923,
+      "pairs": 104
+     },
+     {
+      "mean_probability": 0.656220472440945,
+      "share_relevant": 0.8110236220472441,
+      "pairs": 127
+     },
+     {
+      "mean_probability": 0.7519745222929937,
+      "share_relevant": 0.8535031847133758,
+      "pairs": 157
+     },
+     {
+      "mean_probability": 0.8488888888888889,
+      "share_relevant": 0.8888888888888888,
+      "pairs": 225
+     },
+     {
+      "mean_probability": 0.9880412371134021,
+      "share_relevant": 0.9413659793814433,
+      "pairs": 1552
+     }
+    ]
+   },
+   "Jev": {
+    "pairs": 5397,
+    "share_relevant": 0.6494348712247545,
+    "calibration_error": 0.26406707430053733,
+    "accepted": 0.10042616268297203,
+    "relevant_among_accepted": 0.9704797047970479,
+    "relevant_among_rejected": 0.34364454443194603,
+    "reliability": [
+     {
+      "mean_probability": 0.04713690476190477,
+      "share_relevant": 0.3345238095238095,
+      "pairs": 1680
+     },
+     {
+      "mean_probability": 0.13962373371924744,
+      "share_relevant": 0.5586107091172214,
+      "pairs": 691
+     },
+     {
+      "mean_probability": 0.24538631346578366,
+      "share_relevant": 0.7306843267108167,
+      "pairs": 453
+     },
+     {
+      "mean_probability": 0.346583850931677,
+      "share_relevant": 0.7515527950310559,
+      "pairs": 322
+     },
+     {
+      "mean_probability": 0.44116040955631397,
+      "share_relevant": 0.7235494880546075,
+      "pairs": 293
+     },
+     {
+      "mean_probability": 0.5523863636363636,
+      "share_relevant": 0.7916666666666666,
+      "pairs": 264
+     },
+     {
+      "mean_probability": 0.6551898734177215,
+      "share_relevant": 0.8312236286919831,
+      "pairs": 237
+     },
+     {
+      "mean_probability": 0.7512237762237762,
+      "share_relevant": 0.8636363636363636,
+      "pairs": 286
+     },
+     {
+      "mean_probability": 0.8521462639109698,
+      "share_relevant": 0.9427662957074722,
+      "pairs": 629
+     },
+     {
+      "mean_probability": 0.9228413284132841,
+      "share_relevant": 0.9704797047970479,
+      "pairs": 542
+     }
+    ]
+   }
+  },
+  "trecdl-pt": {
+   "OpenAI": {
+    "pairs": 3092,
+    "share_relevant": 0.2849288486416559,
+    "calibration_error": 0.1916203104786546,
+    "accepted": 0.314359637774903,
+    "relevant_among_accepted": 0.6378600823045267,
+    "relevant_among_rejected": 0.0663771712158809,
+    "reliability": [
+     {
+      "mean_probability": 0.005518102372034956,
+      "share_relevant": 0.06554307116104868,
+      "pairs": 1602
+     },
+     {
+      "mean_probability": 0.14094594594594595,
+      "share_relevant": 0.33783783783783783,
+      "pairs": 74
+     },
+     {
+      "mean_probability": 0.24740740740740735,
+      "share_relevant": 0.24074074074074073,
+      "pairs": 54
+     },
+     {
+      "mean_probability": 0.33999999999999997,
+      "share_relevant": 0.14634146341463414,
+      "pairs": 41
+     },
+     {
+      "mean_probability": 0.44925,
+      "share_relevant": 0.325,
+      "pairs": 40
+     },
+     {
+      "mean_probability": 0.5488372093023256,
+      "share_relevant": 0.32558139534883723,
+      "pairs": 43
+     },
+     {
+      "mean_probability": 0.6530434782608695,
+      "share_relevant": 0.2318840579710145,
+      "pairs": 69
+     },
+     {
+      "mean_probability": 0.750722891566265,
+      "share_relevant": 0.3253012048192771,
+      "pairs": 83
+     },
+     {
+      "mean_probability": 0.8479824561403508,
+      "share_relevant": 0.3684210526315789,
+      "pairs": 114
+     },
+     {
+      "mean_probability": 0.9875,
+      "share_relevant": 0.6378600823045267,
+      "pairs": 972
+     }
+    ]
+   },
+   "Jev": {
+    "pairs": 3092,
+    "share_relevant": 0.2849288486416559,
+    "calibration_error": 0.13301099611901684,
+    "accepted": 0.2095730918499353,
+    "relevant_among_accepted": 0.7376543209876543,
+    "relevant_among_rejected": 0.0222007722007722,
+    "reliability": [
+     {
+      "mean_probability": 0.04176165803108809,
+      "share_relevant": 0.017616580310880828,
+      "pairs": 965
+     },
+     {
+      "mean_probability": 0.13950704225352115,
+      "share_relevant": 0.1056338028169014,
+      "pairs": 426
+     },
+     {
+      "mean_probability": 0.2438423645320197,
+      "share_relevant": 0.13793103448275862,
+      "pairs": 203
+     },
+     {
+      "mean_probability": 0.3467153284671533,
+      "share_relevant": 0.23357664233576642,
+      "pairs": 137
+     },
+     {
+      "mean_probability": 0.4480645161290323,
+      "share_relevant": 0.25806451612903225,
+      "pairs": 124
+     },
+     {
+      "mean_probability": 0.54985401459854,
+      "share_relevant": 0.27007299270072993,
+      "pairs": 137
+     },
+     {
+      "mean_probability": 0.6539259259259259,
+      "share_relevant": 0.37037037037037035,
+      "pairs": 135
+     },
+     {
+      "mean_probability": 0.7556637168141593,
+      "share_relevant": 0.46017699115044247,
+      "pairs": 113
+     },
+     {
+      "mean_probability": 0.8474999999999999,
+      "share_relevant": 0.5392156862745098,
+      "pairs": 204
+     },
+     {
+      "mean_probability": 0.9538425925925926,
+      "share_relevant": 0.7376543209876543,
+      "pairs": 648
+     }
+    ]
+   }
+  },
+  "trecdl": {
+   "OpenAI": {
+    "pairs": 3092,
+    "share_relevant": 0.2849288486416559,
+    "calibration_error": 0.19722509702457958,
+    "accepted": 0.3369987063389392,
+    "relevant_among_accepted": 0.6170825335892515,
+    "relevant_among_rejected": 0.06361951822112415,
+    "reliability": [
+     {
+      "mean_probability": 0.004878655880522714,
+      "share_relevant": 0.06347230864965775,
+      "pairs": 1607
+     },
+     {
+      "mean_probability": 0.1394666666666667,
+      "share_relevant": 0.24,
+      "pairs": 75
+     },
+     {
+      "mean_probability": 0.24694444444444452,
+      "share_relevant": 0.3611111111111111,
+      "pairs": 36
+     },
+     {
+      "mean_probability": 0.3510344827586207,
+      "share_relevant": 0.20689655172413793,
+      "pairs": 29
+     },
+     {
+      "mean_probability": 0.44081081081081075,
+      "share_relevant": 0.1891891891891892,
+      "pairs": 37
+     },
+     {
+      "mean_probability": 0.5457407407407407,
+      "share_relevant": 0.25925925925925924,
+      "pairs": 54
+     },
+     {
+      "mean_probability": 0.6593749999999999,
+      "share_relevant": 0.2708333333333333,
+      "pairs": 48
+     },
+     {
+      "mean_probability": 0.759342105263158,
+      "share_relevant": 0.39473684210526316,
+      "pairs": 76
+     },
+     {
+      "mean_probability": 0.8457954545454546,
+      "share_relevant": 0.3977272727272727,
+      "pairs": 88
+     },
+     {
+      "mean_probability": 0.9906525911708254,
+      "share_relevant": 0.6170825335892515,
+      "pairs": 1042
+     }
+    ]
+   },
+   "Jev": {
+    "pairs": 3092,
+    "share_relevant": 0.2849288486416559,
+    "calibration_error": 0.13677231565329884,
+    "accepted": 0.23188874514877103,
+    "relevant_among_accepted": 0.7461645746164575,
+    "relevant_among_rejected": 0.022461814914645103,
+    "reliability": [
+     {
+      "mean_probability": 0.038681010289990644,
+      "share_relevant": 0.0205799812909261,
+      "pairs": 1069
+     },
+     {
+      "mean_probability": 0.1413981762917933,
+      "share_relevant": 0.1033434650455927,
+      "pairs": 329
+     },
+     {
+      "mean_probability": 0.24487804878048783,
+      "share_relevant": 0.14634146341463414,
+      "pairs": 205
+     },
+     {
+      "mean_probability": 0.35353982300884956,
+      "share_relevant": 0.19469026548672566,
+      "pairs": 113
+     },
+     {
+      "mean_probability": 0.44336,
+      "share_relevant": 0.288,
+      "pairs": 125
+     },
+     {
+      "mean_probability": 0.5538596491228069,
+      "share_relevant": 0.3333333333333333,
+      "pairs": 114
+     },
+     {
+      "mean_probability": 0.6531297709923665,
+      "share_relevant": 0.31297709923664124,
+      "pairs": 131
+     },
+     {
+      "mean_probability": 0.7480909090909091,
+      "share_relevant": 0.3181818181818182,
+      "pairs": 110
+     },
+     {
+      "mean_probability": 0.8437430167597766,
+      "share_relevant": 0.49162011173184356,
+      "pairs": 179
+     },
+     {
+      "mean_probability": 0.9601673640167363,
+      "share_relevant": 0.7461645746164575,
+      "pairs": 717
+     }
+    ]
+   }
+  }
+ },
+ "trecdl_first_stage_top_10": {
+  "OpenAI": {
+   "judged": 0.8979381443298969,
+   "pairs": 970,
+   "share_relevant": 0.33505154639175255,
+   "calibration_error": 0.1712783505154639,
+   "accepted": 0.36597938144329895,
+   "relevant_among_accepted": 0.6957746478873239,
+   "relevant_among_rejected": 0.06827309236947791,
+   "reliability": [
+    {
+     "mean_probability": 0.005212981744421907,
+     "share_relevant": 0.06693711967545639,
+     "pairs": 493
+    },
+    {
+     "mean_probability": 0.13294117647058826,
+     "share_relevant": 0.23529411764705882,
+     "pairs": 17
+    },
+    {
+     "mean_probability": 0.25,
+     "share_relevant": 0.5,
+     "pairs": 8
+    },
+    {
+     "mean_probability": 0.35454545454545455,
+     "share_relevant": 0.2727272727272727,
+     "pairs": 11
+    },
+    {
+     "mean_probability": 0.4354545454545455,
+     "share_relevant": 0.36363636363636365,
+     "pairs": 11
+    },
+    {
+     "mean_probability": 0.5491666666666666,
+     "share_relevant": 0.16666666666666666,
+     "pairs": 12
+    },
+    {
+     "mean_probability": 0.6514285714285714,
+     "share_relevant": 0.21428571428571427,
+     "pairs": 14
+    },
+    {
+     "mean_probability": 0.7595652173913041,
+     "share_relevant": 0.5217391304347826,
+     "pairs": 23
+    },
+    {
+     "mean_probability": 0.8369230769230769,
+     "share_relevant": 0.5,
+     "pairs": 26
+    },
+    {
+     "mean_probability": 0.992507042253521,
+     "share_relevant": 0.6957746478873239,
+     "pairs": 355
+    }
+   ]
+  },
+  "Jev": {
+   "judged": 0.8979381443298969,
+   "pairs": 970,
+   "share_relevant": 0.33505154639175255,
+   "calibration_error": 0.10323711340206188,
+   "accepted": 0.2639175257731959,
+   "relevant_among_accepted": 0.796875,
+   "relevant_among_rejected": 0.020289855072463767,
+   "reliability": [
+    {
+     "mean_probability": 0.03441441441441442,
+     "share_relevant": 0.021021021021021023,
+     "pairs": 333
+    },
+    {
+     "mean_probability": 0.14376237623762378,
+     "share_relevant": 0.10891089108910891,
+     "pairs": 101
+    },
+    {
+     "mean_probability": 0.25070175438596487,
+     "share_relevant": 0.17543859649122806,
+     "pairs": 57
+    },
+    {
+     "mean_probability": 0.3483333333333334,
+     "share_relevant": 0.2,
+     "pairs": 30
+    },
+    {
+     "mean_probability": 0.44815789473684214,
+     "share_relevant": 0.3684210526315789,
+     "pairs": 38
+    },
+    {
+     "mean_probability": 0.5537931034482759,
+     "share_relevant": 0.3448275862068966,
+     "pairs": 29
+    },
+    {
+     "mean_probability": 0.6554761904761905,
+     "share_relevant": 0.6190476190476191,
+     "pairs": 42
+    },
+    {
+     "mean_probability": 0.7481818181818182,
+     "share_relevant": 0.36363636363636365,
+     "pairs": 33
+    },
+    {
+     "mean_probability": 0.8447058823529413,
+     "share_relevant": 0.49019607843137253,
+     "pairs": 51
+    },
+    {
+     "mean_probability": 0.9610546875,
+     "share_relevant": 0.796875,
+     "pairs": 256
+    }
+   ]
+  }
+ }
+}

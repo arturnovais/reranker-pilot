@@ -1,0 +1,62 @@
+{
+ "theta": 0.04200000000000001,
+ "tau": 0.9,
+ "pipelines": [
+  {
+   "collection": "webis-touche2020",
+   "selector": "OpenAI DM",
+   "reference": "Jev",
+   "n_queries": 49,
+   "a_hat": 0.08688180550865734,
+   "mean_accepted": 18.448979591836736,
+   "P1_gate": true
+  },
+  {
+   "collection": "webis-touche2020",
+   "selector": "Jev",
+   "reference": "OpenAI DM",
+   "n_queries": 49,
+   "a_hat": 0.07037971371129849,
+   "mean_accepted": 7.285714285714286,
+   "P1_gate": true
+  },
+  {
+   "collection": "fiqa",
+   "selector": "OpenAI DM",
+   "reference": "Jev",
+   "n_queries": 200,
+   "a_hat": 0.11681641132815618,
+   "mean_accepted": 3.035,
+   "P1_gate": true
+  },
+  {
+   "collection": "fiqa",
+   "selector": "Jev",
+   "reference": "OpenAI DM",
+   "n_queries": 200,
+   "a_hat": 0.13519338454631274,
+   "mean_accepted": 1.455,
+   "P1_gate": true
+  },
+  {
+   "collection": "brtaxqa",
+   "selector": "OpenAI DM",
+   "reference": "Jev",
+   "n_queries": 200,
+   "a_hat": 0.12408498144898544,
+   "mean_accepted": 2.45,
+   "P1_gate": true
+  },
+  {
+   "collection": "brtaxqa",
+   "selector": "Jev",
+   "reference": "OpenAI DM",
+   "n_queries": 200,
+   "a_hat": 0.15481669329164585,
+   "mean_accepted": 1.95,
+   "P1_gate": true
+  }
+ ],
+ "P2": "OpenAI DM: mean nDCG@10(Select) >= max(mean CE, mean DM) - 0.022 on each collection",
+ "P3": "each DM: mean nDCG@10(Select) >= mean DM alone - 0.005 on each collection"
+}

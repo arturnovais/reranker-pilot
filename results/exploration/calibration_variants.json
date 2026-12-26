@@ -1,0 +1,610 @@
+{
+ "pairs_of_each_model": {
+  "trecdl": {
+   "OpenAI": {
+    "pairs": 3092,
+    "calibration_error": 0.19722509702457958,
+    "brier": 0.20128538163001292,
+    "auroc": 0.8505665871447632,
+    "irrelevant_accepted": 0.18046132971506107
+   },
+   "Jev": {
+    "pairs": 3092,
+    "calibration_error": 0.13677231565329884,
+    "brier": 0.15468428201811124,
+    "auroc": 0.8884983810695773,
+    "irrelevant_accepted": 0.08231569425599276
+   },
+   "CE": {
+    "pairs": 3092,
+    "calibration_error": 0.23159891716230058,
+    "brier": 0.21175579549455031,
+    "auroc": 0.876607571984264,
+    "irrelevant_accepted": 0.16101311623699682
+   },
+   "hosted": {
+    "pairs": 3092,
+    "calibration_error": 0.36596588171086675,
+    "brier": 0.27224830831198205,
+    "auroc": 0.8898426554668614,
+    "irrelevant_accepted": 0.045228403437358664
+   },
+   "Qwen3-Reranker-0.6B": {
+    "pairs": 3092,
+    "calibration_error": 0.2756264665528595,
+    "brier": 0.24931630783745148,
+    "auroc": 0.8479047338891139,
+    "irrelevant_accepted": 0.18407960199004975
+   },
+   "Qwen3.5-4B": {
+    "pairs": 3092,
+    "calibration_error": 0.1751178857882035,
+    "brier": 0.1953100841684724,
+    "auroc": 0.8440230998551767,
+    "irrelevant_accepted": 0.08367254635911352
+   },
+   "DeepSeek V4 Flash": {
+    "pairs": 3092,
+    "calibration_error": 0.27891325183176635,
+    "brier": 0.27395302959207146,
+    "auroc": 0.8721106571158243,
+    "irrelevant_accepted": 0.28900949796472186
+   },
+   "Jev, second run": {
+    "pairs": 3092,
+    "calibration_error": 0.13714747736093144,
+    "brier": 0.1541205045278137,
+    "auroc": 0.889899640174938,
+    "irrelevant_accepted": 0.07960199004975124
+   },
+   "Jev, third run": {
+    "pairs": 3092,
+    "calibration_error": 0.1375970245795602,
+    "brier": 0.15422894566623543,
+    "auroc": 0.8899086242505356,
+    "irrelevant_accepted": 0.07960199004975124
+   }
+  },
+  "ulysses": {
+   "OpenAI": {
+    "pairs": 5397,
+    "calibration_error": 0.1588845654993515,
+    "brier": 0.18480077821011676,
+    "auroc": 0.8342149360908054,
+    "irrelevant_accepted": 0.08127090301003345
+   },
+   "Jev": {
+    "pairs": 5397,
+    "calibration_error": 0.06878450991291458,
+    "brier": 0.16671878821567535,
+    "auroc": 0.8415772419628925,
+    "irrelevant_accepted": 0.01705685618729097
+   },
+   "CE": {
+    "pairs": 5397,
+    "calibration_error": 0.3188074789941304,
+    "brier": 0.31339985784868285,
+    "auroc": 0.7826648306986451,
+    "irrelevant_accepted": 0.32608695652173914
+   },
+   "hosted": {
+    "pairs": 2509,
+    "calibration_error": 0.37775810056197706,
+    "brier": 0.34491882639647053,
+    "auroc": 0.8277134197612023,
+    "irrelevant_accepted": 0.22930903568716782
+   },
+   "Qwen3-Reranker-0.6B": {
+    "pairs": 5397,
+    "calibration_error": 0.3839461079107214,
+    "brier": 0.3809524631748921,
+    "auroc": 0.7442314292344097,
+    "irrelevant_accepted": 0.551170568561873
+   },
+   "DeepSeek V4 Flash": {
+    "pairs": 2509,
+    "calibration_error": 0.18361780343896328,
+    "brier": 0.21633028163339962,
+    "auroc": 0.8125586038026223,
+    "irrelevant_accepted": 0.051632498101746395
+   },
+   "Jev, second run": {
+    "pairs": 5397,
+    "calibration_error": 0.06939225495645729,
+    "brier": 0.16712145636464698,
+    "auroc": 0.8414630960701299,
+    "irrelevant_accepted": 0.016387959866220735
+   },
+   "Jev, third run": {
+    "pairs": 5397,
+    "calibration_error": 0.06890309431165456,
+    "brier": 0.1669253103576061,
+    "auroc": 0.8414499654713885,
+    "irrelevant_accepted": 0.016387959866220735
+   }
+  },
+  "normastcu": {
+   "OpenAI": {
+    "pairs": 287,
+    "calibration_error": 0.26445993031358883,
+    "brier": 0.26570034843205576,
+    "auroc": 0.749948272294641,
+    "irrelevant_accepted": 0.12962962962962962
+   },
+   "Jev": {
+    "pairs": 287,
+    "calibration_error": 0.19261324041811848,
+    "brier": 0.2548822299651568,
+    "auroc": 0.7122646389406166,
+    "irrelevant_accepted": 0.009259259259259259
+   },
+   "CE": {
+    "pairs": 287,
+    "calibration_error": 0.29536470428140804,
+    "brier": 0.3190151225478389,
+    "auroc": 0.6782536726670805,
+    "irrelevant_accepted": 0.23148148148148148
+   },
+   "hosted": {
+    "pairs": 287,
+    "calibration_error": 0.17801031825783964,
+    "brier": 0.24352711146507836,
+    "auroc": 0.6856507345334161,
+    "irrelevant_accepted": 0.25
+   },
+   "Qwen3-Reranker-0.6B": {
+    "pairs": 287,
+    "calibration_error": 0.24823873976904873,
+    "brier": 0.28685199209577994,
+    "auroc": 0.6878232981584936,
+    "irrelevant_accepted": 0.25925925925925924
+   },
+   "DeepSeek V4 Flash": {
+    "pairs": 287,
+    "calibration_error": 0.19031469985919544,
+    "brier": 0.23631700066253733,
+    "auroc": 0.771570453134699,
+    "irrelevant_accepted": 0.07407407407407407
+   },
+   "Jev, second run": {
+    "pairs": 287,
+    "calibration_error": 0.19236933797909406,
+    "brier": 0.25446236933797906,
+    "auroc": 0.7142820194496172,
+    "irrelevant_accepted": 0.009259259259259259
+   },
+   "Jev, third run": {
+    "pairs": 287,
+    "calibration_error": 0.1879094076655053,
+    "brier": 0.25594808362369337,
+    "auroc": 0.7111007655700393,
+    "irrelevant_accepted": 0.0
+   }
+  },
+  "bsard": {
+   "OpenAI": {
+    "pairs": 11100,
+    "calibration_error": 0.04354324324324325,
+    "brier": 0.043928873873873876,
+    "auroc": 0.7878209722416477,
+    "irrelevant_accepted": 0.009956791283111027
+   },
+   "Jev": {
+    "pairs": 11100,
+    "calibration_error": 0.07574954954954956,
+    "brier": 0.053131369369369366,
+    "auroc": 0.8298083663198769,
+    "irrelevant_accepted": 0.0069509674995303404
+   },
+   "CE": {
+    "pairs": 11100,
+    "calibration_error": 0.15345565751606177,
+    "brier": 0.11809081159088479,
+    "auroc": 0.7180517428729617,
+    "irrelevant_accepted": 0.027803869998121362
+   },
+   "hosted": {
+    "pairs": 11100,
+    "calibration_error": 0.6272902219450451,
+    "brier": 0.4461781609749315,
+    "auroc": 0.876900053876412,
+    "irrelevant_accepted": 0.062089047529588576
+   },
+   "Qwen3-Reranker-0.6B": {
+    "pairs": 11100,
+    "calibration_error": 0.318931371851767,
+    "brier": 0.25297097262981966,
+    "auroc": 0.7344153581705524,
+    "irrelevant_accepted": 0.1420251737741875
+   },
+   "DeepSeek V4 Flash": {
+    "pairs": 11100,
+    "calibration_error": 0.07603861726056625,
+    "brier": 0.07015449952930902,
+    "auroc": 0.8419080070610376,
+    "irrelevant_accepted": 0.027897801991358256
+   },
+   "Jev, second run": {
+    "pairs": 11100,
+    "calibration_error": 0.07570990990990992,
+    "brier": 0.05317174774774775,
+    "auroc": 0.8317017994390563,
+    "irrelevant_accepted": 0.006763103513056547
+   },
+   "Jev, third run": {
+    "pairs": 11100,
+    "calibration_error": 0.07568288288288288,
+    "brier": 0.05303803603603603,
+    "auroc": 0.830926860494852,
+    "irrelevant_accepted": 0.006857035506293444
+   }
+  }
+ },
+ "intervals": {
+  "trecdl": {
+   "OpenAI": {
+    "calibration_error": [
+     0.16271875735986807,
+     0.23220814383765215
+    ],
+    "auroc": [
+     0.8229222442863442,
+     0.8801647515165723
+    ]
+   },
+   "CE": {
+    "calibration_error": [
+     0.1856082210698157,
+     0.2761715273583027
+    ],
+    "auroc": [
+     0.8460621971595665,
+     0.9063440447265089
+    ]
+   },
+   "hosted": {
+    "calibration_error": [
+     0.32143272607655127,
+     0.40559043291867136
+    ],
+    "auroc": [
+     0.8615774438264246,
+     0.9147367293782649
+    ]
+   }
+  },
+  "ulysses": {
+   "OpenAI": {
+    "calibration_error": [
+     0.14384529444059246,
+     0.17789204391409816
+    ],
+    "auroc": [
+     0.8138656846512141,
+     0.852198004370652
+    ]
+   },
+   "CE": {
+    "calibration_error": [
+     0.2982013348261569,
+     0.34134235663340934
+    ],
+    "auroc": [
+     0.763152976666746,
+     0.802935336911812
+    ]
+   },
+   "hosted": {
+    "calibration_error": [
+     0.34704119643419185,
+     0.41144068247273974
+    ],
+    "auroc": [
+     0.798410925184091,
+     0.8550059785704361
+    ]
+   }
+  },
+  "normastcu": {
+   "OpenAI": {
+    "calibration_error": [
+     0.19443019680196802,
+     0.3411761519393409
+    ],
+    "auroc": [
+     0.6728772473589243,
+     0.8199975975224223
+    ]
+   },
+   "CE": {
+    "calibration_error": [
+     0.22870203317091375,
+     0.3842312115807763
+    ],
+    "auroc": [
+     0.5825888721352048,
+     0.7742964954825334
+    ]
+   },
+   "hosted": {
+    "calibration_error": [
+     0.09066518886553397,
+     0.2799105785667976
+    ],
+    "auroc": [
+     0.5702903271384402,
+     0.8052695246188514
+    ]
+   }
+  },
+  "bsard": {
+   "OpenAI": {
+    "calibration_error": [
+     0.03461786036036036,
+     0.053968986486486493
+    ],
+    "auroc": [
+     0.7316762909360724,
+     0.8600646067147996
+    ]
+   },
+   "CE": {
+    "calibration_error": [
+     0.13522129824569729,
+     0.17819658612882422
+    ],
+    "auroc": [
+     0.6576625037650321,
+     0.7856650337783389
+    ]
+   },
+   "hosted": {
+    "calibration_error": [
+     0.6109567865272297,
+     0.6419584461904504
+    ],
+    "auroc": [
+     0.8447786519754668,
+     0.9154423215203314
+    ]
+   }
+  }
+ },
+ "same_pairs": {
+  "trecdl": {
+   "OpenAI": {
+    "pairs": 3092,
+    "calibration_error": 0.19722509702457958,
+    "brier": 0.20128538163001292,
+    "auroc": 0.8505665871447632,
+    "irrelevant_accepted": 0.18046132971506107
+   },
+   "Jev": {
+    "pairs": 3092,
+    "calibration_error": 0.13677231565329884,
+    "brier": 0.15468428201811124,
+    "auroc": 0.8884983810695773,
+    "irrelevant_accepted": 0.08231569425599276
+   },
+   "CE": {
+    "pairs": 3092,
+    "calibration_error": 0.23159891716230058,
+    "brier": 0.21175579549455031,
+    "auroc": 0.876607571984264,
+    "irrelevant_accepted": 0.16101311623699682
+   },
+   "hosted": {
+    "pairs": 3092,
+    "calibration_error": 0.36596588171086675,
+    "brier": 0.27224830831198205,
+    "auroc": 0.8898426554668614,
+    "irrelevant_accepted": 0.045228403437358664
+   },
+   "Qwen3-Reranker-0.6B": {
+    "pairs": 3092,
+    "calibration_error": 0.2756264665528595,
+    "brier": 0.24931630783745148,
+    "auroc": 0.8479047338891139,
+    "irrelevant_accepted": 0.18407960199004975
+   },
+   "Qwen3.5-4B": {
+    "pairs": 3092,
+    "calibration_error": 0.1751178857882035,
+    "brier": 0.1953100841684724,
+    "auroc": 0.8440230998551767,
+    "irrelevant_accepted": 0.08367254635911352
+   },
+   "DeepSeek V4 Flash": {
+    "pairs": 3092,
+    "calibration_error": 0.27891325183176635,
+    "brier": 0.27395302959207146,
+    "auroc": 0.8721106571158243,
+    "irrelevant_accepted": 0.28900949796472186
+   }
+  },
+  "ulysses": {
+   "OpenAI": {
+    "pairs": 2509,
+    "calibration_error": 0.1786727779992029,
+    "brier": 0.1993854523714627,
+    "auroc": 0.821115077484419,
+    "irrelevant_accepted": 0.09643128321943811
+   },
+   "Jev": {
+    "pairs": 2509,
+    "calibration_error": 0.08501793543244318,
+    "brier": 0.17475013949780788,
+    "auroc": 0.8357338597483603,
+    "irrelevant_accepted": 0.022779043280182234
+   },
+   "CE": {
+    "pairs": 2509,
+    "calibration_error": 0.2937554711349102,
+    "brier": 0.3027960150209091,
+    "auroc": 0.7770396034306156,
+    "irrelevant_accepted": 0.3363705391040243
+   },
+   "hosted": {
+    "pairs": 2509,
+    "calibration_error": 0.37775810056197706,
+    "brier": 0.34491882639647053,
+    "auroc": 0.8277134197612023,
+    "irrelevant_accepted": 0.22930903568716782
+   },
+   "Qwen3-Reranker-0.6B": {
+    "pairs": 2509,
+    "calibration_error": 0.36577239030211384,
+    "brier": 0.3676202708638897,
+    "auroc": 0.7342960918907625,
+    "irrelevant_accepted": 0.5565679574791192
+   },
+   "DeepSeek V4 Flash": {
+    "pairs": 2509,
+    "calibration_error": 0.18361780343896328,
+    "brier": 0.21633028163339962,
+    "auroc": 0.8125586038026223,
+    "irrelevant_accepted": 0.051632498101746395
+   }
+  },
+  "normastcu": {
+   "OpenAI": {
+    "pairs": 287,
+    "calibration_error": 0.26445993031358883,
+    "brier": 0.26570034843205576,
+    "auroc": 0.749948272294641,
+    "irrelevant_accepted": 0.12962962962962962
+   },
+   "Jev": {
+    "pairs": 287,
+    "calibration_error": 0.19261324041811848,
+    "brier": 0.2548822299651568,
+    "auroc": 0.7122646389406166,
+    "irrelevant_accepted": 0.009259259259259259
+   },
+   "CE": {
+    "pairs": 287,
+    "calibration_error": 0.29536470428140804,
+    "brier": 0.3190151225478389,
+    "auroc": 0.6782536726670805,
+    "irrelevant_accepted": 0.23148148148148148
+   },
+   "hosted": {
+    "pairs": 287,
+    "calibration_error": 0.17801031825783964,
+    "brier": 0.24352711146507836,
+    "auroc": 0.6856507345334161,
+    "irrelevant_accepted": 0.25
+   },
+   "Qwen3-Reranker-0.6B": {
+    "pairs": 287,
+    "calibration_error": 0.24823873976904873,
+    "brier": 0.28685199209577994,
+    "auroc": 0.6878232981584936,
+    "irrelevant_accepted": 0.25925925925925924
+   },
+   "DeepSeek V4 Flash": {
+    "pairs": 287,
+    "calibration_error": 0.19031469985919544,
+    "brier": 0.23631700066253733,
+    "auroc": 0.771570453134699,
+    "irrelevant_accepted": 0.07407407407407407
+   }
+  },
+  "bsard": {
+   "OpenAI": {
+    "pairs": 11100,
+    "calibration_error": 0.04354324324324325,
+    "brier": 0.043928873873873876,
+    "auroc": 0.7878209722416477,
+    "irrelevant_accepted": 0.009956791283111027
+   },
+   "Jev": {
+    "pairs": 11100,
+    "calibration_error": 0.07574954954954956,
+    "brier": 0.053131369369369366,
+    "auroc": 0.8298083663198769,
+    "irrelevant_accepted": 0.0069509674995303404
+   },
+   "CE": {
+    "pairs": 11100,
+    "calibration_error": 0.15345565751606177,
+    "brier": 0.11809081159088479,
+    "auroc": 0.7180517428729617,
+    "irrelevant_accepted": 0.027803869998121362
+   },
+   "hosted": {
+    "pairs": 11100,
+    "calibration_error": 0.6272902219450451,
+    "brier": 0.4461781609749315,
+    "auroc": 0.876900053876412,
+    "irrelevant_accepted": 0.062089047529588576
+   },
+   "Qwen3-Reranker-0.6B": {
+    "pairs": 11100,
+    "calibration_error": 0.318931371851767,
+    "brier": 0.25297097262981966,
+    "auroc": 0.7344153581705524,
+    "irrelevant_accepted": 0.1420251737741875
+   },
+   "DeepSeek V4 Flash": {
+    "pairs": 11100,
+    "calibration_error": 0.07603861726056625,
+    "brier": 0.07015449952930902,
+    "auroc": 0.8419080070610376,
+    "irrelevant_accepted": 0.027897801991358256
+   }
+  }
+ },
+ "scaled_on_the_other_collections": {
+  "OpenAI": {
+   "trecdl": 0.07673540325197947,
+   "ulysses": 0.21934381481578963,
+   "normastcu": 0.27031394694041605,
+   "bsard": 0.12230624524977426
+  },
+  "Jev": {
+   "trecdl": 0.06679017549918709,
+   "ulysses": 0.26282234632831303,
+   "normastcu": 0.3481144145470454,
+   "bsard": 0.11128563616498294
+  },
+  "CE": {
+   "trecdl": 0.047953774639290986,
+   "ulysses": 0.13357520857688762,
+   "normastcu": 0.33325870354422843,
+   "bsard": 0.07950416109587342
+  },
+  "hosted": {
+   "trecdl": 0.17851576281933323,
+   "ulysses": 0.12171172068588174,
+   "normastcu": 0.3268899035302319,
+   "bsard": 0.18492456041664623
+  }
+ },
+ "mapped_without_labels": {
+  "trecdl": {
+   "pairs": 1630,
+   "CE": 0.2449513629784733,
+   "CE, mapped": 0.16139487866603502,
+   "OpenAI": 0.20303680981595096
+  },
+  "ulysses": {
+   "pairs": 2695,
+   "CE": 0.3198297278384396,
+   "CE, mapped": 0.09080911169900444,
+   "OpenAI": 0.15251576994434135
+  },
+  "normastcu": {
+   "pairs": 152,
+   "CE": 0.2436757764781329,
+   "CE, mapped": 0.2292085786314839,
+   "OpenAI": 0.24756578947368424
+  },
+  "bsard": {
+   "pairs": 5550,
+   "CE": 0.15175173657500848,
+   "CE, mapped": 0.01132795459566528,
+   "OpenAI": 0.047747747747747746
+  }
+ }
+}

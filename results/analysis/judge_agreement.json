@@ -1,0 +1,122 @@
+{
+ "juristcu": {
+  "pairs": 300,
+  "kappa": 0.8822202731487283,
+  "kappa_relevant_or_not": 0.8286106032906764,
+  "same_grade": 0.7166666666666667,
+  "same_side_of_grade_2": 0.9166666666666666,
+  "spearman": 0.8806268708423917
+ },
+ "trecdl": {
+  "pairs": 1217,
+  "kappa": 0.45285912777946036,
+  "kappa_relevant_or_not": 0.40851602486655103,
+  "same_grade": 0.3886606409202958,
+  "same_side_of_grade_2": 0.7091207888249794,
+  "spearman": 0.5498323424103903
+ },
+ "ulysses": {
+  "pairs": 900,
+  "scale": "3 becomes 2",
+  "kappa": 0.5414654258452114,
+  "kappa_by_scale": {
+   "3 becomes 2": 0.5414654258452114,
+   "one grade lower": 0.4971977737196225
+  }
+ },
+ "normastcu": {
+  "pairs": 812,
+  "scale": "one grade lower",
+  "kappa": 0.5632165937043987,
+  "kappa_by_scale": {
+   "3 becomes 2": 0.4745428766089086,
+   "one grade lower": 0.5632165937043987
+  }
+ },
+ "normastcu_auditors": {
+  "pairs": 812,
+  "judge_with_all": 0.6152231063747198,
+  "same_grade": 0.5923645320197044,
+  "judge_minus_auditors": 0.27637520525451564,
+  "auditors": {
+   "A_1": {
+    "pairs": 804,
+    "kappa_with_the_others": 0.6924644996671843,
+    "kappa_with_the_judge": 0.5988433228180862
+   },
+   "A_2": {
+    "pairs": 711,
+    "kappa_with_the_others": 0.7588140355253891,
+    "kappa_with_the_judge": 0.5478928487611895
+   },
+   "A_3": {
+    "pairs": 804,
+    "kappa_with_the_others": 0.6237630542715289,
+    "kappa_with_the_judge": 0.47530738466036127
+   },
+   "A_4": {
+    "pairs": 721,
+    "kappa_with_the_others": 0.7182603719599427,
+    "kappa_with_the_judge": 0.5039651687140414
+   }
+  }
+ },
+ "second_judge": {
+  "pairs": 888,
+  "same_verdict": 0.9414414414414415,
+  "kappa": 0.7795600366636114,
+  "relevant": {
+   "gemini": 0.8153153153153153,
+   "gpt": 0.8716216216216216
+  },
+  "original_passage_confirmed": {
+   "pairs": 341,
+   "gemini": 0.9765395894428153,
+   "gpt": 0.9882697947214076
+  },
+  "precision_at_1": {
+   "ce-BAAI_bge-reranker-v2-m3": {
+    "original_labels": 0.6125,
+    "gemini": 0.9025,
+    "gpt": 0.96,
+    "both": 0.9025
+   },
+   "dm-point-jev-en": {
+    "original_labels": 0.5875,
+    "gemini": 0.9675,
+    "gpt": 0.98,
+    "both": 0.9675
+   },
+   "dm-point-luna-en": {
+    "original_labels": 0.58,
+    "gemini": 0.9525,
+    "gpt": 0.9725,
+    "both": 0.95
+   },
+   "dm-list-jev-en": {
+    "original_labels": 0.5675,
+    "gemini": 0.975,
+    "gpt": 0.985,
+    "both": 0.975
+   },
+   "dm-list-luna-en": {
+    "original_labels": 0.5725,
+    "gemini": 0.9625,
+    "gpt": 0.9825,
+    "both": 0.9625
+   },
+   "llm-list-gemini-3.5-flash": {
+    "original_labels": 0.53,
+    "gemini": 0.9775,
+    "gpt": 0.99,
+    "both": 0.9775
+   },
+   "hybrid": {
+    "original_labels": 0.4225,
+    "gemini": 0.71,
+    "gpt": 0.7775,
+    "both": 0.7075
+   }
+  }
+ }
+}

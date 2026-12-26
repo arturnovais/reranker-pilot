@@ -1,0 +1,347 @@
+{
+ "hosted_alone": {
+  "regulation": {
+   "searches_per_query": 1.0,
+   "usd_per_1000_queries": 2.0,
+   "median_seconds": 0.7890254790254403,
+   "by_labels": {
+    "native": {
+     "queries": 400,
+     "ndcg": {
+      "hosted": 0.8320509454979416,
+      "CE": 0.7948366300691047,
+      "OpenAI": 0.7833121764185432,
+      "Selection": 0.818154404071152,
+      "Jev": 0.7916012119133871
+     },
+     "p_of_hosted_against": {
+      "CE": 9.999000099990002e-05,
+      "OpenAI": 9.999000099990002e-05,
+      "Selection": 0.1508849115088491
+     }
+    },
+    "near duplicates": {
+     "queries": 400,
+     "ndcg": {
+      "hosted": 0.8609310974134448,
+      "CE": 0.8165492534699678,
+      "OpenAI": 0.832234388701102,
+      "Selection": 0.8477204509760654,
+      "Jev": 0.8433450860927553
+     },
+     "p_of_hosted_against": {
+      "CE": 9.999000099990002e-05,
+      "OpenAI": 0.0011998800119988001,
+      "Selection": 0.0908909109089091
+     }
+    }
+   }
+  },
+  "normastcu": {
+   "searches_per_query": 2.0,
+   "usd_per_1000_queries": 4.0,
+   "median_seconds": 1.3142382290097885,
+   "by_labels": {
+    "native": {
+     "queries": 46,
+     "ndcg": {
+      "hosted": 0.4476890950017582,
+      "CE": 0.37081044973034377,
+      "OpenAI": 0.35049718146250547,
+      "Selection": 0.40001512688432844,
+      "Jev": 0.3641565374649909
+     },
+     "p_of_hosted_against": {
+      "CE": 0.00039996000399960006,
+      "OpenAI": 0.000999900009999,
+      "Selection": 0.014498550144985502
+     }
+    },
+    "judged only": {
+     "queries": 46,
+     "ndcg": {
+      "hosted": 0.7215311707611172,
+      "CE": 0.6915630021075987,
+      "OpenAI": 0.6971321024402762,
+      "Selection": 0.7085476143239177,
+      "Jev": 0.7064298513002505
+     },
+     "p_of_hosted_against": {
+      "CE": 0.014098590140985901,
+      "OpenAI": 0.055694430556944306,
+      "Selection": 0.10888911108889111
+     }
+    }
+   }
+  },
+  "ulysses": {
+   "searches_per_query": 1.0,
+   "usd_per_1000_queries": 2.0,
+   "median_seconds": 1.045549292000942,
+   "by_labels": {
+    "native": {
+     "queries": 300,
+     "ndcg": {
+      "hosted": 0.677827997331744,
+      "CE": 0.6566887674236394,
+      "OpenAI": 0.619514275784705,
+      "Selection": 0.6497462113459258,
+      "Jev": 0.6160083047115391
+     },
+     "p_of_hosted_against": {
+      "CE": 0.0131986801319868,
+      "OpenAI": 9.999000099990002e-05,
+      "Selection": 0.000999900009999
+     }
+    },
+    "judged only": {
+     "queries": 300,
+     "ndcg": {
+      "hosted": 0.8339862178009849,
+      "CE": 0.817810065777868,
+      "OpenAI": 0.8370275989973117,
+      "Selection": 0.8384587719266993,
+      "Jev": 0.8337662397479422
+     },
+     "p_of_hosted_against": {
+      "CE": 0.0017998200179982,
+      "OpenAI": 0.4971502849715029,
+      "Selection": 0.3013698630136986
+     }
+    }
+   }
+  },
+  "trecdl": {
+   "searches_per_query": 1.0,
+   "usd_per_1000_queries": 2.0,
+   "median_seconds": 0.36061458295444027,
+   "by_labels": {
+    "native": {
+     "queries": 97,
+     "ndcg": {
+      "hosted": 0.6362280170575753,
+      "CE": 0.6165074144005432,
+      "OpenAI": 0.6156532385828714,
+      "Selection": 0.624932852302156,
+      "Jev": 0.6037674894927822
+     },
+     "p_of_hosted_against": {
+      "CE": 0.0005999400059994001,
+      "OpenAI": 0.019098090190980903,
+      "Selection": 0.0765923407659234
+     }
+    }
+   }
+  },
+  "bsard": {
+   "searches_per_query": 1.0,
+   "usd_per_1000_queries": 2.0,
+   "median_seconds": 0.7118449164845515,
+   "by_labels": {
+    "native": {
+     "queries": 222,
+     "ndcg": {
+      "hosted": 0.49434552984928637,
+      "CE": 0.38363786015057777,
+      "OpenAI": 0.5063215555197553,
+      "Selection": 0.5058827837190977,
+      "Jev": 0.48063986621808297
+     },
+     "p_of_hosted_against": {
+      "CE": 9.999000099990002e-05,
+      "OpenAI": 0.28987101289871015,
+      "Selection": 0.32286771322867713
+     }
+    }
+   }
+  }
+ },
+ "hosted_as_orderer": {
+  "regulation": {
+   "OpenAI": {
+    "orderer": 0.8609310974134448,
+    "selector": 0.832234388701102,
+    "selection": 0.8619486889220344,
+    "p_selection": 0.8457154284571543,
+    "sum": 0.8500623605393769,
+    "p_sum": 0.11588841115888411
+   },
+   "Jev": {
+    "orderer": 0.8609310974134448,
+    "selector": 0.8433450860927553,
+    "selection": 0.8554126657079371,
+    "p_selection": 0.3788621137886211,
+    "sum": 0.8571225729401533,
+    "p_sum": 0.5761423857614238
+   }
+  },
+  "normastcu": {
+   "OpenAI": {
+    "orderer": 0.4476890950017582,
+    "selector": 0.35049718146250547,
+    "selection": 0.4287070173559605,
+    "p_selection": 0.21427857214278573,
+    "sum": 0.35638550726624346,
+    "p_sum": 0.00019998000199980003
+   },
+   "Jev": {
+    "orderer": 0.4476890950017582,
+    "selector": 0.3641565374649909,
+    "selection": 0.372285653954964,
+    "p_selection": 0.0066993300669933005,
+    "sum": 0.37921691303474564,
+    "p_sum": 0.0010998900109989002
+   }
+  },
+  "ulysses": {
+   "OpenAI": {
+    "orderer": 0.677827997331744,
+    "selector": 0.619514275784705,
+    "selection": 0.6559203047706667,
+    "p_selection": 0.0022997700229977,
+    "sum": 0.652988938860113,
+    "p_sum": 0.0006999300069993001
+   },
+   "Jev": {
+    "orderer": 0.677827997331744,
+    "selector": 0.6160083047115391,
+    "selection": 0.6299415894353718,
+    "p_selection": 9.999000099990002e-05,
+    "sum": 0.6465654574657965,
+    "p_sum": 9.999000099990002e-05
+   }
+  },
+  "trecdl": {
+   "OpenAI": {
+    "orderer": 0.6362280170575753,
+    "selector": 0.6156532385828714,
+    "selection": 0.628090334058096,
+    "p_selection": 0.1451854814518548,
+    "sum": 0.6379299078396192,
+    "p_sum": 0.8056194380561944
+   },
+   "Jev": {
+    "orderer": 0.6362280170575753,
+    "selector": 0.6037674894927822,
+    "selection": 0.6175951111800732,
+    "p_selection": 0.007799220077992201,
+    "sum": 0.6339367767897583,
+    "p_sum": 0.7226277372262774
+   }
+  },
+  "bsard": {
+   "OpenAI": {
+    "orderer": 0.49434552984928637,
+    "selector": 0.5063215555197553,
+    "selection": 0.508170932726805,
+    "p_selection": 0.21707829217078292,
+    "sum": 0.5138510625444428,
+    "p_sum": 0.044195580441955803
+   },
+   "Jev": {
+    "orderer": 0.49434552984928637,
+    "selector": 0.48063986621808297,
+    "selection": 0.48330287843943076,
+    "p_selection": 0.3565643435656434,
+    "sum": 0.4903784637393358,
+    "p_sum": 0.7108289171082892
+   }
+  }
+ },
+ "qwen_as_orderer": {
+  "trecdl": {
+   "orderer": 0.5908728583934493,
+   "selector": 0.6156532385828714,
+   "selection": 0.6086464456488768,
+   "p_selection": 0.024397560243975602,
+   "sum": 0.6267622347026283,
+   "p_sum": 0.00039996000399960006
+  },
+  "bsard": {
+   "orderer": 0.3688107890184525,
+   "selector": 0.5063215555197553,
+   "selection": 0.5033666034310501,
+   "p_selection": 9.999000099990002e-05,
+   "sum": 0.48348537160251526,
+   "p_sum": 9.999000099990002e-05
+  },
+  "normastcu": {
+   "orderer": 0.6855070803862724,
+   "selector": 0.6971321024402762,
+   "selection": 0.6989983634498008,
+   "p_selection": 0.22857714228577142,
+   "sum": 0.7029900436038573,
+   "p_sum": 0.3023697630236976
+  },
+  "ulysses": {
+   "orderer": 0.7850384828771769,
+   "selector": 0.8259648842866343,
+   "selection": 0.8251491992192583,
+   "p_selection": 9.999000099990002e-05,
+   "sum": 0.8249746175810108,
+   "p_sum": 9.999000099990002e-05
+  }
+ },
+ "qwen_as_selector": {
+  "regulation": {
+   "CE": 0.8165492534699678,
+   "open model": 0.7596260639279511,
+   "selection by the open model": 0.8072390970981307,
+   "accepted by the open model": 10.9,
+   "selection by OpenAI": 0.8477204509760654,
+   "accepted by OpenAI": 3.06,
+   "p_against_ce": 0.008399160083991601,
+   "p_against_selection_by_openai": 9.999000099990002e-05
+  },
+  "aneel": {
+   "CE": 0.698047558636562,
+   "open model": 0.6232591979910689,
+   "selection by the open model": 0.6977501423291078,
+   "accepted by the open model": 12.8,
+   "selection by OpenAI": 0.7164255031828969,
+   "accepted by OpenAI": 4.5925,
+   "p_against_ce": 0.9504049595040496,
+   "p_against_selection_by_openai": 0.0165983401659834
+  },
+  "trecdl": {
+   "CE": 0.6165074144005432,
+   "open model": 0.5908728583934493,
+   "selection by the open model": 0.6076266800608516,
+   "accepted by the open model": 10.845360824742269,
+   "selection by OpenAI": 0.624932852302156,
+   "accepted by OpenAI": 11.11340206185567,
+   "p_against_ce": 0.18788121187881213,
+   "p_against_selection_by_openai": 0.0476952304769523
+  },
+  "bsard": {
+   "CE": 0.38363786015057777,
+   "open model": 0.3688107890184525,
+   "selection by the open model": 0.37535240567899264,
+   "accepted by the open model": 7.675675675675675,
+   "selection by OpenAI": 0.5058827837190977,
+   "accepted by OpenAI": 0.9414414414414415,
+   "p_against_ce": 0.48205179482051796,
+   "p_against_selection_by_openai": 9.999000099990002e-05
+  },
+  "normastcu": {
+   "CE": 0.37081044973034377,
+   "open model": 0.3749433583002703,
+   "selection by the open model": 0.39233653900338994,
+   "accepted by the open model": 10.826086956521738,
+   "selection by OpenAI": 0.40001512688432844,
+   "accepted by OpenAI": 10.543478260869565,
+   "p_against_ce": 0.3982601739826017,
+   "p_against_selection_by_openai": 0.7573242675732427
+  },
+  "ulysses": {
+   "CE": 0.644540073738639,
+   "open model": 0.5560884886726368,
+   "selection by the open model": 0.6289823124251551,
+   "accepted by the open model": 14.137770897832818,
+   "selection by OpenAI": 0.6370036751702068,
+   "accepted by OpenAI": 4.479876160990712,
+   "p_against_ce": 0.0007999200079992001,
+   "p_against_selection_by_openai": 0.27617238276172384
+  }
+ }
+}

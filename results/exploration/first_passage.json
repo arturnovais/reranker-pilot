@@ -1,0 +1,27 @@
+{
+ "ce-BAAI_bge-reranker-v2-m3": {
+  "labelled": 0.715,
+  "labelled_or_graded_relevant": 0.925,
+  "p_against_ce": 1.0
+ },
+ "dm-point-luna-en": {
+  "labelled": 0.6225,
+  "labelled_or_graded_relevant": 0.9025,
+  "p_against_ce": 0.07949205079492051
+ },
+ "dm-point-jev-en": {
+  "labelled": 0.63,
+  "labelled_or_graded_relevant": 0.885,
+  "p_against_ce": 0.005499450054994501
+ },
+ "dm-list-luna-en": {
+  "labelled": 0.6525,
+  "labelled_or_graded_relevant": 0.93,
+  "p_against_ce": 0.7601239876012399
+ },
+ "dm-list-jev-en": {
+  "labelled": 0.65,
+  "labelled_or_graded_relevant": 0.915,
+  "p_against_ce": 0.45695430456954306
+ }
+}

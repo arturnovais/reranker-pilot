@@ -1,0 +1,1224 @@
+{
+ "regulation": {
+  "Jev": {
+   "native": {
+    "CE": {
+     "ndcg": 0.7948366300691047,
+     "p_against_ce": 1.0,
+     "p_against_dm": 0.8048195180481952
+    },
+    "DM": {
+     "ndcg": 0.7916012119133871,
+     "p_against_ce": 0.8048195180481952,
+     "p_against_dm": 1.0
+    },
+    "Sum": {
+     "ndcg": 0.8243834061299498,
+     "p_against_ce": 0.0008999100089991,
+     "p_against_dm": 0.00019998000199980003
+    },
+    "CE, then DM on its top 3": {
+     "ndcg": 0.7933105719355206,
+     "p_against_ce": 0.8886111388861114,
+     "p_against_dm": 0.8162183781621838
+    },
+    "DM, then CE on its top 3": {
+     "ndcg": 0.8018544646269854,
+     "p_against_ce": 0.3327667233276672,
+     "p_against_dm": 0.3398660133986601
+    },
+    "CE, then DM on its top 5": {
+     "ndcg": 0.793570502187126,
+     "p_against_ce": 0.912008799120088,
+     "p_against_dm": 0.7308269173082692
+    },
+    "DM, then CE on its top 5": {
+     "ndcg": 0.8022933561261987,
+     "p_against_ce": 0.1396860313968603,
+     "p_against_dm": 0.3658634136586341
+    },
+    "CE, then DM on its top 10": {
+     "ndcg": 0.7931910762408872,
+     "p_against_ce": 0.8965103489651035,
+     "p_against_dm": 0.6935306469353064
+    },
+    "DM, then CE on its top 10": {
+     "ndcg": 0.7996951277830601,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.5138486151384861
+    },
+    "CE, DM on the 30% least sure": {
+     "ndcg": 0.7986517065847417,
+     "p_against_ce": 0.6357364263573643,
+     "p_against_dm": 0.49305069493050696
+    },
+    "DM, CE on the 30% least sure": {
+     "ndcg": 0.7918976969041033,
+     "p_against_ce": 0.7903209679032097,
+     "p_against_dm": 0.9681031896810319
+    },
+    "CE, DM on the 50% least sure": {
+     "ndcg": 0.8000462970426656,
+     "p_against_ce": 0.6124387561243876,
+     "p_against_dm": 0.2662733726627337
+    },
+    "DM, CE on the 50% least sure": {
+     "ndcg": 0.8034185938163819,
+     "p_against_ce": 0.2846715328467153,
+     "p_against_dm": 0.2420757924207579
+    }
+   },
+   "near duplicates": {
+    "CE": {
+     "ndcg": 0.8165492534699678,
+     "p_against_ce": 1.0,
+     "p_against_dm": 0.012798720127987202
+    },
+    "DM": {
+     "ndcg": 0.8433450860927553,
+     "p_against_ce": 0.012798720127987202,
+     "p_against_dm": 1.0
+    },
+    "Sum": {
+     "ndcg": 0.8557313040640413,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.0775922407759224
+    },
+    "CE, then DM on its top 3": {
+     "ndcg": 0.8347199123189529,
+     "p_against_ce": 0.015798420157984203,
+     "p_against_dm": 0.2585741425857414
+    },
+    "DM, then CE on its top 3": {
+     "ndcg": 0.8393303983686589,
+     "p_against_ce": 0.0016998300169983002,
+     "p_against_dm": 0.5938406159384062
+    },
+    "CE, then DM on its top 5": {
+     "ndcg": 0.8376674854000551,
+     "p_against_ce": 0.014598540145985401,
+     "p_against_dm": 0.37836216378362164
+    },
+    "DM, then CE on its top 5": {
+     "ndcg": 0.834711439961149,
+     "p_against_ce": 0.0014998500149985001,
+     "p_against_dm": 0.33096690330966905
+    },
+    "CE, then DM on its top 10": {
+     "ndcg": 0.837254774083746,
+     "p_against_ce": 0.027897210278972105,
+     "p_against_dm": 0.2181781821817818
+    },
+    "DM, then CE on its top 10": {
+     "ndcg": 0.8295490704657614,
+     "p_against_ce": 0.0004999500049995,
+     "p_against_dm": 0.1481851814818518
+    },
+    "CE, DM on the 30% least sure": {
+     "ndcg": 0.8310281761131076,
+     "p_against_ce": 0.030596940305969402,
+     "p_against_dm": 0.1521847815218478
+    },
+    "DM, CE on the 30% least sure": {
+     "ndcg": 0.8372932214406356,
+     "p_against_ce": 0.0184981501849815,
+     "p_against_dm": 0.35526447355264473
+    },
+    "CE, DM on the 50% least sure": {
+     "ndcg": 0.8389146873794797,
+     "p_against_ce": 0.008799120087991202,
+     "p_against_dm": 0.4961503849615039
+    },
+    "DM, CE on the 50% least sure": {
+     "ndcg": 0.8339732071242382,
+     "p_against_ce": 0.012798720127987202,
+     "p_against_dm": 0.26317368263173685
+    }
+   },
+   "completed": {
+    "CE": {
+     "ndcg": 0.8788454864167627,
+     "p_against_ce": 1.0,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM": {
+     "ndcg": 0.9346404780441273,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 1.0
+    },
+    "Sum": {
+     "ndcg": 0.9306440842367908,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.06469353064693531
+    },
+    "CE, then DM on its top 3": {
+     "ndcg": 0.8917103987402203,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, then CE on its top 3": {
+     "ndcg": 0.9288842833088475,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.0023997600239976003
+    },
+    "CE, then DM on its top 5": {
+     "ndcg": 0.8986642653536191,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, then CE on its top 5": {
+     "ndcg": 0.9217223108396808,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, then DM on its top 10": {
+     "ndcg": 0.9083889751536509,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, then CE on its top 10": {
+     "ndcg": 0.9111021881362069,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, DM on the 30% least sure": {
+     "ndcg": 0.8968941903435332,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, CE on the 30% least sure": {
+     "ndcg": 0.922497987906317,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, DM on the 50% least sure": {
+     "ndcg": 0.9074193364133436,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, CE on the 50% least sure": {
+     "ndcg": 0.9090127287150025,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    }
+   }
+  },
+  "Jev, list-wise": {
+   "native": {
+    "CE": {
+     "ndcg": 0.7948366300691047,
+     "p_against_ce": 1.0,
+     "p_against_dm": 0.21587841215878412
+    },
+    "DM": {
+     "ndcg": 0.7795506650461341,
+     "p_against_ce": 0.21587841215878412,
+     "p_against_dm": 1.0
+    },
+    "Sum": {
+     "ndcg": 0.7962997464035138,
+     "p_against_ce": 0.8902109789021098,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, then DM on its top 3": {
+     "ndcg": 0.7849540037034934,
+     "p_against_ce": 0.33066693330666935,
+     "p_against_dm": 0.44175582441755823
+    },
+    "DM, then CE on its top 3": {
+     "ndcg": 0.799403609144346,
+     "p_against_ce": 0.47405259474052597,
+     "p_against_dm": 0.056894310568943104
+    },
+    "CE, then DM on its top 5": {
+     "ndcg": 0.7860543758666239,
+     "p_against_ce": 0.43515648435156484,
+     "p_against_dm": 0.17198280171982802
+    },
+    "DM, then CE on its top 5": {
+     "ndcg": 0.7967952727657658,
+     "p_against_ce": 0.623037696230377,
+     "p_against_dm": 0.1312868713128687
+    },
+    "CE, then DM on its top 10": {
+     "ndcg": 0.7851260530556823,
+     "p_against_ce": 0.41205879412058793,
+     "p_against_dm": 0.0337966203379662
+    },
+    "DM, then CE on its top 10": {
+     "ndcg": 0.7944788541885788,
+     "p_against_ce": 0.8933106689331067,
+     "p_against_dm": 0.21537846215378462
+    },
+    "CE, DM on the 30% least sure": {
+     "ndcg": 0.7924303416148157,
+     "p_against_ce": 0.7653234676532347,
+     "p_against_dm": 0.16548345165483452
+    },
+    "DM, CE on the 30% least sure": {
+     "ndcg": 0.8056016741101558,
+     "p_against_ce": 0.25007499250074994,
+     "p_against_dm": 0.0010998900109989002
+    },
+    "CE, DM on the 50% least sure": {
+     "ndcg": 0.7945322470944578,
+     "p_against_ce": 0.9755024497550245,
+     "p_against_dm": 0.042995700429957005
+    },
+    "DM, CE on the 50% least sure": {
+     "ndcg": 0.8090684493354678,
+     "p_against_ce": 0.039996000399960006,
+     "p_against_dm": 0.0024997500249975004
+    }
+   },
+   "near duplicates": {
+    "CE": {
+     "ndcg": 0.8165492534699678,
+     "p_against_ce": 1.0,
+     "p_against_dm": 0.47875212478752127
+    },
+    "DM": {
+     "ndcg": 0.8236100999921312,
+     "p_against_ce": 0.47875212478752127,
+     "p_against_dm": 1.0
+    },
+    "Sum": {
+     "ndcg": 0.8347950320132905,
+     "p_against_ce": 0.017798220177982202,
+     "p_against_dm": 0.017598240175982403
+    },
+    "CE, then DM on its top 3": {
+     "ndcg": 0.8233426525335449,
+     "p_against_ce": 0.34626537346265374,
+     "p_against_dm": 0.9647035296470353
+    },
+    "DM, then CE on its top 3": {
+     "ndcg": 0.8239232389333451,
+     "p_against_ce": 0.22597740225977403,
+     "p_against_dm": 0.9648035196480352
+    },
+    "CE, then DM on its top 5": {
+     "ndcg": 0.8267361446540485,
+     "p_against_ce": 0.21107889211078892,
+     "p_against_dm": 0.5356464353564644
+    },
+    "DM, then CE on its top 5": {
+     "ndcg": 0.8208988754158404,
+     "p_against_ce": 0.32186781321867813,
+     "p_against_dm": 0.7432256774322568
+    },
+    "CE, then DM on its top 10": {
+     "ndcg": 0.8273112136877288,
+     "p_against_ce": 0.2226777322267773,
+     "p_against_dm": 0.34056594340565943
+    },
+    "DM, then CE on its top 10": {
+     "ndcg": 0.8184219278465461,
+     "p_against_ce": 0.5422457754224578,
+     "p_against_dm": 0.5664433556644336
+    },
+    "CE, DM on the 30% least sure": {
+     "ndcg": 0.824556589300381,
+     "p_against_ce": 0.18548145185481452,
+     "p_against_dm": 0.9019098090190981
+    },
+    "DM, CE on the 30% least sure": {
+     "ndcg": 0.8335844855200187,
+     "p_against_ce": 0.027497250274972504,
+     "p_against_dm": 0.10158984101589841
+    },
+    "CE, DM on the 50% least sure": {
+     "ndcg": 0.8255346316975397,
+     "p_against_ce": 0.2233776622337766,
+     "p_against_dm": 0.7729227077292271
+    },
+    "DM, CE on the 50% least sure": {
+     "ndcg": 0.8343355920230485,
+     "p_against_ce": 0.0038996100389961006,
+     "p_against_dm": 0.1710828917108289
+    }
+   },
+   "completed": {
+    "CE": {
+     "ndcg": 0.8788454864167627,
+     "p_against_ce": 1.0,
+     "p_against_dm": 0.49085091490850913
+    },
+    "DM": {
+     "ndcg": 0.8821100513229198,
+     "p_against_ce": 0.49085091490850913,
+     "p_against_dm": 1.0
+    },
+    "Sum": {
+     "ndcg": 0.8998835650992508,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, then DM on its top 3": {
+     "ndcg": 0.8908568868307176,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.030596940305969402
+    },
+    "DM, then CE on its top 3": {
+     "ndcg": 0.8739738221202229,
+     "p_against_ce": 0.23587641235876414,
+     "p_against_dm": 0.0006999300069993001
+    },
+    "CE, then DM on its top 5": {
+     "ndcg": 0.8957546921725035,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.00029997000299970003
+    },
+    "DM, then CE on its top 5": {
+     "ndcg": 0.8695677257353531,
+     "p_against_ce": 0.008999100089991,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, then DM on its top 10": {
+     "ndcg": 0.9008716520873661,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, then CE on its top 10": {
+     "ndcg": 0.8662289499570803,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, DM on the 30% least sure": {
+     "ndcg": 0.8817200465995702,
+     "p_against_ce": 0.25147485251474855,
+     "p_against_dm": 0.9266073392660734
+    },
+    "DM, CE on the 30% least sure": {
+     "ndcg": 0.8801181976637967,
+     "p_against_ce": 0.7551244875512448,
+     "p_against_dm": 0.4256574342565743
+    },
+    "CE, DM on the 50% least sure": {
+     "ndcg": 0.8811266433070787,
+     "p_against_ce": 0.49905009499050096,
+     "p_against_dm": 0.7717228277172283
+    },
+    "DM, CE on the 50% least sure": {
+     "ndcg": 0.8782329545976792,
+     "p_against_ce": 0.8581141885811419,
+     "p_against_dm": 0.22697730226977303
+    }
+   }
+  },
+  "OpenAI": {
+   "native": {
+    "CE": {
+     "ndcg": 0.7948366300691047,
+     "p_against_ce": 1.0,
+     "p_against_dm": 0.37906209379062095
+    },
+    "DM": {
+     "ndcg": 0.7833121764185432,
+     "p_against_ce": 0.37906209379062095,
+     "p_against_dm": 1.0
+    },
+    "Sum": {
+     "ndcg": 0.8257163225656834,
+     "p_against_ce": 0.0010998900109989002,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, then DM on its top 3": {
+     "ndcg": 0.7847909522300491,
+     "p_against_ce": 0.33766623337666235,
+     "p_against_dm": 0.8492150784921508
+    },
+    "DM, then CE on its top 3": {
+     "ndcg": 0.8094219303650848,
+     "p_against_ce": 0.014698530146985302,
+     "p_against_dm": 0.020897910208979104
+    },
+    "CE, then DM on its top 5": {
+     "ndcg": 0.7857955359478417,
+     "p_against_ce": 0.44965503449655037,
+     "p_against_dm": 0.6402359764023597
+    },
+    "DM, then CE on its top 5": {
+     "ndcg": 0.8067766010682728,
+     "p_against_ce": 0.0051994800519948,
+     "p_against_dm": 0.056194380561943806
+    },
+    "CE, then DM on its top 10": {
+     "ndcg": 0.7879040097897834,
+     "p_against_ce": 0.587041295870413,
+     "p_against_dm": 0.1131886811318868
+    },
+    "DM, then CE on its top 10": {
+     "ndcg": 0.8001514409599656,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.19268073192680732
+    },
+    "CE, DM on the 30% least sure": {
+     "ndcg": 0.8011631311746963,
+     "p_against_ce": 0.44735526447355267,
+     "p_against_dm": 0.07839216078392161
+    },
+    "DM, CE on the 30% least sure": {
+     "ndcg": 0.7936439856596101,
+     "p_against_ce": 0.9164083591640836,
+     "p_against_dm": 0.1882811718828117
+    },
+    "CE, DM on the 50% least sure": {
+     "ndcg": 0.8015449772077406,
+     "p_against_ce": 0.5163483651634837,
+     "p_against_dm": 0.020897910208979104
+    },
+    "DM, CE on the 50% least sure": {
+     "ndcg": 0.8075153490004743,
+     "p_against_ce": 0.10568943105689431,
+     "p_against_dm": 0.0197980201979802
+    }
+   },
+   "near duplicates": {
+    "CE": {
+     "ndcg": 0.8165492534699678,
+     "p_against_ce": 1.0,
+     "p_against_dm": 0.138986101389861
+    },
+    "DM": {
+     "ndcg": 0.832234388701102,
+     "p_against_ce": 0.138986101389861,
+     "p_against_dm": 1.0
+    },
+    "Sum": {
+     "ndcg": 0.85487780453878,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.0006999300069993001
+    },
+    "CE, then DM on its top 3": {
+     "ndcg": 0.8279744337421188,
+     "p_against_ce": 0.11588841115888411,
+     "p_against_dm": 0.5703429657034297
+    },
+    "DM, then CE on its top 3": {
+     "ndcg": 0.8463946340160777,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.06929307069293071
+    },
+    "CE, then DM on its top 5": {
+     "ndcg": 0.8289434334927602,
+     "p_against_ce": 0.14128587141285873,
+     "p_against_dm": 0.5771422857714229
+    },
+    "DM, then CE on its top 5": {
+     "ndcg": 0.8351688508292816,
+     "p_against_ce": 0.00029997000299970003,
+     "p_against_dm": 0.74002599740026
+    },
+    "CE, then DM on its top 10": {
+     "ndcg": 0.8277649976765263,
+     "p_against_ce": 0.22677732226777322,
+     "p_against_dm": 0.2616738326167383
+    },
+    "DM, then CE on its top 10": {
+     "ndcg": 0.8300633184270807,
+     "p_against_ce": 0.00029997000299970003,
+     "p_against_dm": 0.817918208179182
+    },
+    "CE, DM on the 30% least sure": {
+     "ndcg": 0.8294091701249622,
+     "p_against_ce": 0.0372962703729627,
+     "p_against_dm": 0.7436256374362564
+    },
+    "DM, CE on the 30% least sure": {
+     "ndcg": 0.8300923310673259,
+     "p_against_ce": 0.1411858814118588,
+     "p_against_dm": 0.6979302069793021
+    },
+    "CE, DM on the 50% least sure": {
+     "ndcg": 0.835868285241705,
+     "p_against_ce": 0.015198480151984802,
+     "p_against_dm": 0.5946405359464053
+    },
+    "DM, CE on the 50% least sure": {
+     "ndcg": 0.831604481679923,
+     "p_against_ce": 0.035596440355964404,
+     "p_against_dm": 0.9317068293170683
+    }
+   },
+   "completed": {
+    "CE": {
+     "ndcg": 0.8788454864167627,
+     "p_against_ce": 1.0,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM": {
+     "ndcg": 0.9365845042467638,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 1.0
+    },
+    "Sum": {
+     "ndcg": 0.9329884916839951,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.0892910708929107
+    },
+    "CE, then DM on its top 3": {
+     "ndcg": 0.8917604428876424,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, then CE on its top 3": {
+     "ndcg": 0.93064904859927,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.006199380061993801
+    },
+    "CE, then DM on its top 5": {
+     "ndcg": 0.8968974060464783,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, then CE on its top 5": {
+     "ndcg": 0.9231195920015826,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, then DM on its top 10": {
+     "ndcg": 0.9077057113728432,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, then CE on its top 10": {
+     "ndcg": 0.9120118282438884,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, DM on the 30% least sure": {
+     "ndcg": 0.8979381097280498,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, CE on the 30% least sure": {
+     "ndcg": 0.9180171502666028,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, DM on the 50% least sure": {
+     "ndcg": 0.9076110480141114,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, CE on the 50% least sure": {
+     "ndcg": 0.9104479253389755,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    }
+   }
+  }
+ },
+ "aneel": {
+  "Jev": {
+   "native": {
+    "CE": {
+     "ndcg": 0.698047558636562,
+     "p_against_ce": 1.0,
+     "p_against_dm": 0.24807519248075194
+    },
+    "DM": {
+     "ndcg": 0.7134846675903088,
+     "p_against_ce": 0.24807519248075194,
+     "p_against_dm": 1.0
+    },
+    "Sum": {
+     "ndcg": 0.7460227478114707,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, then DM on its top 3": {
+     "ndcg": 0.720846422190132,
+     "p_against_ce": 0.0178982101789821,
+     "p_against_dm": 0.42575742425757424
+    },
+    "DM, then CE on its top 3": {
+     "ndcg": 0.7105672089653098,
+     "p_against_ce": 0.21027897210278973,
+     "p_against_dm": 0.7545245475452454
+    },
+    "CE, then DM on its top 5": {
+     "ndcg": 0.7166106973341699,
+     "p_against_ce": 0.08159184081591841,
+     "p_against_dm": 0.6916308369163083
+    },
+    "DM, then CE on its top 5": {
+     "ndcg": 0.7059035037323318,
+     "p_against_ce": 0.34326567343265674,
+     "p_against_dm": 0.46655334466553344
+    },
+    "CE, then DM on its top 10": {
+     "ndcg": 0.722969832845418,
+     "p_against_ce": 0.0410958904109589,
+     "p_against_dm": 0.048795120487951205
+    },
+    "DM, then CE on its top 10": {
+     "ndcg": 0.7042543152614956,
+     "p_against_ce": 0.23747625237476253,
+     "p_against_dm": 0.44965503449655037
+    },
+    "CE, DM on the 30% least sure": {
+     "ndcg": 0.7035343460391988,
+     "p_against_ce": 0.5298470152984701,
+     "p_against_dm": 0.33066693330666935
+    },
+    "DM, CE on the 30% least sure": {
+     "ndcg": 0.7250761333217342,
+     "p_against_ce": 0.0084991500849915,
+     "p_against_dm": 0.16918308169183083
+    },
+    "CE, DM on the 50% least sure": {
+     "ndcg": 0.7109772811811231,
+     "p_against_ce": 0.23877612238776122,
+     "p_against_dm": 0.7519248075192481
+    },
+    "DM, CE on the 50% least sure": {
+     "ndcg": 0.7250622931988709,
+     "p_against_ce": 0.0006999300069993001,
+     "p_against_dm": 0.28017198280171984
+    }
+   },
+   "near duplicates": {
+    "CE": {
+     "ndcg": 0.693741741292598,
+     "p_against_ce": 1.0,
+     "p_against_dm": 0.0446955304469553
+    },
+    "DM": {
+     "ndcg": 0.7180185937650012,
+     "p_against_ce": 0.0446955304469553,
+     "p_against_dm": 1.0
+    },
+    "Sum": {
+     "ndcg": 0.7429165469439354,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.0005999400059994001
+    },
+    "CE, then DM on its top 3": {
+     "ndcg": 0.7184764980823624,
+     "p_against_ce": 0.0022997700229977,
+     "p_against_dm": 0.9619038096190381
+    },
+    "DM, then CE on its top 3": {
+     "ndcg": 0.7148462028761745,
+     "p_against_ce": 0.028497150284971504,
+     "p_against_dm": 0.6857314268573143
+    },
+    "CE, then DM on its top 5": {
+     "ndcg": 0.7147833655355429,
+     "p_against_ce": 0.0221977802219778,
+     "p_against_dm": 0.6544345565443456
+    },
+    "DM, then CE on its top 5": {
+     "ndcg": 0.7044818063449065,
+     "p_against_ce": 0.1822817718228177,
+     "p_against_dm": 0.1311868813118688
+    },
+    "CE, then DM on its top 10": {
+     "ndcg": 0.7236985625242278,
+     "p_against_ce": 0.006199380061993801,
+     "p_against_dm": 0.20637936206379362
+    },
+    "DM, then CE on its top 10": {
+     "ndcg": 0.7053286850437399,
+     "p_against_ce": 0.029497050294970503,
+     "p_against_dm": 0.2390760923907609
+    },
+    "CE, DM on the 30% least sure": {
+     "ndcg": 0.7020338088891281,
+     "p_against_ce": 0.276972302769723,
+     "p_against_dm": 0.09549045095490451
+    },
+    "DM, CE on the 30% least sure": {
+     "ndcg": 0.7185116516320494,
+     "p_against_ce": 0.013098690130986902,
+     "p_against_dm": 0.9431056894310569
+    },
+    "CE, DM on the 50% least sure": {
+     "ndcg": 0.7097885989548888,
+     "p_against_ce": 0.10318968103189681,
+     "p_against_dm": 0.2616738326167383
+    },
+    "DM, CE on the 50% least sure": {
+     "ndcg": 0.7208112700885636,
+     "p_against_ce": 0.0011998800119988001,
+     "p_against_dm": 0.7694230576942306
+    }
+   },
+   "completed": {
+    "CE": {
+     "ndcg": 0.8208553956365727,
+     "p_against_ce": 1.0,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM": {
+     "ndcg": 0.8929076378616466,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 1.0
+    },
+    "Sum": {
+     "ndcg": 0.8975842695491856,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.15658434156584342
+    },
+    "CE, then DM on its top 3": {
+     "ndcg": 0.8360708662668611,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, then CE on its top 3": {
+     "ndcg": 0.8897940832662142,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.10938906109389061
+    },
+    "CE, then DM on its top 5": {
+     "ndcg": 0.8427476008147741,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, then CE on its top 5": {
+     "ndcg": 0.8849803697246991,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.0032996700329967
+    },
+    "CE, then DM on its top 10": {
+     "ndcg": 0.8501059978696955,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, then CE on its top 10": {
+     "ndcg": 0.8705411148495967,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, DM on the 30% least sure": {
+     "ndcg": 0.8426285849287705,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, CE on the 30% least sure": {
+     "ndcg": 0.8724177737962736,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, DM on the 50% least sure": {
+     "ndcg": 0.8624314142246824,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, CE on the 50% least sure": {
+     "ndcg": 0.8602663107508645,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    }
+   }
+  },
+  "Jev, list-wise": {
+   "native": {
+    "CE": {
+     "ndcg": 0.6957658021527072,
+     "p_against_ce": 1.0,
+     "p_against_dm": 0.3170682931706829
+    },
+    "DM": {
+     "ndcg": 0.7082847905890604,
+     "p_against_ce": 0.3170682931706829,
+     "p_against_dm": 1.0
+    },
+    "Sum": {
+     "ndcg": 0.7244673010468793,
+     "p_against_ce": 0.0093990600939906,
+     "p_against_dm": 0.0004999500049995
+    },
+    "CE, then DM on its top 3": {
+     "ndcg": 0.7075214279713462,
+     "p_against_ce": 0.19558044195580443,
+     "p_against_dm": 0.9337066293370663
+    },
+    "DM, then CE on its top 3": {
+     "ndcg": 0.7086145884569985,
+     "p_against_ce": 0.132986701329867,
+     "p_against_dm": 0.9824017598240176
+    },
+    "CE, then DM on its top 5": {
+     "ndcg": 0.7105628779120721,
+     "p_against_ce": 0.14758524147585242,
+     "p_against_dm": 0.7571242875712428
+    },
+    "DM, then CE on its top 5": {
+     "ndcg": 0.7044721286643045,
+     "p_against_ce": 0.1606839316068393,
+     "p_against_dm": 0.7122287771222878
+    },
+    "CE, then DM on its top 10": {
+     "ndcg": 0.7219877743980686,
+     "p_against_ce": 0.021597840215978402,
+     "p_against_dm": 0.0021997800219978004
+    },
+    "DM, then CE on its top 10": {
+     "ndcg": 0.6977284104377992,
+     "p_against_ce": 0.6814318568143186,
+     "p_against_dm": 0.3608639136086391
+    },
+    "CE, DM on the 30% least sure": {
+     "ndcg": 0.7015441110229576,
+     "p_against_ce": 0.48635136486351366,
+     "p_against_dm": 0.48055194480551944
+    },
+    "DM, CE on the 30% least sure": {
+     "ndcg": 0.7106961451855939,
+     "p_against_ce": 0.10378962103789621,
+     "p_against_dm": 0.7721227877212279
+    },
+    "CE, DM on the 50% least sure": {
+     "ndcg": 0.7065519323339139,
+     "p_against_ce": 0.2900709929007099,
+     "p_against_dm": 0.805019498050195
+    },
+    "DM, CE on the 50% least sure": {
+     "ndcg": 0.7178603884988523,
+     "p_against_ce": 0.0022997700229977,
+     "p_against_dm": 0.3418658134186581
+    }
+   },
+   "near duplicates": {
+    "CE": {
+     "ndcg": 0.6916296617831008,
+     "p_against_ce": 1.0,
+     "p_against_dm": 0.2842715728427157
+    },
+    "DM": {
+     "ndcg": 0.7044100709837188,
+     "p_against_ce": 0.2842715728427157,
+     "p_against_dm": 1.0
+    },
+    "Sum": {
+     "ndcg": 0.7257523755146285,
+     "p_against_ce": 0.00029997000299970003,
+     "p_against_dm": 0.00019998000199980003
+    },
+    "CE, then DM on its top 3": {
+     "ndcg": 0.7089889433899609,
+     "p_against_ce": 0.026197380261973803,
+     "p_against_dm": 0.6064393560643936
+    },
+    "DM, then CE on its top 3": {
+     "ndcg": 0.702099224158267,
+     "p_against_ce": 0.2253774622537746,
+     "p_against_dm": 0.7661233876612339
+    },
+    "CE, then DM on its top 5": {
+     "ndcg": 0.7126183740244059,
+     "p_against_ce": 0.019498050194980503,
+     "p_against_dm": 0.28387161283871615
+    },
+    "DM, then CE on its top 5": {
+     "ndcg": 0.6974486666109856,
+     "p_against_ce": 0.39466053394660533,
+     "p_against_dm": 0.44785521447855214
+    },
+    "CE, then DM on its top 10": {
+     "ndcg": 0.7222233392601134,
+     "p_against_ce": 0.0023997600239976003,
+     "p_against_dm": 0.0006999300069993001
+    },
+    "DM, then CE on its top 10": {
+     "ndcg": 0.6922249725890225,
+     "p_against_ce": 0.9159084091590841,
+     "p_against_dm": 0.22927707229277072
+    },
+    "CE, DM on the 30% least sure": {
+     "ndcg": 0.7004752738135717,
+     "p_against_ce": 0.25917408259174085,
+     "p_against_dm": 0.6627337266273373
+    },
+    "DM, CE on the 30% least sure": {
+     "ndcg": 0.7030656785908805,
+     "p_against_ce": 0.2106789321067893,
+     "p_against_dm": 0.8592140785921408
+    },
+    "CE, DM on the 50% least sure": {
+     "ndcg": 0.6993999640284759,
+     "p_against_ce": 0.40205979402059794,
+     "p_against_dm": 0.4831516848315168
+    },
+    "DM, CE on the 50% least sure": {
+     "ndcg": 0.7072912533233654,
+     "p_against_ce": 0.0365963403659634,
+     "p_against_dm": 0.7514248575142486
+    }
+   },
+   "completed": {
+    "CE": {
+     "ndcg": 0.8203242936113007,
+     "p_against_ce": 1.0,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM": {
+     "ndcg": 0.8501313883116692,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 1.0
+    },
+    "Sum": {
+     "ndcg": 0.8555466410105862,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.21577842215778423
+    },
+    "CE, then DM on its top 3": {
+     "ndcg": 0.8355639954395394,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.0064993500649935
+    },
+    "DM, then CE on its top 3": {
+     "ndcg": 0.8439140228498387,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.000999900009999
+    },
+    "CE, then DM on its top 5": {
+     "ndcg": 0.8413664772202484,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.0841915808419158
+    },
+    "DM, then CE on its top 5": {
+     "ndcg": 0.836833852645694,
+     "p_against_ce": 0.000999900009999,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, then DM on its top 10": {
+     "ndcg": 0.8490420923885568,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.8175182481751825
+    },
+    "DM, then CE on its top 10": {
+     "ndcg": 0.82630543423106,
+     "p_against_ce": 0.16968303169683033,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, DM on the 30% least sure": {
+     "ndcg": 0.8263068173590356,
+     "p_against_ce": 0.061193880611938804,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, CE on the 30% least sure": {
+     "ndcg": 0.8333354052379986,
+     "p_against_ce": 0.0045995400459954,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, DM on the 50% least sure": {
+     "ndcg": 0.8346451093469784,
+     "p_against_ce": 0.0017998200179982,
+     "p_against_dm": 0.00019998000199980003
+    },
+    "DM, CE on the 50% least sure": {
+     "ndcg": 0.8270099656868968,
+     "p_against_ce": 0.09969003099690031,
+     "p_against_dm": 9.999000099990002e-05
+    }
+   }
+  },
+  "OpenAI": {
+   "native": {
+    "CE": {
+     "ndcg": 0.698047558636562,
+     "p_against_ce": 1.0,
+     "p_against_dm": 0.9117088291170883
+    },
+    "DM": {
+     "ndcg": 0.6964102724520057,
+     "p_against_ce": 0.9117088291170883,
+     "p_against_dm": 1.0
+    },
+    "Sum": {
+     "ndcg": 0.7253752200692406,
+     "p_against_ce": 0.006199380061993801,
+     "p_against_dm": 0.0004999500049995
+    },
+    "CE, then DM on its top 3": {
+     "ndcg": 0.7037022074044194,
+     "p_against_ce": 0.5475452454754525,
+     "p_against_dm": 0.45345465453454653
+    },
+    "DM, then CE on its top 3": {
+     "ndcg": 0.7147143529966481,
+     "p_against_ce": 0.074992500749925,
+     "p_against_dm": 0.06309369063093691
+    },
+    "CE, then DM on its top 5": {
+     "ndcg": 0.7069606117978512,
+     "p_against_ce": 0.40675932406759324,
+     "p_against_dm": 0.20777922207779223
+    },
+    "DM, then CE on its top 5": {
+     "ndcg": 0.7149793488993038,
+     "p_against_ce": 0.023797620237976203,
+     "p_against_dm": 0.09989001099890012
+    },
+    "CE, then DM on its top 10": {
+     "ndcg": 0.707668075166453,
+     "p_against_ce": 0.44415558444155584,
+     "p_against_dm": 0.022997700229977002
+    },
+    "DM, then CE on its top 10": {
+     "ndcg": 0.7040380286809779,
+     "p_against_ce": 0.25477452254774524,
+     "p_against_dm": 0.5313468653134686
+    },
+    "CE, DM on the 30% least sure": {
+     "ndcg": 0.6976271110528647,
+     "p_against_ce": 0.9563043695630437,
+     "p_against_dm": 0.9112088791120888
+    },
+    "DM, CE on the 30% least sure": {
+     "ndcg": 0.7001017994554359,
+     "p_against_ce": 0.8485151484851515,
+     "p_against_dm": 0.6381361863813618
+    },
+    "CE, DM on the 50% least sure": {
+     "ndcg": 0.7012319162287306,
+     "p_against_ce": 0.7796220377962204,
+     "p_against_dm": 0.5283471652834717
+    },
+    "DM, CE on the 50% least sure": {
+     "ndcg": 0.7028334246319815,
+     "p_against_ce": 0.5556444355564444,
+     "p_against_dm": 0.5537446255374463
+    }
+   },
+   "near duplicates": {
+    "CE": {
+     "ndcg": 0.693741741292598,
+     "p_against_ce": 1.0,
+     "p_against_dm": 0.9049095090490951
+    },
+    "DM": {
+     "ndcg": 0.6952492130919795,
+     "p_against_ce": 0.9049095090490951,
+     "p_against_dm": 1.0
+    },
+    "Sum": {
+     "ndcg": 0.7229426681784821,
+     "p_against_ce": 0.001999800019998,
+     "p_against_dm": 0.00029997000299970003
+    },
+    "CE, then DM on its top 3": {
+     "ndcg": 0.7037991548661922,
+     "p_against_ce": 0.2293770622937706,
+     "p_against_dm": 0.35366463353664634
+    },
+    "DM, then CE on its top 3": {
+     "ndcg": 0.7143870690225417,
+     "p_against_ce": 0.024297570242975703,
+     "p_against_dm": 0.026097390260973904
+    },
+    "CE, then DM on its top 5": {
+     "ndcg": 0.7036489750855707,
+     "p_against_ce": 0.29947005299470053,
+     "p_against_dm": 0.2682731726827317
+    },
+    "DM, then CE on its top 5": {
+     "ndcg": 0.7135827547127118,
+     "p_against_ce": 0.0052994700529947,
+     "p_against_dm": 0.06429357064293571
+    },
+    "CE, then DM on its top 10": {
+     "ndcg": 0.7058856540001089,
+     "p_against_ce": 0.2823717628237176,
+     "p_against_dm": 0.0217978202179782
+    },
+    "DM, then CE on its top 10": {
+     "ndcg": 0.7028740042799307,
+     "p_against_ce": 0.07329267073292671,
+     "p_against_dm": 0.4824517548245176
+    },
+    "CE, DM on the 30% least sure": {
+     "ndcg": 0.6988608859332363,
+     "p_against_ce": 0.4791520847915208,
+     "p_against_dm": 0.7218278172182782
+    },
+    "DM, CE on the 30% least sure": {
+     "ndcg": 0.6945154144117975,
+     "p_against_ce": 0.9419058094190581,
+     "p_against_dm": 0.9109089091090891
+    },
+    "CE, DM on the 50% least sure": {
+     "ndcg": 0.6961449189017833,
+     "p_against_ce": 0.8192180781921807,
+     "p_against_dm": 0.9044095590440956
+    },
+    "DM, CE on the 50% least sure": {
+     "ndcg": 0.6955060385280507,
+     "p_against_ce": 0.8282171782821718,
+     "p_against_dm": 0.9786021397860214
+    }
+   },
+   "completed": {
+    "CE": {
+     "ndcg": 0.8208553956365727,
+     "p_against_ce": 1.0,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM": {
+     "ndcg": 0.8896247315094433,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 1.0
+    },
+    "Sum": {
+     "ndcg": 0.8927312165259313,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.29077092290770923
+    },
+    "CE, then DM on its top 3": {
+     "ndcg": 0.8351891374347996,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, then CE on its top 3": {
+     "ndcg": 0.8859452291726961,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.10228977102289771
+    },
+    "CE, then DM on its top 5": {
+     "ndcg": 0.8427278953467559,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, then CE on its top 5": {
+     "ndcg": 0.8812271802314072,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 0.0025997400259974
+    },
+    "CE, then DM on its top 10": {
+     "ndcg": 0.8506510569858066,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, then CE on its top 10": {
+     "ndcg": 0.8660432590765218,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, DM on the 30% least sure": {
+     "ndcg": 0.8385044811042284,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, CE on the 30% least sure": {
+     "ndcg": 0.8663664748263088,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "CE, DM on the 50% least sure": {
+     "ndcg": 0.856568553851684,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    },
+    "DM, CE on the 50% least sure": {
+     "ndcg": 0.8552026717375985,
+     "p_against_ce": 9.999000099990002e-05,
+     "p_against_dm": 9.999000099990002e-05
+    }
+   }
+  }
+ }
+}

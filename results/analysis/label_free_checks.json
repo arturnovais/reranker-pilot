@@ -1,0 +1,1502 @@
+{
+ "probabilities_as_labels": {
+  "least biased labels": {
+   "combinations": 67,
+   "correlation_with_true_advantage": 0.8162971751665474,
+   "policies": {
+    "always select": {
+     "accuracy": 0.5223880597014925,
+     "regret": 0.010350909990488828
+    },
+    "estimate >= 0": {
+     "accuracy": 0.746268656716418,
+     "regret": 0.004494553408217125
+    },
+    "estimate above a cut-off fitted elsewhere": {
+     "accuracy": 0.7761194029850746,
+     "regret": 0.002326417325749131
+    },
+    "estimate above minus the usual bonus": {
+     "accuracy": 0.7014925373134329,
+     "regret": 0.005168728415413235
+    },
+    "true advantage above minus the usual bonus": {
+     "accuracy": 0.9253731343283582,
+     "regret": 0.0005375761602647184
+    }
+   },
+   "regret_intervals": {
+    "always select": [
+     0.00595559398346818,
+     0.014547758244139626
+    ],
+    "estimate >= 0": [
+     0.0019290959114247976,
+     0.007960450843353927
+    ],
+    "estimate above a cut-off fitted elsewhere": [
+     0.0008435964366856998,
+     0.004131446981275092
+    ]
+   },
+   "cutoff_on_all": 0.04200000000000001,
+   "rows": [
+    {
+     "collection": "regulation",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.06989973506335818,
+     "advantage": 0.01568513523113424,
+     "gain": 0.031171197506097648
+    },
+    {
+     "collection": "regulation",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.07770027470067943,
+     "advantage": 0.026795832622787508,
+     "gain": 0.03116947143715232
+    },
+    {
+     "collection": "regulation",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "cross-encoder",
+     "estimate": -0.056162758534551036,
+     "advantage": -0.056923189542016694,
+     "gain": -0.009310156371837075
+    },
+    {
+     "collection": "regulation",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "cross-encoder",
+     "estimate": 0.004915840537280992,
+     "advantage": -0.038872520610136574,
+     "gain": -0.03554912218233086
+    },
+    {
+     "collection": "regulation",
+     "selector": "OpenAI",
+     "orderer": "hosted",
+     "estimate": 0.01928715270550539,
+     "advantage": -0.028696708712342756,
+     "gain": 0.0010175915085895992
+    },
+    {
+     "collection": "regulation",
+     "selector": "Jev",
+     "orderer": "hosted",
+     "estimate": 0.02856873098701083,
+     "advantage": -0.017586011320689487,
+     "gain": -0.005518431705507698
+    },
+    {
+     "collection": "regulation",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "hosted",
+     "estimate": -0.10529430224821965,
+     "advantage": -0.10130503348549369,
+     "gain": -0.013128336213937608
+    },
+    {
+     "collection": "regulation",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "hosted",
+     "estimate": -0.044215703176387615,
+     "advantage": -0.08325436455361357,
+     "gain": -0.07301653817849207
+    },
+    {
+     "collection": "aneel",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.09886836385689783,
+     "advantage": -0.0016372861845562747,
+     "gain": 0.0183779445463349
+    },
+    {
+     "collection": "aneel",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.10843687050357208,
+     "advantage": 0.015437108953746836,
+     "gain": 0.03025581529004895
+    },
+    {
+     "collection": "aneel",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "cross-encoder",
+     "estimate": -0.04913328497050629,
+     "advantage": -0.0747883606454931,
+     "gain": -0.00029741630745416803
+    },
+    {
+     "collection": "juristcu",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.04876830896638171,
+     "advantage": -0.011456162289443572,
+     "gain": 0.01872846380076798
+    },
+    {
+     "collection": "juristcu",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.0065822608839666156,
+     "advantage": -0.0793614020428165,
+     "gain": -0.06754551739191617
+    },
+    {
+     "collection": "quati",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.17427191147574167,
+     "advantage": 0.1433454007934858,
+     "gain": 0.15145028591489906
+    },
+    {
+     "collection": "quati",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.22401310193833607,
+     "advantage": 0.16231334892078242,
+     "gain": 0.17269339560694796
+    },
+    {
+     "collection": "msmarco",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.04137553893006432,
+     "advantage": -0.055829581890295965,
+     "gain": -0.02224130601450347
+    },
+    {
+     "collection": "msmarco",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.03469824037558467,
+     "advantage": -0.05140681226888355,
+     "gain": -0.034520356097469285
+    },
+    {
+     "collection": "msmarco",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "cross-encoder",
+     "estimate": -0.007010490947040856,
+     "advantage": -0.0722123219818126,
+     "gain": -0.028162953553031334
+    },
+    {
+     "collection": "normastcu",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.06263483170229966,
+     "advantage": 0.005569100332677546,
+     "gain": 0.016984612216318973
+    },
+    {
+     "collection": "normastcu",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.07374487332796979,
+     "advantage": 0.014866849192651799,
+     "gain": 0.014866849192651799
+    },
+    {
+     "collection": "normastcu",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "cross-encoder",
+     "estimate": -0.061342380234213574,
+     "advantage": -0.006055921721326296,
+     "gain": 0.00032456508032541187
+    },
+    {
+     "collection": "normastcu",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "cross-encoder",
+     "estimate": -0.005765335486434314,
+     "advantage": 0.035310485423887705,
+     "gain": 0.036732970535395926
+    },
+    {
+     "collection": "normastcu",
+     "selector": "Qwen3-Reranker-0.6B, generic instruction",
+     "orderer": "cross-encoder",
+     "estimate": -0.03548808112161844,
+     "advantage": -0.014620634071699778,
+     "gain": 0.0001306977389184949
+    },
+    {
+     "collection": "normastcu",
+     "selector": "OpenAI",
+     "orderer": "hosted",
+     "estimate": 0.03774727747194151,
+     "advantage": -0.024399068320840933,
+     "gain": -0.010375028372599515
+    },
+    {
+     "collection": "normastcu",
+     "selector": "Jev",
+     "orderer": "hosted",
+     "estimate": 0.05034505936744889,
+     "advantage": -0.01510131946086668,
+     "gain": -0.01510131946086668
+    },
+    {
+     "collection": "normastcu",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "hosted",
+     "estimate": -0.08474219419473447,
+     "advantage": -0.036024090374844775,
+     "gain": -0.025485405526833982
+    },
+    {
+     "collection": "normastcu",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "hosted",
+     "estimate": -0.029165149446955224,
+     "advantage": 0.0053423167703692265,
+     "gain": 0.01247269617057678
+    },
+    {
+     "collection": "normastcu",
+     "selector": "Qwen3-Reranker-0.6B, generic instruction",
+     "orderer": "hosted",
+     "estimate": -0.058887895082139353,
+     "advantage": -0.04458880272521826,
+     "gain": -0.01384007838640633
+    },
+    {
+     "collection": "ulysses",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.10216426013641688,
+     "advantage": 0.020601139488030773,
+     "gain": 0.02101150476686675
+    },
+    {
+     "collection": "ulysses",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.129118535790198,
+     "advantage": 0.02011379025752802,
+     "gain": 0.021169548235429048
+    },
+    {
+     "collection": "ulysses",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "cross-encoder",
+     "estimate": -0.0614253272757059,
+     "advantage": -0.020325261921426585,
+     "gain": -0.002546844933498882
+    },
+    {
+     "collection": "ulysses",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "cross-encoder",
+     "estimate": 0.07212819164905665,
+     "advantage": 0.002038455894594504,
+     "gain": 0.006457817789662035
+    },
+    {
+     "collection": "ulysses",
+     "selector": "OpenAI",
+     "orderer": "hosted",
+     "estimate": 0.016034321249173575,
+     "advantage": 0.003041381196326798,
+     "gain": 0.0052644553225853485
+    },
+    {
+     "collection": "ulysses",
+     "selector": "Jev",
+     "orderer": "hosted",
+     "estimate": 0.032554746410698554,
+     "advantage": -0.00021997805304274642,
+     "gain": 0.0017647344623107353
+    },
+    {
+     "collection": "ulysses",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "hosted",
+     "estimate": -0.14020448294050553,
+     "advantage": -0.03377199792102725,
+     "gain": -0.004252517072556472
+    },
+    {
+     "collection": "ulysses",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "hosted",
+     "estimate": -0.020910664219869424,
+     "advantage": -0.014137696128522448,
+     "gain": -0.00872534261950575
+    },
+    {
+     "collection": "trecdl-pt",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.08343660523532737,
+     "advantage": 0.013731869790438056,
+     "gain": 0.020780496865137055
+    },
+    {
+     "collection": "trecdl-pt",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.08924834293370204,
+     "advantage": 0.0015204153822950817,
+     "gain": 0.012314246775964932
+    },
+    {
+     "collection": "trecdl",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.07861480774766008,
+     "advantage": -0.0008541758176718872,
+     "gain": 0.008425437901612765
+    },
+    {
+     "collection": "trecdl",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.07719907079496202,
+     "advantage": -0.012739924907760991,
+     "gain": -0.0007719689766795268
+    },
+    {
+     "collection": "trecdl",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "cross-encoder",
+     "estimate": -0.036853196199158965,
+     "advantage": -0.025634556007093967,
+     "gain": -0.00888073433969161
+    },
+    {
+     "collection": "trecdl",
+     "selector": "Qwen3.5-4B",
+     "orderer": "cross-encoder",
+     "estimate": -0.007951764738212356,
+     "advantage": -0.0668414599299878,
+     "gain": -0.03672894537341309
+    },
+    {
+     "collection": "trecdl",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "cross-encoder",
+     "estimate": 0.03898980750638424,
+     "advantage": -0.006628800724968742,
+     "gain": 0.006425267922195554
+    },
+    {
+     "collection": "trecdl",
+     "selector": "Qwen3-Reranker-0.6B, generic instruction",
+     "orderer": "cross-encoder",
+     "estimate": -0.06111684758690931,
+     "advantage": -0.03197923521018409,
+     "gain": -0.0016669941051142834
+    },
+    {
+     "collection": "trecdl",
+     "selector": "OpenAI",
+     "orderer": "hosted",
+     "estimate": 0.04044914833881218,
+     "advantage": -0.020574778474703903,
+     "gain": -0.008137682999479257
+    },
+    {
+     "collection": "trecdl",
+     "selector": "Jev",
+     "orderer": "hosted",
+     "estimate": 0.04000441208969191,
+     "advantage": -0.03246052756479301,
+     "gain": -0.018632905877502104
+    },
+    {
+     "collection": "trecdl",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "hosted",
+     "estimate": -0.07404785490442907,
+     "advantage": -0.04535515866412598,
+     "gain": -0.018657266372686165
+    },
+    {
+     "collection": "trecdl",
+     "selector": "Qwen3.5-4B",
+     "orderer": "hosted",
+     "estimate": -0.04514642344348248,
+     "advantage": -0.08656206258701982,
+     "gain": -0.054816891879093665
+    },
+    {
+     "collection": "trecdl",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "hosted",
+     "estimate": 0.0017951488011141237,
+     "advantage": -0.026349403382000758,
+     "gain": -0.004565642042371643
+    },
+    {
+     "collection": "trecdl",
+     "selector": "Qwen3-Reranker-0.6B, generic instruction",
+     "orderer": "hosted",
+     "estimate": -0.09831150629217941,
+     "advantage": -0.0516998378672161,
+     "gain": -0.004626786993822241
+    },
+    {
+     "collection": "bsard",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.22169868259544523,
+     "advantage": 0.12268369536917756,
+     "gain": 0.1222449235685199
+    },
+    {
+     "collection": "bsard",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.2710070192905841,
+     "advantage": 0.0970020060675052,
+     "gain": 0.09597369483930235
+    },
+    {
+     "collection": "bsard",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "cross-encoder",
+     "estimate": -0.009400696331203674,
+     "advantage": -0.01482707113212528,
+     "gain": -0.00828545447158513
+    },
+    {
+     "collection": "bsard",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "cross-encoder",
+     "estimate": 0.19684357863994412,
+     "advantage": 0.0780944446463469,
+     "gain": 0.08252010646536007
+    },
+    {
+     "collection": "bsard",
+     "selector": "OpenAI",
+     "orderer": "hosted",
+     "estimate": 0.038549974510057636,
+     "advantage": 0.01197602567046896,
+     "gain": 0.013825402877518655
+    },
+    {
+     "collection": "bsard",
+     "selector": "Jev",
+     "orderer": "hosted",
+     "estimate": 0.07465499053472632,
+     "advantage": -0.013705663631203402,
+     "gain": -0.011042651409855608
+    },
+    {
+     "collection": "bsard",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "hosted",
+     "estimate": -0.20575272508706144,
+     "advantage": -0.12553474083083388,
+     "gain": -0.0834361054538158
+    },
+    {
+     "collection": "bsard",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "hosted",
+     "estimate": 0.0004915498840863682,
+     "advantage": -0.032613225052361694,
+     "gain": -0.017472216294248943
+    },
+    {
+     "collection": "scifact",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.06928170763688977,
+     "advantage": 0.029238169806162007,
+     "gain": 0.032460051098714304
+    },
+    {
+     "collection": "scifact",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.07124832868754581,
+     "advantage": 0.04284900333184749,
+     "gain": 0.04103157240560218
+    },
+    {
+     "collection": "scifact",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "cross-encoder",
+     "estimate": -0.01819959288636486,
+     "advantage": -0.05523694113675648,
+     "gain": -0.04617205238464506
+    },
+    {
+     "collection": "trec-covid",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.12486390619725016,
+     "advantage": 0.006276042945419391,
+     "gain": 0.0070164280089479725
+    },
+    {
+     "collection": "trec-covid",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.1415959542059591,
+     "advantage": 0.015688870112692932,
+     "gain": 0.017707563577269436
+    },
+    {
+     "collection": "trec-covid",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "cross-encoder",
+     "estimate": 0.07841028398250294,
+     "advantage": 0.004674698986964487,
+     "gain": 0.01384096094292242
+    },
+    {
+     "collection": "nfcorpus",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.09682946568288384,
+     "advantage": 0.00984974006906797,
+     "gain": 0.01998413726509557
+    },
+    {
+     "collection": "nfcorpus",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.09964804448399478,
+     "advantage": 0.012562114628520138,
+     "gain": 0.01151999842730661
+    },
+    {
+     "collection": "nfcorpus",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "cross-encoder",
+     "estimate": 0.02454556381451175,
+     "advantage": -0.003509789698174448,
+     "gain": 0.010025869544102006
+    }
+   ]
+  },
+  "native labels": {
+   "combinations": 67,
+   "correlation_with_true_advantage": 0.7387089508048093,
+   "policies": {
+    "always select": {
+     "accuracy": 0.3880597014925373,
+     "regret": 0.017064805644919873
+    },
+    "estimate >= 0": {
+     "accuracy": 0.6417910447761194,
+     "regret": 0.009357058965674604
+    },
+    "estimate above a cut-off fitted elsewhere": {
+     "accuracy": 0.8059701492537313,
+     "regret": 0.0035893084737598207
+    },
+    "estimate above minus the usual bonus": {
+     "accuracy": 0.5671641791044776,
+     "regret": 0.012275767165188654
+    },
+    "true advantage above minus the usual bonus": {
+     "accuracy": 0.8805970149253731,
+     "regret": 0.0010607050862858184
+    }
+   },
+   "regret_intervals": {
+    "always select": [
+     0.011192925210888837,
+     0.023886197361539553
+    ],
+    "estimate >= 0": [
+     0.004043843145563046,
+     0.016938457051467137
+    ],
+    "estimate above a cut-off fitted elsewhere": [
+     0.0004972102285846852,
+     0.006882698294931579
+    ]
+   },
+   "cutoff_on_all": 0.05099999999999999,
+   "rows": [
+    {
+     "collection": "regulation",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.06989973506335818,
+     "advantage": -0.011524453650561428,
+     "gain": 0.023317774002047376
+    },
+    {
+     "collection": "regulation",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.07770027470067943,
+     "advantage": -0.0032354181557175954,
+     "gain": 0.019147708085811233
+    },
+    {
+     "collection": "regulation",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "cross-encoder",
+     "estimate": -0.056162758534551036,
+     "advantage": -0.060236042606704454,
+     "gain": -0.005295462983679888
+    },
+    {
+     "collection": "regulation",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "cross-encoder",
+     "estimate": 0.004915840537280992,
+     "advantage": -0.04626012283645542,
+     "gain": -0.04244470113536958
+    },
+    {
+     "collection": "regulation",
+     "selector": "OpenAI",
+     "orderer": "hosted",
+     "estimate": 0.01928715270550539,
+     "advantage": -0.048738769079398336,
+     "gain": -0.0019482239353968422
+    },
+    {
+     "collection": "regulation",
+     "selector": "Jev",
+     "orderer": "hosted",
+     "estimate": 0.02856873098701083,
+     "advantage": -0.040449733584554504,
+     "gain": -0.011353121838166502
+    },
+    {
+     "collection": "regulation",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "hosted",
+     "estimate": -0.10529430224821965,
+     "advantage": -0.09745035803554136,
+     "gain": -0.007891253555456279
+    },
+    {
+     "collection": "regulation",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "hosted",
+     "estimate": -0.044215703176387615,
+     "advantage": -0.08347443826529233,
+     "gain": -0.07187392273629034
+    },
+    {
+     "collection": "aneel",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.09886836385689783,
+     "advantage": -0.0016372861845562747,
+     "gain": 0.0183779445463349
+    },
+    {
+     "collection": "aneel",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.10843687050357208,
+     "advantage": 0.015437108953746836,
+     "gain": 0.03025581529004895
+    },
+    {
+     "collection": "aneel",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "cross-encoder",
+     "estimate": -0.04913328497050629,
+     "advantage": -0.0747883606454931,
+     "gain": -0.00029741630745416803
+    },
+    {
+     "collection": "juristcu",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.04876830896638171,
+     "advantage": -0.1449334400447183,
+     "gain": -0.01403459176310451
+    },
+    {
+     "collection": "juristcu",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.0065822608839666156,
+     "advantage": -0.18523624687758955,
+     "gain": -0.15258889720124724
+    },
+    {
+     "collection": "quati",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.17427191147574167,
+     "advantage": 0.1433454007934858,
+     "gain": 0.15145028591489906
+    },
+    {
+     "collection": "quati",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.22401310193833607,
+     "advantage": 0.16231334892078242,
+     "gain": 0.17269339560694796
+    },
+    {
+     "collection": "msmarco",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.04137553893006432,
+     "advantage": -0.055829581890295965,
+     "gain": -0.02224130601450347
+    },
+    {
+     "collection": "msmarco",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.03469824037558467,
+     "advantage": -0.05140681226888355,
+     "gain": -0.034520356097469285
+    },
+    {
+     "collection": "msmarco",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "cross-encoder",
+     "estimate": -0.007010490947040856,
+     "advantage": -0.0722123219818126,
+     "gain": -0.028162953553031334
+    },
+    {
+     "collection": "normastcu",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.06263483170229966,
+     "advantage": -0.020313268267838303,
+     "gain": 0.02920467715398467
+    },
+    {
+     "collection": "normastcu",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.07374487332796979,
+     "advantage": -0.00665391226535289,
+     "gain": -0.0021587187094276317
+    },
+    {
+     "collection": "normastcu",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "cross-encoder",
+     "estimate": -0.061342380234213574,
+     "advantage": 0.004132908569926541,
+     "gain": 0.021526089273046167
+    },
+    {
+     "collection": "normastcu",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "cross-encoder",
+     "estimate": -0.005765335486434314,
+     "advantage": -0.009835228751253533,
+     "gain": 0.01472431436990812
+    },
+    {
+     "collection": "normastcu",
+     "selector": "Qwen3-Reranker-0.6B, generic instruction",
+     "orderer": "cross-encoder",
+     "estimate": -0.03548808112161844,
+     "advantage": 0.0008525850574195304,
+     "gain": 0.01117039409255638
+    },
+    {
+     "collection": "normastcu",
+     "selector": "OpenAI",
+     "orderer": "hosted",
+     "estimate": 0.03774727747194151,
+     "advantage": -0.09719191353925272,
+     "gain": -0.01898207764579768
+    },
+    {
+     "collection": "normastcu",
+     "selector": "Jev",
+     "orderer": "hosted",
+     "estimate": 0.05034505936744889,
+     "advantage": -0.0835325575367673,
+     "gain": -0.0754034410467942
+    },
+    {
+     "collection": "normastcu",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "hosted",
+     "estimate": -0.08474219419473447,
+     "advantage": -0.07274573670148787,
+     "gain": -0.03911428557533114
+    },
+    {
+     "collection": "normastcu",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "hosted",
+     "estimate": -0.029165149446955224,
+     "advantage": -0.08671387402266795,
+     "gain": -0.031275386612541145
+    },
+    {
+     "collection": "normastcu",
+     "selector": "Qwen3-Reranker-0.6B, generic instruction",
+     "orderer": "hosted",
+     "estimate": -0.058887895082139353,
+     "advantage": -0.07602606021399488,
+     "gain": -0.02370948036085624
+    },
+    {
+     "collection": "ulysses",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.10216426013641688,
+     "advantage": -0.03184541930680107,
+     "gain": -0.007536398568432134
+    },
+    {
+     "collection": "ulysses",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.129118535790198,
+     "advantage": -0.03921527241064737,
+     "gain": -0.026635600980745577
+    },
+    {
+     "collection": "ulysses",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "cross-encoder",
+     "estimate": -0.0614253272757059,
+     "advantage": -0.08845158506600215,
+     "gain": -0.015557761313483853
+    },
+    {
+     "collection": "ulysses",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "cross-encoder",
+     "estimate": 0.07212819164905665,
+     "advantage": -0.06666843192702332,
+     "gain": -0.039237549970646435
+    },
+    {
+     "collection": "ulysses",
+     "selector": "OpenAI",
+     "orderer": "hosted",
+     "estimate": 0.016034321249173575,
+     "advantage": -0.058313721547039066,
+     "gain": -0.021907692561077385
+    },
+    {
+     "collection": "ulysses",
+     "selector": "Jev",
+     "orderer": "hosted",
+     "estimate": 0.032554746410698554,
+     "advantage": -0.061819692620204925,
+     "gain": -0.04788640789637222
+    },
+    {
+     "collection": "ulysses",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "hosted",
+     "estimate": -0.14020448294050553,
+     "advantage": -0.10948428764741513,
+     "gain": -0.017737699530818385
+    },
+    {
+     "collection": "ulysses",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "hosted",
+     "estimate": -0.020910664219869424,
+     "advantage": -0.087807661835128,
+     "gain": -0.059652971342133765
+    },
+    {
+     "collection": "trecdl-pt",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.08343660523532737,
+     "advantage": 0.013731869790438056,
+     "gain": 0.020780496865137055
+    },
+    {
+     "collection": "trecdl-pt",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.08924834293370204,
+     "advantage": 0.0015204153822950817,
+     "gain": 0.012314246775964932
+    },
+    {
+     "collection": "trecdl",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.07861480774766008,
+     "advantage": -0.0008541758176718872,
+     "gain": 0.008425437901612765
+    },
+    {
+     "collection": "trecdl",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.07719907079496202,
+     "advantage": -0.012739924907760991,
+     "gain": -0.0007719689766795268
+    },
+    {
+     "collection": "trecdl",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "cross-encoder",
+     "estimate": -0.036853196199158965,
+     "advantage": -0.025634556007093967,
+     "gain": -0.00888073433969161
+    },
+    {
+     "collection": "trecdl",
+     "selector": "Qwen3.5-4B",
+     "orderer": "cross-encoder",
+     "estimate": -0.007951764738212356,
+     "advantage": -0.0668414599299878,
+     "gain": -0.03672894537341309
+    },
+    {
+     "collection": "trecdl",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "cross-encoder",
+     "estimate": 0.03898980750638424,
+     "advantage": -0.006628800724968742,
+     "gain": 0.006425267922195554
+    },
+    {
+     "collection": "trecdl",
+     "selector": "Qwen3-Reranker-0.6B, generic instruction",
+     "orderer": "cross-encoder",
+     "estimate": -0.06111684758690931,
+     "advantage": -0.03197923521018409,
+     "gain": -0.0016669941051142834
+    },
+    {
+     "collection": "trecdl",
+     "selector": "OpenAI",
+     "orderer": "hosted",
+     "estimate": 0.04044914833881218,
+     "advantage": -0.020574778474703903,
+     "gain": -0.008137682999479257
+    },
+    {
+     "collection": "trecdl",
+     "selector": "Jev",
+     "orderer": "hosted",
+     "estimate": 0.04000441208969191,
+     "advantage": -0.03246052756479301,
+     "gain": -0.018632905877502104
+    },
+    {
+     "collection": "trecdl",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "hosted",
+     "estimate": -0.07404785490442907,
+     "advantage": -0.04535515866412598,
+     "gain": -0.018657266372686165
+    },
+    {
+     "collection": "trecdl",
+     "selector": "Qwen3.5-4B",
+     "orderer": "hosted",
+     "estimate": -0.04514642344348248,
+     "advantage": -0.08656206258701982,
+     "gain": -0.054816891879093665
+    },
+    {
+     "collection": "trecdl",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "hosted",
+     "estimate": 0.0017951488011141237,
+     "advantage": -0.026349403382000758,
+     "gain": -0.004565642042371643
+    },
+    {
+     "collection": "trecdl",
+     "selector": "Qwen3-Reranker-0.6B, generic instruction",
+     "orderer": "hosted",
+     "estimate": -0.09831150629217941,
+     "advantage": -0.0516998378672161,
+     "gain": -0.004626786993822241
+    },
+    {
+     "collection": "bsard",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.22169868259544523,
+     "advantage": 0.12268369536917756,
+     "gain": 0.1222449235685199
+    },
+    {
+     "collection": "bsard",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.2710070192905841,
+     "advantage": 0.0970020060675052,
+     "gain": 0.09597369483930235
+    },
+    {
+     "collection": "bsard",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "cross-encoder",
+     "estimate": -0.009400696331203674,
+     "advantage": -0.01482707113212528,
+     "gain": -0.00828545447158513
+    },
+    {
+     "collection": "bsard",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "cross-encoder",
+     "estimate": 0.19684357863994412,
+     "advantage": 0.0780944446463469,
+     "gain": 0.08252010646536007
+    },
+    {
+     "collection": "bsard",
+     "selector": "OpenAI",
+     "orderer": "hosted",
+     "estimate": 0.038549974510057636,
+     "advantage": 0.01197602567046896,
+     "gain": 0.013825402877518655
+    },
+    {
+     "collection": "bsard",
+     "selector": "Jev",
+     "orderer": "hosted",
+     "estimate": 0.07465499053472632,
+     "advantage": -0.013705663631203402,
+     "gain": -0.011042651409855608
+    },
+    {
+     "collection": "bsard",
+     "selector": "Qwen3-Reranker-0.6B",
+     "orderer": "hosted",
+     "estimate": -0.20575272508706144,
+     "advantage": -0.12553474083083388,
+     "gain": -0.0834361054538158
+    },
+    {
+     "collection": "bsard",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "hosted",
+     "estimate": 0.0004915498840863682,
+     "advantage": -0.032613225052361694,
+     "gain": -0.017472216294248943
+    },
+    {
+     "collection": "scifact",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.06928170763688977,
+     "advantage": 0.029238169806162007,
+     "gain": 0.032460051098714304
+    },
+    {
+     "collection": "scifact",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.07124832868754581,
+     "advantage": 0.04284900333184749,
+     "gain": 0.04103157240560218
+    },
+    {
+     "collection": "scifact",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "cross-encoder",
+     "estimate": -0.01819959288636486,
+     "advantage": -0.05523694113675648,
+     "gain": -0.04617205238464506
+    },
+    {
+     "collection": "trec-covid",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.12486390619725016,
+     "advantage": 0.006276042945419391,
+     "gain": 0.0070164280089479725
+    },
+    {
+     "collection": "trec-covid",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.1415959542059591,
+     "advantage": 0.015688870112692932,
+     "gain": 0.017707563577269436
+    },
+    {
+     "collection": "trec-covid",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "cross-encoder",
+     "estimate": 0.07841028398250294,
+     "advantage": 0.004674698986964487,
+     "gain": 0.01384096094292242
+    },
+    {
+     "collection": "nfcorpus",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.09682946568288384,
+     "advantage": 0.00984974006906797,
+     "gain": 0.01998413726509557
+    },
+    {
+     "collection": "nfcorpus",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.09964804448399478,
+     "advantage": 0.012562114628520138,
+     "gain": 0.01151999842730661
+    },
+    {
+     "collection": "nfcorpus",
+     "selector": "DeepSeek V4 Flash",
+     "orderer": "cross-encoder",
+     "estimate": 0.02454556381451175,
+     "advantage": -0.003509789698174448,
+     "gain": 0.010025869544102006
+    }
+   ]
+  },
+  "least biased labels, DeepSeek as reference": {
+   "combinations": 28,
+   "correlation_with_true_advantage": 0.8800524593361951,
+   "policies": {
+    "always select": {
+     "accuracy": 0.6785714285714286,
+     "regret": 0.0045122018183736835
+    },
+    "estimate >= 0": {
+     "accuracy": 0.7142857142857143,
+     "regret": 0.004208925546332711
+    },
+    "estimate above a cut-off fitted elsewhere": {
+     "accuracy": 0.7142857142857143,
+     "regret": 0.00391044793593988
+    },
+    "estimate above minus the usual bonus": {
+     "accuracy": 0.75,
+     "regret": 0.003602332252892748
+    },
+    "true advantage above minus the usual bonus": {
+     "accuracy": 0.9642857142857143,
+     "regret": 3.634255387819997e-05
+    }
+   },
+   "regret_intervals": {
+    "always select": [
+     0.001273929470412562,
+     0.009218236750118777
+    ],
+    "estimate >= 0": [
+     0.0011678026510906075,
+     0.008899377990337895
+    ],
+    "estimate above a cut-off fitted elsewhere": [
+     0.000614039196694714,
+     0.009030575816628634
+    ]
+   },
+   "cutoff_on_all": 0.024999999999999994,
+   "rows": [
+    {
+     "collection": "regulation",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.06498705560028671,
+     "advantage": 0.01568513523113424,
+     "gain": 0.031171197506097648
+    },
+    {
+     "collection": "regulation",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.07793437817207216,
+     "advantage": 0.026795832622787508,
+     "gain": 0.03116947143715232
+    },
+    {
+     "collection": "regulation",
+     "selector": "OpenAI",
+     "orderer": "hosted",
+     "estimate": 0.009166874620188562,
+     "advantage": -0.028696708712342756,
+     "gain": 0.0010175915085895992
+    },
+    {
+     "collection": "regulation",
+     "selector": "Jev",
+     "orderer": "hosted",
+     "estimate": 0.022114197191974005,
+     "advantage": -0.017586011320689487,
+     "gain": -0.005518431705507698
+    },
+    {
+     "collection": "msmarco",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.024164704388488296,
+     "advantage": -0.055829581890295965,
+     "gain": -0.02224130601450347
+    },
+    {
+     "collection": "msmarco",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.02238163575000943,
+     "advantage": -0.05140681226888355,
+     "gain": -0.034520356097469285
+    },
+    {
+     "collection": "normastcu",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": -0.003622945347737534,
+     "advantage": 0.005569100332677546,
+     "gain": 0.016984612216318973
+    },
+    {
+     "collection": "normastcu",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.022547810901385554,
+     "advantage": 0.014866849192651799,
+     "gain": 0.014866849192651799
+    },
+    {
+     "collection": "normastcu",
+     "selector": "OpenAI",
+     "orderer": "hosted",
+     "estimate": -0.0416564126696668,
+     "advantage": -0.024399068320840933,
+     "gain": -0.010375028372599515
+    },
+    {
+     "collection": "normastcu",
+     "selector": "Jev",
+     "orderer": "hosted",
+     "estimate": -0.015485656420543696,
+     "advantage": -0.01510131946086668,
+     "gain": -0.01510131946086668
+    },
+    {
+     "collection": "ulysses",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.08181487837346715,
+     "advantage": 0.020601139488030773,
+     "gain": 0.02101150476686675
+    },
+    {
+     "collection": "ulysses",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.09978850085235996,
+     "advantage": 0.02011379025752802,
+     "gain": 0.021169548235429048
+    },
+    {
+     "collection": "ulysses",
+     "selector": "OpenAI",
+     "orderer": "hosted",
+     "estimate": 0.016675762538503277,
+     "advantage": 0.003041381196326798,
+     "gain": 0.0052644553225853485
+    },
+    {
+     "collection": "ulysses",
+     "selector": "Jev",
+     "orderer": "hosted",
+     "estimate": 0.03464938501739609,
+     "advantage": -0.00021997805304274642,
+     "gain": 0.0017647344623107353
+    },
+    {
+     "collection": "trecdl",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.03235075737735682,
+     "advantage": -0.0008541758176718872,
+     "gain": 0.008425437901612765
+    },
+    {
+     "collection": "trecdl",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.03141141869079527,
+     "advantage": -0.012739924907760991,
+     "gain": -0.0007719689766795268
+    },
+    {
+     "collection": "trecdl",
+     "selector": "OpenAI",
+     "orderer": "hosted",
+     "estimate": 0.004454377817276122,
+     "advantage": -0.020574778474703903,
+     "gain": -0.008137682999479257
+    },
+    {
+     "collection": "trecdl",
+     "selector": "Jev",
+     "orderer": "hosted",
+     "estimate": 0.0035150391307145873,
+     "advantage": -0.03246052756479301,
+     "gain": -0.018632905877502104
+    },
+    {
+     "collection": "bsard",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.24315758678048663,
+     "advantage": 0.12268369536917756,
+     "gain": 0.1222449235685199
+    },
+    {
+     "collection": "bsard",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.2385956351906352,
+     "advantage": 0.0970020060675052,
+     "gain": 0.09597369483930235
+    },
+    {
+     "collection": "bsard",
+     "selector": "OpenAI",
+     "orderer": "hosted",
+     "estimate": 0.02576144739564486,
+     "advantage": 0.01197602567046896,
+     "gain": 0.013825402877518655
+    },
+    {
+     "collection": "bsard",
+     "selector": "Jev",
+     "orderer": "hosted",
+     "estimate": 0.02119949580579343,
+     "advantage": -0.013705663631203402,
+     "gain": -0.011042651409855608
+    },
+    {
+     "collection": "scifact",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.06899510908841265,
+     "advantage": 0.029238169806162007,
+     "gain": 0.032460051098714304
+    },
+    {
+     "collection": "scifact",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.06619443814366029,
+     "advantage": 0.04284900333184749,
+     "gain": 0.04103157240560218
+    },
+    {
+     "collection": "trec-covid",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.06486642651877968,
+     "advantage": 0.006276042945419391,
+     "gain": 0.0070164280089479725
+    },
+    {
+     "collection": "trec-covid",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.06480835256015464,
+     "advantage": 0.015688870112692932,
+     "gain": 0.017707563577269436
+    },
+    {
+     "collection": "nfcorpus",
+     "selector": "OpenAI",
+     "orderer": "cross-encoder",
+     "estimate": 0.05406747934151579,
+     "advantage": 0.00984974006906797,
+     "gain": 0.01998413726509557
+    },
+    {
+     "collection": "nfcorpus",
+     "selector": "Jev",
+     "orderer": "cross-encoder",
+     "estimate": 0.05826365235361333,
+     "advantage": 0.012562114628520138,
+     "gain": 0.01151999842730661
+    }
+   ]
+  }
+ },
+ "score_statistics": {
+  "combinations": 67,
+  "classifier": {
+   "accuracy": 0.6865671641791045,
+   "regret": 0.009804358009804908
+  },
+  "always select": {
+   "accuracy": 0.5223880597014925,
+   "regret": 0.010350909990488828
+  },
+  "never select": {
+   "accuracy": 0.47761194029850745,
+   "regret": 0.016539414561305248
+  },
+  "correlation_with_gain": {
+   "shared top-10": -0.42005862290848345,
+   "accepted": -0.12231153896776159,
+   "queries with none accepted": 0.12444852186431592,
+   "rank correlation": -0.2519007742757568,
+   "hosted orderer": -0.3666700223377911
+  }
+ },
+ "test_1": [
+  {
+   "collection": "webis-touche2020",
+   "selector": "OpenAI",
+   "queries": 49,
+   "estimate": 0.08688180550865734,
+   "accepted": 18.448979591836736,
+   "select": true
+  },
+  {
+   "collection": "webis-touche2020",
+   "selector": "Jev",
+   "queries": 49,
+   "estimate": 0.07037971371129849,
+   "accepted": 7.285714285714286,
+   "select": true
+  },
+  {
+   "collection": "fiqa",
+   "selector": "OpenAI",
+   "queries": 200,
+   "estimate": 0.11681641132815618,
+   "accepted": 3.035,
+   "select": true
+  },
+  {
+   "collection": "fiqa",
+   "selector": "Jev",
+   "queries": 200,
+   "estimate": 0.13519338454631274,
+   "accepted": 1.455,
+   "select": true
+  },
+  {
+   "collection": "brtaxqa",
+   "selector": "OpenAI",
+   "queries": 200,
+   "estimate": 0.12408498144898544,
+   "accepted": 2.45,
+   "select": true
+  },
+  {
+   "collection": "brtaxqa",
+   "selector": "Jev",
+   "queries": 200,
+   "estimate": 0.15481669329164585,
+   "accepted": 1.95,
+   "select": true
+  }
+ ],
+ "test_1_same_as_recorded": true
+}

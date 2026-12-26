@@ -1,0 +1,318 @@
+{
+ "policies": {
+  "Pilot, native labels": {
+   "mean": -0.0030876881460114077,
+   "worst": 0.011466124783126717,
+   "worst_collection": "msmarco"
+  },
+  "Pilot, LLM judge": {
+   "mean": 0.017462965001974452,
+   "worst": 0.20544242969751744,
+   "worst_collection": "arguana"
+  },
+  "CE always": {
+   "mean": 0.017493658585428725,
+   "worst": 0.1421818508783539,
+   "worst_collection": "quati"
+  },
+  "Selection always": {
+   "mean": 0.02191166135767217,
+   "worst": 0.2368655896359014,
+   "worst_collection": "quora"
+  },
+  "Sum always": {
+   "mean": 0.006209909868889484,
+   "worst": 0.10865596383518977,
+   "worst_collection": "arguana"
+  }
+ },
+ "same_choice": 0.3734848484848485,
+ "per_collection": {
+  "regulation": {
+   "shortfall": {
+    "Pilot, native labels": -0.029301508771476522,
+    "Pilot, LLM judge": -0.010015146999595102,
+    "CE always": 0.000786735652734107,
+    "Selection always": -0.005499222223248883,
+    "Sum always": -0.04118541915563196
+   },
+   "best_pipeline": {
+    "native": "Sum",
+    "judge": "Selection"
+   }
+  },
+  "aneel": {
+   "shortfall": {
+    "Pilot, native labels": -0.021300045252912556,
+    "Pilot, LLM judge": -0.02896393170831489,
+    "CE always": 0.003929573031731971,
+    "Selection always": -0.030305795643065105,
+    "Sum always": -0.02621013145169411
+   },
+   "best_pipeline": {
+    "native": "Selection",
+    "judge": "Selection"
+   }
+  },
+  "juristcu": {
+   "shortfall": {
+    "Pilot, native labels": 0.005861023431852991,
+    "Pilot, LLM judge": 0.023100516443433586,
+    "CE always": 0.0,
+    "Selection always": 0.01932316215993224,
+    "Sum always": 0.024283868601620556
+   },
+   "best_pipeline": {
+    "native": "CE",
+    "judge": "Sum"
+   }
+  },
+  "quati": {
+   "shortfall": {
+    "Pilot, native labels": -0.00027779575183649335,
+    "Pilot, LLM judge": -0.004564335445190378,
+    "CE always": 0.1421818508783539,
+    "Selection always": -0.007109404513084394,
+    "Sum always": -0.0028715989422371047
+   },
+   "best_pipeline": {
+    "native": "Selection",
+    "judge": "Selection"
+   }
+  },
+  "msmarco": {
+   "shortfall": {
+    "Pilot, native labels": 0.011466124783126717,
+    "Pilot, LLM judge": 0.023070302397021087,
+    "CE always": 0.0,
+    "Selection always": 0.03339121031101018,
+    "Sum always": 0.02129539628067139
+   },
+   "best_pipeline": {
+    "native": "CE",
+    "judge": "Sum"
+   }
+  },
+  "normastcu": {
+   "shortfall": {
+    "Pilot, native labels": -0.01859069109897866,
+    "Pilot, LLM judge": -0.01521434965068934,
+    "CE always": 0.0033090305244535254,
+    "Selection always": -0.026218566631726677,
+    "Sum always": -0.0018408624054663657
+   },
+   "best_pipeline": {
+    "native": "Selection",
+    "judge": "Selection"
+   }
+  },
+  "ulysses": {
+   "shortfall": {
+    "Pilot, native labels": -0.012447515658389634,
+    "Pilot, LLM judge": -0.016162659338225735,
+    "CE always": 0.00018244224289286478,
+    "Selection always": -0.006453759862766411,
+    "Sum always": -0.023623398322662945
+   },
+   "best_pipeline": {
+    "native": "Sum",
+    "judge": "Sum"
+   }
+  },
+  "trecdl-pt": {
+   "shortfall": {
+    "Pilot, native labels": -0.009962748943928477,
+    "Pilot, LLM judge": -0.010426016649911142,
+    "CE always": 0.013848715691518345,
+    "Selection always": -0.0069504982245956,
+    "Sum always": -0.014453433016328444
+   },
+   "best_pipeline": {
+    "native": "Sum",
+    "judge": "Sum"
+   }
+  },
+  "trecdl": {
+   "shortfall": {
+    "Pilot, native labels": -0.01064841106315115,
+    "Pilot, LLM judge": -0.01419125791996989,
+    "CE always": 0.0018724472378937576,
+    "Selection always": -0.006601237231787017,
+    "Sum always": -0.015395073364333439
+   },
+   "best_pipeline": {
+    "native": "Sum",
+    "judge": "Sum"
+   }
+  },
+  "bsard": {
+   "shortfall": {
+    "Pilot, native labels": 0.00875029218133748,
+    "Pilot, LLM judge": 0.004288706443534682,
+    "CE always": 0.09865869021310734,
+    "Selection always": 0.0042062689914160005,
+    "Sum always": 0.007531966940908825
+   },
+   "best_pipeline": {
+    "native": "Selection",
+    "judge": "Selection"
+   }
+  },
+  "scifact": {
+   "shortfall": {
+    "Pilot, native labels": 0.0050487322069056075,
+    "Pilot, LLM judge": 0.018517406013378552,
+    "CE always": 0.046749717999917874,
+    "Selection always": -0.0006395603652313138,
+    "Sum always": 0.03690576737662866
+   },
+   "best_pipeline": {
+    "native": "Selection",
+    "judge": "Sum"
+   }
+  },
+  "trec-covid": {
+   "shortfall": {
+    "Pilot, native labels": 0.008323663262040683,
+    "Pilot, LLM judge": 0.0028971115575001784,
+    "CE always": 0.008738133849148184,
+    "Selection always": 0.0019282764942999957,
+    "Sum always": 0.0027944164515775476
+   },
+   "best_pipeline": {
+    "native": "Selection",
+    "judge": "Sum"
+   }
+  },
+  "nfcorpus": {
+   "shortfall": {
+    "Pilot, native labels": -0.004059580076293761,
+    "Pilot, LLM judge": -0.007419231902201854,
+    "CE always": 0.011988434283031788,
+    "Selection always": -0.006330956239949622,
+    "Sum always": -0.008451974181028941
+   },
+   "best_pipeline": {
+    "native": "Sum",
+    "judge": "Sum"
+   }
+  },
+  "webis-touche2020": {
+   "shortfall": {
+    "Pilot, native labels": 0.008370484080349143,
+    "Pilot, LLM judge": 0.008915389770889808,
+    "CE always": 0.0005652456812783518,
+    "Selection always": -0.001641216309898862,
+    "Sum always": 0.008915389770889808
+   },
+   "best_pipeline": {
+    "native": "Selection",
+    "judge": "Sum"
+   }
+  },
+  "fiqa": {
+   "shortfall": {
+    "Pilot, native labels": -0.01597618990820805,
+    "Pilot, LLM judge": -0.015228372029990566,
+    "CE always": 0.0036898111383711968,
+    "Selection always": -0.011650812176019064,
+    "Sum always": -0.023544412955062925
+   },
+   "best_pipeline": {
+    "native": "Sum",
+    "judge": "Selection"
+   }
+  },
+  "brtaxqa": {
+   "shortfall": {
+    "Pilot, native labels": -0.011198172226208577,
+    "Pilot, LLM judge": -0.015008143707284856,
+    "CE always": 0.04835966045499877,
+    "Selection always": -0.015337710591305308,
+    "Sum always": -0.009264344940982015
+   },
+   "best_pipeline": {
+    "native": "Selection",
+    "judge": "Selection"
+   }
+  },
+  "nq": {
+   "shortfall": {
+    "Pilot, native labels": -0.0023903330199497694,
+    "Pilot, LLM judge": 0.008836668951443206,
+    "CE always": 0.0,
+    "Selection always": 0.014579071579915066,
+    "Sum always": -0.01348327450344759
+   },
+   "best_pipeline": {
+    "native": "Sum",
+    "judge": "Selection"
+   }
+  },
+  "quora": {
+   "shortfall": {
+    "Pilot, native labels": 0.0,
+    "Pilot, LLM judge": 0.20067633425093553,
+    "CE always": 0.0,
+    "Selection always": 0.2368655896359014,
+    "Sum always": 0.09093257781833704
+   },
+   "best_pipeline": {
+    "native": "CE",
+    "judge": "Selection"
+   }
+  },
+  "cqadupstack-english": {
+   "shortfall": {
+    "Pilot, native labels": 0.006769747638888628,
+    "Pilot, LLM judge": 0.0016754665566170199,
+    "CE always": 0.0,
+    "Selection always": 0.017530786327848772,
+    "Sum always": 0.0013562297271078078
+   },
+   "best_pipeline": {
+    "native": "CE",
+    "judge": "Sum"
+   }
+  },
+  "arguana": {
+   "shortfall": {
+    "Pilot, native labels": 0.0009088083694524015,
+    "Pilot, LLM judge": 0.20544242969751744,
+    "CE always": 0.0,
+    "Selection always": 0.20608864797431203,
+    "Sum always": 0.10865596383518977
+   },
+   "best_pipeline": {
+    "native": "CE",
+    "judge": "Selection"
+   }
+  },
+  "dbpedia-entity": {
+   "shortfall": {
+    "Pilot, native labels": 0.0061179182135864246,
+    "Pilot, LLM judge": 0.02590771081031454,
+    "CE always": 0.0,
+    "Selection always": 0.0365847793934958,
+    "Sum always": 0.018050070103242683
+   },
+   "best_pipeline": {
+    "native": "CE",
+    "judge": "Sum"
+   }
+  },
+  "cqadupstack-physics": {
+   "shortfall": {
+    "Pilot, native labels": 0.006607058391542624,
+    "Pilot, LLM judge": -0.001949367497773931,
+    "CE always": 0.0,
+    "Selection always": 0.03629749701333447,
+    "Sum always": -0.003779706551729595
+   },
+   "best_pipeline": {
+    "native": "Sum",
+    "judge": "Sum"
+   }
+  }
+ }
+}

@@ -1,0 +1,12 @@
+# SHA-256 of each protocol as it was written before any label was read.
+# The outcome was appended to the same file after the evaluation, so the hash covers only the first lines:
+#   head -n LINES FILE | shasum -a 256
+# test lines file sha256
+1 16 protocolo_heldout.md 5dd97412bbc1cae5064f7d077698a4cdb6acd4088e84886d549c4572f7d7bafe
+2 18 protocolo_bright.md 466363511269f86a9f5080a8e2010458292981bcaba716473ad9fe87287c0ba0
+3 10 protocolo_nq.md 2d53181c1ca9029fa2e76630975ecd458bc7aedf04f78764372957ca2a2687dc
+4 10 protocolo_teste4.md 285ebe0598506cafdaf0ff6f52d464d0fbbab457077449bfb204b95938aa6824
+5 9 protocolo_teste5.md 3803c7c2805c7ba5fd1916f901e7eeaee40edc46394b46fe0fda87b7cd755be7
+6 20 protocolo_teste6.md b5c6228f0454facbb4d04c1c1f13b3e0f161a6e9ddfdbe4d74510ff3aedb38c6
+7 18 protocolo_teste7.md 3cbf9b06d0af50ed0c6d82b31252adc4902412718d369e1a807841a6b9b1f15e
+1 all previsoes_heldout.json f4e3e2d4a006280aba1de1f65a5e109d0d6bce0229877681dc2e848717eeb120
